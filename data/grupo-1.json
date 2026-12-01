@@ -1,0 +1,3665 @@
+{
+  "grupo": 1,
+  "nombre": "Financiación básica",
+  "descripcion": "Patrimonio neto y financiación ajena a largo plazo de la empresa, destinados en general a financiar el activo no corriente y una parte razonable del corriente. Incluye también situaciones transitorias de financiación.",
+  "fuentes": [
+    "PGC: Real Decreto 1514/2007, versión consolidada (BOE), 4ª y 5ª parte",
+    "PGC PYMES: Real Decreto 1515/2007, versión consolidada (BOE), 4ª parte"
+  ],
+  "subgrupos": [
+    {
+      "numero": "10",
+      "nombre": "Capital",
+      "pymes": true
+    },
+    {
+      "numero": "11",
+      "nombre": "Reservas y otros instrumentos de patrimonio",
+      "pymes": true
+    },
+    {
+      "numero": "12",
+      "nombre": "Resultados pendientes de aplicación",
+      "pymes": true
+    },
+    {
+      "numero": "13",
+      "nombre": "Subvenciones, donaciones y ajustes por cambios de valor",
+      "pymes": true
+    },
+    {
+      "numero": "14",
+      "nombre": "Provisiones",
+      "pymes": true
+    },
+    {
+      "numero": "15",
+      "nombre": "Deudas a largo plazo con características especiales",
+      "pymes": true
+    },
+    {
+      "numero": "16",
+      "nombre": "Deudas a largo plazo con partes vinculadas",
+      "pymes": true
+    },
+    {
+      "numero": "17",
+      "nombre": "Deudas a largo plazo por préstamos recibidos, empréstitos y otros conceptos",
+      "pymes": true
+    },
+    {
+      "numero": "18",
+      "nombre": "Pasivos por fianzas, garantías y otros conceptos a largo plazo",
+      "pymes": true
+    },
+    {
+      "numero": "19",
+      "nombre": "Situaciones transitorias de financiación",
+      "pymes": true
+    }
+  ],
+  "cuentas": [
+    {
+      "numero": "100",
+      "nombre": "Capital social",
+      "subgrupo": "10",
+      "descripcion": "Capital escriturado de las sociedades mercantiles (SA, SL...). Hasta que la emisión se inscribe en el Registro Mercantil, el capital se lleva por las cuentas del subgrupo 19.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por las reducciones de capital.",
+        "Por la extinción de la sociedad."
+      ],
+      "seAbona": [
+        "Por el capital inicial y cada ampliación, al inscribirse en el Registro Mercantil, con cargo a la 194."
+      ],
+      "ejemplo": {
+        "operacion": "Se inscribe en el Registro Mercantil una SL constituida con 3.000 € de capital (ya suscrito y desembolsado en el banco).",
+        "asiento": [
+          {
+            "cuenta": "194",
+            "nombre": "Capital emitido pendiente de inscripción",
+            "debe": 3000
+          },
+          {
+            "cuenta": "100",
+            "nombre": "Capital social",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "194",
+        "190",
+        "110",
+        "103",
+        "1030"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "101",
+      "nombre": "Fondo social",
+      "subgrupo": "10",
+      "descripcion": "Capital de las entidades sin forma mercantil (por ejemplo, asociaciones o fundaciones que llevan contabilidad por el PGC). Funciona igual que la 100.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por las reducciones del fondo social.",
+        "Por la extinción de la entidad."
+      ],
+      "seAbona": [
+        "Por la dotación inicial y sus ampliaciones."
+      ],
+      "ejemplo": {
+        "operacion": "Una entidad sin forma mercantil recibe en el banco su dotación inicial de 6.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 6000
+          },
+          {
+            "cuenta": "101",
+            "nombre": "Fondo social",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "100",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "102",
+      "nombre": "Capital",
+      "subgrupo": "10",
+      "descripcion": "Capital del empresario individual (autónomo) que lleva contabilidad. Recoge lo aportado al negocio, los beneficios que se dejan en él y, al cierre, el saldo de la cuenta con el titular (550).",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cesión o el cese del negocio.",
+        "Por las pérdidas que no se lleven a la 121, con abono a la 129.",
+        "Al cierre, por el saldo deudor de la 550 (retiradas del titular)."
+      ],
+      "seAbona": [
+        "Por el capital inicial.",
+        "Por los beneficios que se capitalizan, con cargo a la 129.",
+        "Al cierre, por el saldo acreedor de la 550."
+      ],
+      "ejemplo": {
+        "operacion": "Un autónomo abre su negocio y aporta 10.000 € a la cuenta bancaria del negocio.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 10000
+          },
+          {
+            "cuenta": "102",
+            "nombre": "Capital",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "550",
+        "129",
+        "121",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "103",
+      "nombre": "Socios por desembolsos no exigidos",
+      "subgrupo": "10",
+      "descripcion": "Parte del capital escriturado que los socios todavía no han pagado y que la sociedad aún no les ha reclamado (dividendos pasivos no exigidos). Aparece en el patrimonio neto con signo negativo, restando del capital.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado al suscribir las acciones o participaciones (en sus cuentas de 4 cifras)."
+      ],
+      "seAbona": [
+        "A medida que la sociedad exige los desembolsos pendientes."
+      ],
+      "ejemplo": {
+        "operacion": "Una SA se inscribe con 60.000 € de capital, de los que los socios han desembolsado el 25 % (15.000 €). El pendiente (45.000 €) pasa de la 1034 a la 1030.",
+        "asiento": [
+          {
+            "cuenta": "1030",
+            "nombre": "Socios por desembolsos no exigidos, capital social",
+            "debe": 45000
+          },
+          {
+            "cuenta": "1034",
+            "nombre": "Socios por desembolsos no exigidos, capital pendiente de inscripción",
+            "haber": 45000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1030",
+        "1034",
+        "5580",
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1030",
+      "nombre": "Socios por desembolsos no exigidos, capital social",
+      "subgrupo": "10",
+      "descripcion": "Desembolsos pendientes y no exigidos de capital ya inscrito en el Registro Mercantil. Resta del capital social en el patrimonio neto.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado al inscribirse el capital, con abono a la 1034."
+      ],
+      "seAbona": [
+        "Cuando se exigen los desembolsos, con cargo a la 5580."
+      ],
+      "ejemplo": {
+        "operacion": "La SA exige a los socios 20.000 € del capital pendiente de desembolso.",
+        "asiento": [
+          {
+            "cuenta": "5580",
+            "nombre": "Socios por desembolsos exigidos sobre acciones o participaciones ordinarias",
+            "debe": 20000
+          },
+          {
+            "cuenta": "1030",
+            "nombre": "Socios por desembolsos no exigidos, capital social",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1034",
+        "5580",
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1034",
+      "nombre": "Socios por desembolsos no exigidos, capital pendiente de inscripción",
+      "subgrupo": "10",
+      "descripcion": "Desembolsos pendientes y no exigidos de capital emitido que todavía no está inscrito en el Registro Mercantil. En el balance resta del pasivo corriente donde figura ese capital pendiente de inscripción.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, con abono, generalmente, a la 190 o 192."
+      ],
+      "seAbona": [
+        "Al inscribirse en el Registro Mercantil, con cargo a la 1030."
+      ],
+      "ejemplo": {
+        "operacion": "Se suscriben acciones por 60.000 €; los socios ingresan en el banco 15.000 € y quedan 45.000 € pendientes de desembolso.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 15000
+          },
+          {
+            "cuenta": "1034",
+            "nombre": "Socios por desembolsos no exigidos, capital pendiente de inscripción",
+            "debe": 45000
+          },
+          {
+            "cuenta": "190",
+            "nombre": "Acciones o participaciones emitidas",
+            "haber": 60000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1030",
+        "190",
+        "192",
+        "194"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "104",
+      "nombre": "Socios por aportaciones no dinerarias pendientes",
+      "subgrupo": "10",
+      "descripcion": "Capital escriturado que los socios deben aportar en bienes (no en dinero) y que todavía no han entregado. Figura con signo negativo en el patrimonio neto.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal pendiente de las aportaciones no dinerarias (en sus cuentas de 4 cifras)."
+      ],
+      "seAbona": [
+        "Cuando los socios entregan los bienes comprometidos."
+      ],
+      "ejemplo": {
+        "operacion": "Al inscribirse la sociedad, queda pendiente la aportación de una furgoneta valorada en 12.000 €, que pasa de la 1044 a la 1040.",
+        "asiento": [
+          {
+            "cuenta": "1040",
+            "nombre": "Socios por aportaciones no dinerarias pendientes, capital social",
+            "debe": 12000
+          },
+          {
+            "cuenta": "1044",
+            "nombre": "Socios por aportaciones no dinerarias pendientes, capital pendiente de inscripción",
+            "haber": 12000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1040",
+        "1044",
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1040",
+      "nombre": "Socios por aportaciones no dinerarias pendientes, capital social",
+      "subgrupo": "10",
+      "descripcion": "Aportaciones no dinerarias pendientes correspondientes a capital ya inscrito. Resta del capital social.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal pendiente al inscribirse el capital, con abono a la 1044."
+      ],
+      "seAbona": [
+        "Cuando el socio entrega los bienes, con cargo a las cuentas de esos bienes."
+      ],
+      "ejemplo": {
+        "operacion": "El socio entrega la furgoneta comprometida, valorada en 12.000 €.",
+        "asiento": [
+          {
+            "cuenta": "218",
+            "nombre": "Elementos de transporte",
+            "debe": 12000
+          },
+          {
+            "cuenta": "1040",
+            "nombre": "Socios por aportaciones no dinerarias pendientes, capital social",
+            "haber": 12000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1044",
+        "218",
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1044",
+      "nombre": "Socios por aportaciones no dinerarias pendientes, capital pendiente de inscripción",
+      "subgrupo": "10",
+      "descripcion": "Aportaciones no dinerarias pendientes de capital emitido que aún no se ha inscrito en el Registro Mercantil.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal pendiente de las acciones o participaciones suscritas, con abono, generalmente, a la 190 o 192."
+      ],
+      "seAbona": [
+        "Al inscribirse en el Registro Mercantil, con cargo a la 1040."
+      ],
+      "ejemplo": {
+        "operacion": "Un socio asume participaciones por 12.000 € que pagará entregando una furgoneta más adelante.",
+        "asiento": [
+          {
+            "cuenta": "1044",
+            "nombre": "Socios por aportaciones no dinerarias pendientes, capital pendiente de inscripción",
+            "debe": 12000
+          },
+          {
+            "cuenta": "190",
+            "nombre": "Acciones o participaciones emitidas",
+            "haber": 12000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1040",
+        "190",
+        "192"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "108",
+      "nombre": "Acciones o participaciones propias en situaciones especiales",
+      "subgrupo": "10",
+      "descripcion": "Acciones o participaciones de la propia sociedad que esta ha comprado (autocartera). Se presentan restando en el patrimonio neto.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de compra de las acciones o participaciones propias, con abono, generalmente, al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al venderlas, con cargo al subgrupo 57; la diferencia con su valor contable va a reservas (subgrupo 11).",
+        "Al amortizarlas en una reducción de capital, con cargo a la 100 por el nominal; la diferencia va a reservas."
+      ],
+      "ejemplo": {
+        "operacion": "Una SL compra a un socio que se va participaciones propias por 5.000 €, pagando por banco.",
+        "asiento": [
+          {
+            "cuenta": "108",
+            "nombre": "Acciones o participaciones propias en situaciones especiales",
+            "debe": 5000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "109",
+        "100",
+        "113",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "109",
+      "nombre": "Acciones o participaciones propias para reducción de capital",
+      "subgrupo": "10",
+      "descripcion": "Acciones o participaciones propias compradas para ejecutar un acuerdo de reducción de capital de la junta. Se presentan restando en el patrimonio neto.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de compra, con abono, generalmente, al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al ejecutarse la reducción de capital, con cargo a la 100 por el nominal; la diferencia va a reservas (subgrupo 11)."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortizan participaciones compradas por 5.500 € cuyo nominal es 5.000 €; los 500 € de diferencia se cargan a reservas voluntarias.",
+        "asiento": [
+          {
+            "cuenta": "100",
+            "nombre": "Capital social",
+            "debe": 5000
+          },
+          {
+            "cuenta": "113",
+            "nombre": "Reservas voluntarias",
+            "debe": 500
+          },
+          {
+            "cuenta": "109",
+            "nombre": "Acciones o participaciones propias para reducción de capital",
+            "haber": 5500
+          }
+        ]
+      },
+      "relacionadas": [
+        "108",
+        "100",
+        "113",
+        "1142"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "110",
+      "nombre": "Prima de emisión o asunción",
+      "subgrupo": "11",
+      "descripcion": "Lo que pagan los socios por encima del valor nominal al suscribir acciones o participaciones (sobreprecio).",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se dispone de la prima (por ejemplo, para ampliar capital o compensar pérdidas)."
+      ],
+      "seAbona": [
+        "Al emitirse acciones con prima, generalmente con cargo a la 194 (o a la 111 en conversiones)."
+      ],
+      "ejemplo": {
+        "operacion": "Se inscribe una ampliación de capital de 10.000 € de nominal emitida con una prima de 2.000 €.",
+        "asiento": [
+          {
+            "cuenta": "194",
+            "nombre": "Capital emitido pendiente de inscripción",
+            "debe": 12000
+          },
+          {
+            "cuenta": "100",
+            "nombre": "Capital social",
+            "haber": 10000
+          },
+          {
+            "cuenta": "110",
+            "nombre": "Prima de emisión o asunción",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "100",
+        "194",
+        "1110"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "111",
+      "nombre": "Otros instrumentos de patrimonio neto",
+      "subgrupo": "11",
+      "descripcion": "Instrumentos de patrimonio neto que no son capital ni reservas, como la parte de patrimonio de las obligaciones convertibles o las opciones sobre acciones propias. Se usa a través de sus cuentas de 4 cifras.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se convierten o entregan los instrumentos (ver 1110 y 1111)."
+      ],
+      "seAbona": [
+        "Por el importe del instrumento clasificado como patrimonio neto (ver 1110 y 1111)."
+      ],
+      "ejemplo": {
+        "operacion": "Se emiten obligaciones convertibles por 100.000 €; 8.000 € corresponden al componente de patrimonio neto.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 100000
+          },
+          {
+            "cuenta": "178",
+            "nombre": "Obligaciones y bonos convertibles",
+            "haber": 92000
+          },
+          {
+            "cuenta": "1110",
+            "nombre": "Patrimonio neto por emisión de instrumentos financieros compuestos",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1110",
+        "1111",
+        "178"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "1110",
+      "nombre": "Patrimonio neto por emisión de instrumentos financieros compuestos",
+      "subgrupo": "11",
+      "descripcion": "Parte de patrimonio neto de un instrumento financiero compuesto, típicamente las obligaciones convertibles en acciones.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al convertirse, con abono a la 100 o 110."
+      ],
+      "seAbona": [
+        "Por el componente de patrimonio neto al emitir, con cargo, generalmente, al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se convierten en acciones las obligaciones convertibles: los 8.000 € del componente de patrimonio pasan a prima de emisión.",
+        "asiento": [
+          {
+            "cuenta": "1110",
+            "nombre": "Patrimonio neto por emisión de instrumentos financieros compuestos",
+            "debe": 8000
+          },
+          {
+            "cuenta": "110",
+            "nombre": "Prima de emisión o asunción",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "178",
+        "100",
+        "110"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "1111",
+      "nombre": "Resto de instrumentos de patrimonio neto",
+      "subgrupo": "11",
+      "descripcion": "Otros instrumentos de patrimonio neto que no encajan en otras cuentas, como las opciones sobre acciones propias.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se entregan los instrumentos, con abono a la cuenta de patrimonio neto que corresponda."
+      ],
+      "seAbona": [
+        "Por el importe del instrumento, con cargo, generalmente, al grupo 6 o al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "La sociedad cobra por banco 1.500 € por vender una opción sobre sus propias acciones liquidable entregando acciones.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 1500
+          },
+          {
+            "cuenta": "1111",
+            "nombre": "Resto de instrumentos de patrimonio neto",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "1110",
+        "108"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "112",
+      "nombre": "Reserva legal",
+      "subgrupo": "11",
+      "descripcion": "Reserva obligatoria por ley: la sociedad destina el 10 % del beneficio hasta que la reserva llegue al 20 % del capital.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se dispone de ella (por ejemplo, para compensar pérdidas)."
+      ],
+      "seAbona": [
+        "Al repartir el beneficio, generalmente con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Una SL con 20.000 € de beneficio destina 2.000 € a reserva legal y 18.000 € a reservas voluntarias.",
+        "asiento": [
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "debe": 20000
+          },
+          {
+            "cuenta": "112",
+            "nombre": "Reserva legal",
+            "haber": 2000
+          },
+          {
+            "cuenta": "113",
+            "nombre": "Reservas voluntarias",
+            "haber": 18000
+          }
+        ]
+      },
+      "relacionadas": [
+        "129",
+        "113",
+        "121"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "113",
+      "nombre": "Reservas voluntarias",
+      "subgrupo": "11",
+      "descripcion": "Reservas que la empresa dota libremente con beneficios no repartidos. También recoge los ajustes por cambios de criterio contable y corrección de errores, y los gastos de ampliaciones de capital.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se dispone de ellas.",
+        "Por el efecto neto deudor de cambios de criterio o corrección de errores.",
+        "Por los gastos de transacción de instrumentos de patrimonio propio (notaría, registro...), con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al repartir el beneficio, generalmente con cargo a la 129.",
+        "Por el efecto neto acreedor de cambios de criterio o corrección de errores.",
+        "Por el efecto fiscal de esos gastos de transacción, con cargo a la 6301."
+      ],
+      "ejemplo": {
+        "operacion": "La junta decide aplicar 18.000 € de beneficio a reservas voluntarias.",
+        "asiento": [
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "debe": 18000
+          },
+          {
+            "cuenta": "113",
+            "nombre": "Reservas voluntarias",
+            "haber": 18000
+          }
+        ]
+      },
+      "relacionadas": [
+        "112",
+        "129",
+        "121",
+        "6301"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "114",
+      "nombre": "Reservas especiales",
+      "subgrupo": "11",
+      "descripcion": "Reservas obligatorias por alguna disposición legal distinta de la reserva legal. Se usa a través de sus cuentas de 4 cifras.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparece la causa que obligaba a dotarlas o se dispone de ellas."
+      ],
+      "seAbona": [
+        "Al dotarlas, con cargo a reservas disponibles o a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "La SA dota 3.000 € de reserva estatutaria con cargo al beneficio del ejercicio.",
+        "asiento": [
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "debe": 3000
+          },
+          {
+            "cuenta": "1141",
+            "nombre": "Reservas estatutarias",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1140",
+        "1141",
+        "1142",
+        "1143",
+        "1144"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1140",
+      "nombre": "Reservas para acciones o participaciones de la sociedad dominante",
+      "subgrupo": "11",
+      "descripcion": "Reserva indisponible que debe dotarse mientras la sociedad tenga acciones o participaciones de su sociedad dominante (o las acepte en garantía).",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se venden esas acciones o cesa la garantía, con abono a la 113."
+      ],
+      "seAbona": [
+        "Por el importe de compra de las acciones de la dominante (o el importe garantizado), con cargo a reservas disponibles o a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "La filial compra acciones de su sociedad dominante por 4.000 € y dota la reserva con cargo a reservas voluntarias.",
+        "asiento": [
+          {
+            "cuenta": "113",
+            "nombre": "Reservas voluntarias",
+            "debe": 4000
+          },
+          {
+            "cuenta": "1140",
+            "nombre": "Reservas para acciones o participaciones de la sociedad dominante",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "113",
+        "129"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1141",
+      "nombre": "Reservas estatutarias",
+      "subgrupo": "11",
+      "descripcion": "Reservas establecidas en los estatutos de la sociedad.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se dispone de ellas."
+      ],
+      "seAbona": [
+        "Generalmente, con cargo a la 129 al aplicar el resultado."
+      ],
+      "ejemplo": {
+        "operacion": "Los estatutos obligan a dotar un 5 % del beneficio; con 20.000 € de beneficio se dotan 1.000 €.",
+        "asiento": [
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "debe": 1000
+          },
+          {
+            "cuenta": "1141",
+            "nombre": "Reservas estatutarias",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "112",
+        "113",
+        "129"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1142",
+      "nombre": "Reserva por capital amortizado",
+      "subgrupo": "11",
+      "descripcion": "Reserva por el nominal de las acciones o participaciones propias amortizadas con cargo a beneficios o reservas libres (o adquiridas gratis). Protege a los acreedores tras reducir capital.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por las reducciones que se hagan de ella, según la ley."
+      ],
+      "seAbona": [
+        "Con cargo a reservas disponibles o a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Tras amortizar participaciones propias de 5.000 € de nominal con cargo a reservas voluntarias, se dota la reserva por ese nominal.",
+        "asiento": [
+          {
+            "cuenta": "113",
+            "nombre": "Reservas voluntarias",
+            "debe": 5000
+          },
+          {
+            "cuenta": "1142",
+            "nombre": "Reserva por capital amortizado",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "109",
+        "113",
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1143",
+      "nombre": "Reserva por fondo de comercio",
+      "subgrupo": "11",
+      "descripcion": "Reserva indisponible ligada a la existencia de fondo de comercio en el activo.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por la disposición que pueda hacerse de ella."
+      ],
+      "seAbona": [
+        "Con cargo a reservas disponibles o a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "La sociedad dota 2.000 € de reserva por fondo de comercio con cargo al resultado del ejercicio.",
+        "asiento": [
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "debe": 2000
+          },
+          {
+            "cuenta": "1143",
+            "nombre": "Reserva por fondo de comercio",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "129",
+        "113"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "1144",
+      "nombre": "Reservas por acciones propias aceptadas en garantía",
+      "subgrupo": "11",
+      "descripcion": "Reserva indisponible que se dota cuando la sociedad acepta sus propias acciones como garantía de un crédito.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando cesa la garantía, con abono a la 113."
+      ],
+      "seAbona": [
+        "Por el importe garantizado con acciones propias, con cargo a reservas disponibles o a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Cesa una garantía de 6.000 € constituida con acciones propias.",
+        "asiento": [
+          {
+            "cuenta": "1144",
+            "nombre": "Reservas por acciones propias aceptadas en garantía",
+            "debe": 6000
+          },
+          {
+            "cuenta": "113",
+            "nombre": "Reservas voluntarias",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "113",
+        "108"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "115",
+      "nombre": "Reservas por pérdidas y ganancias actuariales y otros ajustes",
+      "subgrupo": "11",
+      "descripcion": "Pérdidas y ganancias actuariales de los planes de pensiones de prestación definida, que se llevan directamente a reservas.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por las pérdidas actuariales reconocidas (contrapartida subgrupo 85).",
+        "Por el efecto fiscal relacionado (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por las ganancias actuariales reconocidas (contrapartida subgrupo 95).",
+        "Por el efecto fiscal relacionado (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se reconoce una ganancia actuarial de 1.000 € en un plan de prestación definida.",
+        "asiento": [
+          {
+            "cuenta": "950",
+            "nombre": "Ganancias actuariales",
+            "debe": 1000
+          },
+          {
+            "cuenta": "115",
+            "nombre": "Reservas por pérdidas y ganancias actuariales y otros ajustes",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "140",
+        "850",
+        "950"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "118",
+      "nombre": "Aportaciones de socios o propietarios",
+      "subgrupo": "11",
+      "descripcion": "Lo que aportan los socios como socios, sin que sea capital ni un préstamo: por ejemplo, dinero para compensar pérdidas.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Generalmente, al compensar pérdidas, con abono a la 121.",
+        "Por la disposición que se haga de la aportación."
+      ],
+      "seAbona": [
+        "Por la aportación recibida, con cargo, generalmente, al subgrupo 57 o a las cuentas de los bienes aportados."
+      ],
+      "ejemplo": {
+        "operacion": "Los socios de una SL ingresan 8.000 € en el banco para compensar pérdidas, sin ampliar capital.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 8000
+          },
+          {
+            "cuenta": "118",
+            "nombre": "Aportaciones de socios o propietarios",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "121",
+        "572",
+        "551"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "119",
+      "nombre": "Diferencias por ajuste del capital a euros",
+      "subgrupo": "11",
+      "descripcion": "Diferencias que surgieron al convertir a euros la cifra de capital (Ley 46/1998). Hoy apenas tiene movimiento.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "El PGC no detalla movimiento: recoge las diferencias negativas por la conversión del capital a euros."
+      ],
+      "seAbona": [
+        "El PGC no detalla movimiento: recoge las diferencias positivas por la conversión del capital a euros."
+      ],
+      "ejemplo": {
+        "operacion": "Al redenominar en euros un capital de 500.000 pesetas (3.005,06 €), la sociedad lo redondea a 3.005 €; los 0,06 € de diferencia se llevan a esta cuenta.",
+        "asiento": [
+          {
+            "cuenta": "100",
+            "nombre": "Capital social",
+            "debe": 0.06
+          },
+          {
+            "cuenta": "119",
+            "nombre": "Diferencias por ajuste del capital a euros",
+            "haber": 0.06
+          }
+        ]
+      },
+      "relacionadas": [
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "120",
+      "nombre": "Remanente",
+      "subgrupo": "12",
+      "descripcion": "Beneficios que, tras aprobar las cuentas y repartir el resultado, no se han aplicado a ningún destino concreto.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por su aplicación o reparto, generalmente con abono al subgrupo 57.",
+        "Por su traspaso a reservas (subgrupo 11)."
+      ],
+      "seAbona": [
+        "Con cargo a la 129, al aplicar el resultado."
+      ],
+      "ejemplo": {
+        "operacion": "De un beneficio de 10.000 €, la junta acuerda 1.000 € a reserva legal y deja el resto como remanente.",
+        "asiento": [
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "debe": 10000
+          },
+          {
+            "cuenta": "112",
+            "nombre": "Reserva legal",
+            "haber": 1000
+          },
+          {
+            "cuenta": "120",
+            "nombre": "Remanente",
+            "haber": 9000
+          }
+        ]
+      },
+      "relacionadas": [
+        "129",
+        "112",
+        "113"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "121",
+      "nombre": "Resultados negativos de ejercicios anteriores",
+      "subgrupo": "12",
+      "descripcion": "Pérdidas de ejercicios anteriores pendientes de compensar. Se presenta en negativo dentro de los fondos propios.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Por la pérdida del ejercicio, con abono a la 129."
+      ],
+      "seAbona": [
+        "Cuando se compensan, con cargo a las cuentas con que se cancelen (reservas, aportaciones de socios, beneficios...)."
+      ],
+      "ejemplo": {
+        "operacion": "Se traspasa la pérdida del ejercicio, 4.000 €, a resultados negativos de ejercicios anteriores.",
+        "asiento": [
+          {
+            "cuenta": "121",
+            "nombre": "Resultados negativos de ejercicios anteriores",
+            "debe": 4000
+          },
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "129",
+        "118",
+        "113"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "129",
+      "nombre": "Resultado del ejercicio",
+      "subgrupo": "12",
+      "descripcion": "Resultado (beneficio o pérdida) del último ejercicio cerrado, mientras no se aplica. Al cierre recoge el saldo de las cuentas de los grupos 6 y 7.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por las cuentas de los grupos 6 y 7 con saldo deudor (gastos).",
+        "Al aplicar el beneficio, con abono a las cuentas de destino (reservas, dividendos...)."
+      ],
+      "seAbona": [
+        "Al cierre, por las cuentas de los grupos 6 y 7 con saldo acreedor (ingresos).",
+        "Por el traspaso de la pérdida, con cargo a la 121."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se regulariza: ventas de 50.000 € y compras de 30.000 €. El beneficio de 20.000 € queda en la 129.",
+        "asiento": [
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "debe": 50000
+          },
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "haber": 30000
+          },
+          {
+            "cuenta": "129",
+            "nombre": "Resultado del ejercicio",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "112",
+        "113",
+        "120",
+        "121",
+        "526"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "130",
+      "nombre": "Subvenciones oficiales de capital",
+      "subgrupo": "13",
+      "descripcion": "Subvenciones no reintegrables de las Administraciones Públicas para financiar activos no corrientes. Se van llevando a resultados al ritmo de la amortización del activo.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la parte imputada a resultados (contrapartida subgrupo 84).",
+        "Por el efecto fiscal de la subvención imputada directamente al patrimonio neto (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por la subvención concedida (contrapartida subgrupo 94).",
+        "Por el efecto fiscal de la subvención transferida a resultados (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se lleva al patrimonio neto una subvención de capital de 10.000 € concedida para comprar maquinaria.",
+        "asiento": [
+          {
+            "cuenta": "940",
+            "nombre": "Ingresos de subvenciones oficiales de capital",
+            "debe": 10000
+          },
+          {
+            "cuenta": "130",
+            "nombre": "Subvenciones oficiales de capital",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "940",
+        "840",
+        "746",
+        "4708",
+        "172"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "131",
+      "nombre": "Donaciones y legados de capital",
+      "subgrupo": "13",
+      "descripcion": "Donaciones y legados no reintegrables de empresas o particulares para financiar activos no corrientes. Funciona como la 130.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la parte imputada a resultados (subgrupo 84).",
+        "Por su efecto fiscal (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por la donación o legado recibido (subgrupo 94).",
+        "Por su efecto fiscal (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se registra en el patrimonio neto la donación de unos equipos informáticos valorados en 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "941",
+            "nombre": "Ingresos de donaciones y legados de capital",
+            "debe": 3000
+          },
+          {
+            "cuenta": "131",
+            "nombre": "Donaciones y legados de capital",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "130",
+        "941",
+        "746"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "132",
+      "nombre": "Otras subvenciones, donaciones y legados",
+      "subgrupo": "13",
+      "descripcion": "Otras subvenciones, donaciones y legados no reintegrables pendientes de llevar a resultados, como las que financian gastos de ejercicios futuros.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la parte imputada a resultados (subgrupo 84).",
+        "Por su efecto fiscal (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por la subvención concedida (subgrupo 94).",
+        "Por su efecto fiscal (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se registra una subvención de 5.000 € para un programa de formación que se impartirá el año siguiente.",
+        "asiento": [
+          {
+            "cuenta": "942",
+            "nombre": "Ingresos de otras subvenciones, donaciones y legados",
+            "debe": 5000
+          },
+          {
+            "cuenta": "132",
+            "nombre": "Otras subvenciones, donaciones y legados",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "130",
+        "942",
+        "747"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "133",
+      "nombre": "Ajustes por valoración en activos financieros a valor razonable con cambios en el patrimonio neto",
+      "subgrupo": "13",
+      "descripcion": "Cambios de valor razonable de activos financieros clasificados \"a valor razonable con cambios en el patrimonio neto\", hasta que se llevan a resultados.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por las bajadas de valor (contrapartida 800) y por la transferencia de beneficios (802).",
+        "Por el efecto fiscal (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por las subidas de valor (contrapartida 900) y por la transferencia de pérdidas (902).",
+        "Por el efecto fiscal (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se traslada al patrimonio neto una subida de 2.000 € en el valor razonable de unas acciones de esta categoría.",
+        "asiento": [
+          {
+            "cuenta": "900",
+            "nombre": "Beneficios en activos financieros a valor razonable con cambios en el patrimonio neto",
+            "debe": 2000
+          },
+          {
+            "cuenta": "133",
+            "nombre": "Ajustes por valoración en activos financieros a valor razonable con cambios en el patrimonio neto",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "800",
+        "802",
+        "900",
+        "902"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "134",
+      "nombre": "Operaciones de cobertura",
+      "subgrupo": "13",
+      "descripcion": "Pérdidas o ganancias de instrumentos de cobertura eficaces (coberturas de flujos de efectivo o de inversión neta en el extranjero), pendientes de llevar a resultados. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por las pérdidas de cobertura (ver 1340)."
+      ],
+      "seAbona": [
+        "Al cierre, por los beneficios de cobertura (ver 1340)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se lleva al patrimonio neto un beneficio de 1.200 € por una cobertura de flujos de efectivo eficaz.",
+        "asiento": [
+          {
+            "cuenta": "910",
+            "nombre": "Beneficios por coberturas de flujos de efectivo",
+            "debe": 1200
+          },
+          {
+            "cuenta": "1340",
+            "nombre": "Cobertura de flujos de efectivo",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "1340",
+        "1341",
+        "1768"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "1340",
+      "nombre": "Cobertura de flujos de efectivo",
+      "subgrupo": "13",
+      "descripcion": "Resultado de la parte eficaz de las coberturas de flujos de efectivo.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por las pérdidas (810) y por los beneficios transferidos (812).",
+        "Por el efecto fiscal (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por los beneficios (910) y por las pérdidas transferidas (912).",
+        "Por el efecto fiscal (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se registra una pérdida de 800 € en una cobertura de flujos de efectivo eficaz.",
+        "asiento": [
+          {
+            "cuenta": "1340",
+            "nombre": "Cobertura de flujos de efectivo",
+            "debe": 800
+          },
+          {
+            "cuenta": "810",
+            "nombre": "Pérdidas por coberturas de flujos de efectivo",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "810",
+        "910",
+        "1768"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "1341",
+      "nombre": "Cobertura de una inversión neta en un negocio en el extranjero",
+      "subgrupo": "13",
+      "descripcion": "Resultado de la parte eficaz de la cobertura de una inversión neta en un negocio en el extranjero. Movimiento análogo a la 1340.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Análogo a la 1340: por las pérdidas de la cobertura y su efecto fiscal."
+      ],
+      "seAbona": [
+        "Análogo a la 1340: por los beneficios de la cobertura y su efecto fiscal."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se lleva al patrimonio neto un beneficio de 500 € de una cobertura de una inversión neta en el extranjero.",
+        "asiento": [
+          {
+            "cuenta": "911",
+            "nombre": "Beneficios por coberturas de una inversión neta en un negocio en el extranjero",
+            "debe": 500
+          },
+          {
+            "cuenta": "1341",
+            "nombre": "Cobertura de una inversión neta en un negocio en el extranjero",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "1340",
+        "135"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "135",
+      "nombre": "Diferencias de conversión",
+      "subgrupo": "13",
+      "descripcion": "Diferencias al convertir a euros las cuentas de un negocio cuya moneda funcional no es el euro.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por los gastos por diferencias de conversión (820) y la transferencia de diferencias positivas (821).",
+        "Por el efecto fiscal (subgrupo 83)."
+      ],
+      "seAbona": [
+        "Al cierre, por los ingresos por diferencias de conversión (920) y la transferencia de diferencias negativas (921).",
+        "Por el efecto fiscal (subgrupo 83)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se registra una diferencia de conversión positiva de 700 €.",
+        "asiento": [
+          {
+            "cuenta": "920",
+            "nombre": "Diferencias de conversión positivas",
+            "debe": 700
+          },
+          {
+            "cuenta": "135",
+            "nombre": "Diferencias de conversión",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "820",
+        "920"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "136",
+      "nombre": "Ajustes por valoración en activos no corrientes y grupos enajenables de elementos, mantenidos para la venta",
+      "subgrupo": "13",
+      "descripcion": "Ajustes de valor de activos no corrientes mantenidos para la venta (y grupos enajenables) cuyas variaciones ya iban antes al patrimonio neto.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al clasificarlos como mantenidos para la venta, por los ajustes negativos que traen de otras cuentas del subgrupo 13.",
+        "Después, por las bajadas de valor (subgrupo 86)."
+      ],
+      "seAbona": [
+        "Al clasificarlos como mantenidos para la venta, por los ajustes positivos que traen de otras cuentas del subgrupo 13.",
+        "Después, por las subidas de valor (subgrupo 96)."
+      ],
+      "ejemplo": {
+        "operacion": "Unos activos financieros con 1.000 € de ajustes positivos en la 133 pasan a clasificarse como mantenidos para la venta.",
+        "asiento": [
+          {
+            "cuenta": "133",
+            "nombre": "Ajustes por valoración en activos financieros a valor razonable con cambios en el patrimonio neto",
+            "debe": 1000
+          },
+          {
+            "cuenta": "136",
+            "nombre": "Ajustes por valoración en activos no corrientes y grupos enajenables de elementos, mantenidos para la venta",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "133",
+        "580"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "137",
+      "nombre": "Ingresos fiscales a distribuir en varios ejercicios",
+      "subgrupo": "13",
+      "descripcion": "Ventajas fiscales (diferencias permanentes, deducciones y bonificaciones) que se tratan como una subvención y se imputan a resultados en varios ejercicios. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la parte imputada en el ejercicio (ver 1370)."
+      ],
+      "seAbona": [
+        "Al cierre, por el efecto impositivo a imputar en varios ejercicios (ver 1370)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se difiere una deducción fiscal por inversiones de 2.000 € a imputar en varios ejercicios.",
+        "asiento": [
+          {
+            "cuenta": "835",
+            "nombre": "Ingresos fiscales por deducciones y bonificaciones",
+            "debe": 2000
+          },
+          {
+            "cuenta": "1371",
+            "nombre": "Ingresos fiscales por deducciones y bonificaciones a distribuir en varios ejercicios",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1370",
+        "1371"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1370",
+      "nombre": "Ingresos fiscales por diferencias permanentes a distribuir en varios ejercicios",
+      "subgrupo": "13",
+      "descripcion": "Efecto impositivo de diferencias permanentes que se imputa a resultados en varios ejercicios.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la parte imputada en el ejercicio, con abono a la 836."
+      ],
+      "seAbona": [
+        "Al cierre, por el efecto impositivo a distribuir, con cargo a la 834."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se difiere un efecto impositivo de 1.500 € por diferencias permanentes.",
+        "asiento": [
+          {
+            "cuenta": "834",
+            "nombre": "Ingresos fiscales por diferencias permanentes",
+            "debe": 1500
+          },
+          {
+            "cuenta": "1370",
+            "nombre": "Ingresos fiscales por diferencias permanentes a distribuir en varios ejercicios",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "834",
+        "836",
+        "1371"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1371",
+      "nombre": "Ingresos fiscales por deducciones y bonificaciones a distribuir en varios ejercicios",
+      "subgrupo": "13",
+      "descripcion": "Deducciones y bonificaciones fiscales que se imputan a resultados en varios ejercicios. Movimiento análogo a la 1370.",
+      "naturaleza": "patrimonio neto",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la parte imputada en el ejercicio, con abono a la 837."
+      ],
+      "seAbona": [
+        "Al cierre, por la deducción o bonificación a distribuir, con cargo a la 835."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se imputa a resultados la parte del año (400 €) de una deducción diferida.",
+        "asiento": [
+          {
+            "cuenta": "1371",
+            "nombre": "Ingresos fiscales por deducciones y bonificaciones a distribuir en varios ejercicios",
+            "debe": 400
+          },
+          {
+            "cuenta": "837",
+            "nombre": "Transferencia de deducciones y bonificaciones",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "835",
+        "837",
+        "1370"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "140",
+      "nombre": "Provisión por retribuciones a largo plazo al personal",
+      "subgrupo": "14",
+      "descripcion": "Obligaciones a largo plazo con el personal de importe o fecha inciertos, como pensiones de prestación definida o prestaciones por incapacidad.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagarse o aplicarse, generalmente con abono al subgrupo 57.",
+        "Por ganancias actuariales (950, si son post-empleo).",
+        "Por el rendimiento esperado de los activos afectos (767).",
+        "Por el exceso de provisión (7950)."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo al subgrupo 64.",
+        "Por pérdidas actuariales (850, si son post-empleo).",
+        "Por la actualización financiera (660).",
+        "Por costes por servicios pasados (6442)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa dota 3.000 € por el devengo anual de un compromiso de pensiones de prestación definida.",
+        "asiento": [
+          {
+            "cuenta": "644",
+            "nombre": "Retribuciones a largo plazo mediante sistemas de prestación definida",
+            "debe": 3000
+          },
+          {
+            "cuenta": "140",
+            "nombre": "Provisión por retribuciones a largo plazo al personal",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "644",
+        "660",
+        "850",
+        "950",
+        "7950"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "141",
+      "nombre": "Provisión para impuestos",
+      "subgrupo": "14",
+      "descripcion": "Deudas tributarias probables de importe o fecha inciertos (por ejemplo, una liquidación en inspección recurrida).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se aplica la provisión, con abono al subgrupo 47.",
+        "Por el exceso de provisión, con abono a la 7951."
+      ],
+      "seAbona": [
+        "Por la estimación anual, con cargo al gasto que corresponda: cuota (subgrupo 63), intereses de demora (subgrupo 66), sanción (678); con cargo a la 113 si es de ejercicios anteriores."
+      ],
+      "ejemplo": {
+        "operacion": "Se provisiona una posible liquidación del impuesto sobre sociedades del ejercicio por 4.000 € de cuota.",
+        "asiento": [
+          {
+            "cuenta": "6300",
+            "nombre": "Impuesto corriente",
+            "debe": 4000
+          },
+          {
+            "cuenta": "141",
+            "nombre": "Provisión para impuestos",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "6300",
+        "678",
+        "4752",
+        "7951",
+        "113"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "142",
+      "nombre": "Provisión para otras responsabilidades",
+      "subgrupo": "14",
+      "descripcion": "Obligaciones de importe incierto no recogidas en otras provisiones: litigios, indemnizaciones, avales...",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se resuelve el litigio o se conoce el importe, generalmente con abono al subgrupo 57.",
+        "Por el exceso de provisión, con abono a la 7952."
+      ],
+      "seAbona": [
+        "Al nacer la obligación o al aumentar, con cargo al gasto del grupo 6 que corresponda.",
+        "Por la actualización financiera, con cargo a la 660."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente demanda a la empresa y el abogado estima probable pagar 6.000 € dentro de dos años.",
+        "asiento": [
+          {
+            "cuenta": "678",
+            "nombre": "Gastos excepcionales",
+            "debe": 6000
+          },
+          {
+            "cuenta": "142",
+            "nombre": "Provisión para otras responsabilidades",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "7952",
+        "660",
+        "678"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "143",
+      "nombre": "Provisión por desmantelamiento, retiro o rehabilitación del inmovilizado",
+      "subgrupo": "14",
+      "descripcion": "Coste estimado de desmontar o retirar un inmovilizado y rehabilitar el lugar donde está. Normalmente se suma al coste del propio activo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las disminuciones de la estimación, generalmente con abono al subgrupo 21.",
+        "Cuando se aplica, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al nacer la obligación o al aumentar, generalmente con cargo al subgrupo 21.",
+        "Por la actualización financiera, con cargo a la 660."
+      ],
+      "ejemplo": {
+        "operacion": "Se instala una maquinaria que obliga a desmontarla y restaurar el local al final; el coste actualizado se estima en 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 5000
+          },
+          {
+            "cuenta": "143",
+            "nombre": "Provisión por desmantelamiento, retiro o rehabilitación del inmovilizado",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "213",
+        "660"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "145",
+      "nombre": "Provisión para actuaciones medioambientales",
+      "subgrupo": "14",
+      "descripcion": "Obligaciones de importe incierto para prevenir o reparar daños al medio ambiente (excepto las de desmantelamiento, que van a la 143).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se aplica, generalmente con abono al subgrupo 57.",
+        "Por el exceso de provisión, con abono a la 7955."
+      ],
+      "seAbona": [
+        "Al nacer la obligación o al aumentar, con cargo a la 622 o 623.",
+        "Por la actualización financiera, con cargo a la 660."
+      ],
+      "ejemplo": {
+        "operacion": "Se estima en 7.000 € el coste de reparar un vertido accidental; los trabajos se harán dentro de más de un año.",
+        "asiento": [
+          {
+            "cuenta": "622",
+            "nombre": "Reparaciones y conservación",
+            "debe": 7000
+          },
+          {
+            "cuenta": "145",
+            "nombre": "Provisión para actuaciones medioambientales",
+            "haber": 7000
+          }
+        ]
+      },
+      "relacionadas": [
+        "622",
+        "623",
+        "660",
+        "7955"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "146",
+      "nombre": "Provisión para reestructuraciones",
+      "subgrupo": "14",
+      "descripcion": "Costes estimados de una reestructuración planificada (cierre de una línea, cambio en la forma de gestión...), siempre que sean imputables solo a ella.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se aplica, generalmente con abono al subgrupo 57.",
+        "Por el exceso, con abono a la 7956."
+      ],
+      "seAbona": [
+        "Al nacer la obligación o al aumentar, generalmente con cargo a los subgrupos 62 y 64.",
+        "Por la actualización financiera, con cargo a la 660."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa aprueba cerrar una delegación y estima 15.000 € de indemnizaciones al personal.",
+        "asiento": [
+          {
+            "cuenta": "641",
+            "nombre": "Indemnizaciones",
+            "debe": 15000
+          },
+          {
+            "cuenta": "146",
+            "nombre": "Provisión para reestructuraciones",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "641",
+        "660",
+        "7956"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "147",
+      "nombre": "Provisión por transacciones con pagos basados en instrumentos de patrimonio",
+      "subgrupo": "14",
+      "descripcion": "Obligación estimada por pagos a empleados u otros basados en el valor de las acciones de la empresa que se liquidan en efectivo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se aplica, generalmente con abono al subgrupo 57.",
+        "Por el exceso, con abono a la 7957."
+      ],
+      "seAbona": [
+        "Al nacer la obligación o al aumentar, generalmente con cargo a los subgrupos 62 o 64.",
+        "Por la actualización financiera, con cargo a la 660."
+      ],
+      "ejemplo": {
+        "operacion": "Se devenga en el año un plan de incentivos para directivos, pagadero en efectivo según la cotización, por 2.500 €.",
+        "asiento": [
+          {
+            "cuenta": "640",
+            "nombre": "Sueldos y salarios",
+            "debe": 2500
+          },
+          {
+            "cuenta": "147",
+            "nombre": "Provisión por transacciones con pagos basados en instrumentos de patrimonio",
+            "haber": 2500
+          }
+        ]
+      },
+      "relacionadas": [
+        "640",
+        "660",
+        "7957"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "150",
+      "nombre": "Acciones o participaciones a largo plazo consideradas como pasivos financieros",
+      "subgrupo": "15",
+      "descripcion": "Capital (y prima) que, por sus condiciones (por ejemplo, acciones rescatables o sin voto), debe tratarse como deuda y no como patrimonio neto.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación o reducción y a la extinción de la sociedad."
+      ],
+      "seAbona": [
+        "Por el capital inicial y las ampliaciones, al inscribirse en el Registro Mercantil, con cargo a la 199."
+      ],
+      "ejemplo": {
+        "operacion": "Se inscriben en el Registro acciones rescatables por 20.000 € que se califican como pasivo financiero.",
+        "asiento": [
+          {
+            "cuenta": "199",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros pendientes de inscripción",
+            "debe": 20000
+          },
+          {
+            "cuenta": "150",
+            "nombre": "Acciones o participaciones a largo plazo consideradas como pasivos financieros",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "199",
+        "195",
+        "502"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "153",
+      "nombre": "Desembolsos no exigidos por acciones o participaciones consideradas como pasivos financieros",
+      "subgrupo": "15",
+      "descripcion": "Capital no exigido de acciones o participaciones tratadas como pasivo financiero. Figura en el pasivo no corriente con signo negativo. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado (en sus cuentas de 4 cifras), generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Por los desembolsos exigidos, con cargo a la 5585."
+      ],
+      "ejemplo": {
+        "operacion": "Se suscriben acciones rescatables (pasivo) por 20.000 €; un inversor no vinculado desembolsa el 50 % y queda pendiente el resto.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 10000
+          },
+          {
+            "cuenta": "1536",
+            "nombre": "Otros desembolsos no exigidos",
+            "debe": 10000
+          },
+          {
+            "cuenta": "195",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1533",
+        "1534",
+        "1535",
+        "1536",
+        "150",
+        "5585"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1533",
+      "nombre": "Desembolsos no exigidos, empresas del grupo",
+      "subgrupo": "15",
+      "descripcion": "Desembolsos no exigidos de acciones o participaciones consideradas pasivo financiero, cuando el suscriptor es una empresa del grupo. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Por los desembolsos exigidos, con cargo a la 5585."
+      ],
+      "ejemplo": {
+        "operacion": "Se exigen a la empresa del grupo suscriptora 6.000 € pendientes.",
+        "asiento": [
+          {
+            "cuenta": "5585",
+            "nombre": "Socios por desembolsos exigidos sobre acciones o participaciones consideradas como pasivos financieros",
+            "debe": 6000
+          },
+          {
+            "cuenta": "1533",
+            "nombre": "Desembolsos no exigidos, empresas del grupo",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "153",
+        "195",
+        "197",
+        "5585"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1534",
+      "nombre": "Desembolsos no exigidos, empresas asociadas",
+      "subgrupo": "15",
+      "descripcion": "Desembolsos no exigidos de acciones o participaciones consideradas pasivo financiero, cuando el suscriptor es una empresa asociada. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Por los desembolsos exigidos, con cargo a la 5585."
+      ],
+      "ejemplo": {
+        "operacion": "Se exigen a la empresa asociada suscriptora 4.000 € pendientes.",
+        "asiento": [
+          {
+            "cuenta": "5585",
+            "nombre": "Socios por desembolsos exigidos sobre acciones o participaciones consideradas como pasivos financieros",
+            "debe": 4000
+          },
+          {
+            "cuenta": "1534",
+            "nombre": "Desembolsos no exigidos, empresas asociadas",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "153",
+        "195",
+        "197",
+        "5585"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1535",
+      "nombre": "Desembolsos no exigidos, otras partes vinculadas",
+      "subgrupo": "15",
+      "descripcion": "Desembolsos no exigidos de acciones o participaciones consideradas pasivo financiero, cuando el suscriptor es otra parte vinculada. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Por los desembolsos exigidos, con cargo a la 5585."
+      ],
+      "ejemplo": {
+        "operacion": "Se exigen a otra parte vinculada 3.000 € pendientes.",
+        "asiento": [
+          {
+            "cuenta": "5585",
+            "nombre": "Socios por desembolsos exigidos sobre acciones o participaciones consideradas como pasivos financieros",
+            "debe": 3000
+          },
+          {
+            "cuenta": "1535",
+            "nombre": "Desembolsos no exigidos, otras partes vinculadas",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "153",
+        "195",
+        "197",
+        "5585"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1536",
+      "nombre": "Otros desembolsos no exigidos",
+      "subgrupo": "15",
+      "descripcion": "Desembolsos no exigidos de acciones o participaciones consideradas pasivo financiero, cuando el suscriptor no es parte vinculada. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Por los desembolsos exigidos, con cargo a la 5585."
+      ],
+      "ejemplo": {
+        "operacion": "Se exigen a los suscriptores no vinculados los 10.000 € pendientes.",
+        "asiento": [
+          {
+            "cuenta": "5585",
+            "nombre": "Socios por desembolsos exigidos sobre acciones o participaciones consideradas como pasivos financieros",
+            "debe": 10000
+          },
+          {
+            "cuenta": "1536",
+            "nombre": "Otros desembolsos no exigidos",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "153",
+        "195",
+        "197",
+        "5585"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "154",
+      "nombre": "Aportaciones no dinerarias pendientes por acciones o participaciones consideradas como pasivos financieros",
+      "subgrupo": "15",
+      "descripcion": "Capital pendiente de aportar en bienes no dinerarios, correspondiente a acciones o participaciones tratadas como pasivo financiero. Resta en el pasivo no corriente. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal pendiente (en sus cuentas de 4 cifras), generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Cuando se entregan los bienes, con cargo a las cuentas de esos bienes."
+      ],
+      "ejemplo": {
+        "operacion": "Un inversor no vinculado suscribe acciones sin voto (pasivo) por 15.000 € que pagará entregando una maquinaria.",
+        "asiento": [
+          {
+            "cuenta": "1546",
+            "nombre": "Otras aportaciones no dinerarias pendientes",
+            "debe": 15000
+          },
+          {
+            "cuenta": "195",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1543",
+        "1544",
+        "1545",
+        "1546",
+        "150"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1543",
+      "nombre": "Aportaciones no dinerarias pendientes, empresas del grupo",
+      "subgrupo": "15",
+      "descripcion": "Aportaciones no dinerarias pendientes de acciones o participaciones consideradas pasivo financiero, cuando el aportante es una empresa del grupo. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Cuando se entregan los bienes, con cargo a las cuentas de esos bienes."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa del grupo entrega la maquinaria comprometida, valorada en 15.000 €.",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 15000
+          },
+          {
+            "cuenta": "1543",
+            "nombre": "Aportaciones no dinerarias pendientes, empresas del grupo",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "154",
+        "195",
+        "197"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1544",
+      "nombre": "Aportaciones no dinerarias pendientes, empresas asociadas",
+      "subgrupo": "15",
+      "descripcion": "Aportaciones no dinerarias pendientes de acciones o participaciones consideradas pasivo financiero, cuando el aportante es una empresa asociada. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Cuando se entregan los bienes, con cargo a las cuentas de esos bienes."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa asociada entrega un vehículo comprometido, valorado en 9.000 €.",
+        "asiento": [
+          {
+            "cuenta": "218",
+            "nombre": "Elementos de transporte",
+            "debe": 9000
+          },
+          {
+            "cuenta": "1544",
+            "nombre": "Aportaciones no dinerarias pendientes, empresas asociadas",
+            "haber": 9000
+          }
+        ]
+      },
+      "relacionadas": [
+        "154",
+        "195",
+        "197"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1545",
+      "nombre": "Aportaciones no dinerarias pendientes, otras partes vinculadas",
+      "subgrupo": "15",
+      "descripcion": "Aportaciones no dinerarias pendientes de acciones o participaciones consideradas pasivo financiero, cuando el aportante es otra parte vinculada. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Cuando se entregan los bienes, con cargo a las cuentas de esos bienes."
+      ],
+      "ejemplo": {
+        "operacion": "Otra parte vinculada entrega el mobiliario comprometido, valorado en 2.000 €.",
+        "asiento": [
+          {
+            "cuenta": "216",
+            "nombre": "Mobiliario",
+            "debe": 2000
+          },
+          {
+            "cuenta": "1545",
+            "nombre": "Aportaciones no dinerarias pendientes, otras partes vinculadas",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "154",
+        "195",
+        "197"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1546",
+      "nombre": "Otras aportaciones no dinerarias pendientes",
+      "subgrupo": "15",
+      "descripcion": "Aportaciones no dinerarias pendientes de acciones o participaciones consideradas pasivo financiero, cuando el aportante no es parte vinculada. Resta en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal no desembolsado de las acciones suscritas, generalmente con abono a la 195 o 197."
+      ],
+      "seAbona": [
+        "Cuando se entregan los bienes, con cargo a las cuentas de esos bienes."
+      ],
+      "ejemplo": {
+        "operacion": "El inversor no vinculado entrega la maquinaria comprometida, valorada en 15.000 €.",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 15000
+          },
+          {
+            "cuenta": "1546",
+            "nombre": "Otras aportaciones no dinerarias pendientes",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "154",
+        "195",
+        "197"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "160",
+      "nombre": "Deudas a largo plazo con entidades de crédito vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Préstamos y otras deudas a más de un año con entidades de crédito vinculadas (del grupo, asociadas u otras vinculadas). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, total o parcial, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar el préstamo, por lo recibido menos los costes de transacción, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado hasta el valor de reembolso, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Un banco del mismo grupo concede a la empresa un préstamo a cinco años de 50.000 €, que se ingresa en la cuenta corriente.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 50000
+          },
+          {
+            "cuenta": "1603",
+            "nombre": "Deudas a largo plazo con entidades de crédito, empresas del grupo",
+            "haber": 50000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1603",
+        "1604",
+        "1605",
+        "170",
+        "5103"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1603",
+      "nombre": "Deudas a largo plazo con entidades de crédito, empresas del grupo",
+      "subgrupo": "16",
+      "descripcion": "Préstamos a más de un año de entidades de crédito que son empresas del grupo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, total o parcial, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, por lo recibido menos costes, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado hasta el valor de reembolso, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe en el banco un préstamo a cuatro años de una entidad de crédito de empresas del grupo por 50.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 50000
+          },
+          {
+            "cuenta": "1603",
+            "nombre": "Deudas a largo plazo con entidades de crédito, empresas del grupo",
+            "haber": 50000
+          }
+        ]
+      },
+      "relacionadas": [
+        "160",
+        "170",
+        "572",
+        "662"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1604",
+      "nombre": "Deudas a largo plazo con entidades de crédito, empresas asociadas",
+      "subgrupo": "16",
+      "descripcion": "Préstamos a más de un año de entidades de crédito que son empresas asociadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, total o parcial, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, por lo recibido menos costes, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado hasta el valor de reembolso, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe en el banco un préstamo a cuatro años de una entidad de crédito de empresas asociada por 30.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 30000
+          },
+          {
+            "cuenta": "1604",
+            "nombre": "Deudas a largo plazo con entidades de crédito, empresas asociadas",
+            "haber": 30000
+          }
+        ]
+      },
+      "relacionadas": [
+        "160",
+        "170",
+        "572",
+        "662"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1605",
+      "nombre": "Deudas a largo plazo con otras entidades de crédito vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Préstamos a más de un año de entidades de crédito que son otras partes vinculadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, total o parcial, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, por lo recibido menos costes, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado hasta el valor de reembolso, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe en el banco un préstamo a cuatro años de una entidad de crédito de otras partes vinculada por 20.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 20000
+          },
+          {
+            "cuenta": "1605",
+            "nombre": "Deudas a largo plazo con otras entidades de crédito vinculadas",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "160",
+        "170",
+        "572",
+        "662"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "161",
+      "nombre": "Proveedores de inmovilizado a largo plazo, partes vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año con proveedores de inmovilizado que son partes vinculadas. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir los bienes del grupo 2, con cargo a esas cuentas.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra a una empresa del grupo una máquina de 18.000 € con pago a dos años (sin IVA, para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 18000
+          },
+          {
+            "cuenta": "1613",
+            "nombre": "Proveedores de inmovilizado a largo plazo, empresas del grupo",
+            "haber": 18000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1613",
+        "1614",
+        "1615",
+        "173"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1613",
+      "nombre": "Proveedores de inmovilizado a largo plazo, empresas del grupo",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año con proveedores de inmovilizado que son empresas del grupo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir los bienes del grupo 2, con cargo a esas cuentas.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra mobiliario por 6.000 € a un proveedor que pertenece a empresas del grupo, con pago a 18 meses (sin IVA, para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "216",
+            "nombre": "Mobiliario",
+            "debe": 6000
+          },
+          {
+            "cuenta": "1613",
+            "nombre": "Proveedores de inmovilizado a largo plazo, empresas del grupo",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "161",
+        "173",
+        "216"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1614",
+      "nombre": "Proveedores de inmovilizado a largo plazo, empresas asociadas",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año con proveedores de inmovilizado que son empresas asociadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir los bienes del grupo 2, con cargo a esas cuentas.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra mobiliario por 6.000 € a un proveedor que pertenece a empresas asociadas, con pago a 18 meses (sin IVA, para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "216",
+            "nombre": "Mobiliario",
+            "debe": 6000
+          },
+          {
+            "cuenta": "1614",
+            "nombre": "Proveedores de inmovilizado a largo plazo, empresas asociadas",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "161",
+        "173",
+        "216"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1615",
+      "nombre": "Proveedores de inmovilizado a largo plazo, otras partes vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año con proveedores de inmovilizado que son otras partes vinculadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir los bienes del grupo 2, con cargo a esas cuentas.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra mobiliario por 6.000 € a un proveedor que pertenece a otras partes vinculadas, con pago a 18 meses (sin IVA, para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "216",
+            "nombre": "Mobiliario",
+            "debe": 6000
+          },
+          {
+            "cuenta": "1615",
+            "nombre": "Proveedores de inmovilizado a largo plazo, otras partes vinculadas",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "161",
+        "173",
+        "216"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "162",
+      "nombre": "Acreedores por arrendamiento financiero a largo plazo, partes vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año por arrendamientos financieros (leasing) con partes vinculadas. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir el derecho de uso de los bienes, con cargo al grupo 2.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se firma un leasing con una empresa del grupo por un vehículo de 25.000 €; 19.000 € vencen a más de un año y 6.000 € en el próximo.",
+        "asiento": [
+          {
+            "cuenta": "218",
+            "nombre": "Elementos de transporte",
+            "debe": 25000
+          },
+          {
+            "cuenta": "1623",
+            "nombre": "Acreedores por arrendamiento financiero a largo plazo, empresas de grupo",
+            "haber": 19000
+          },
+          {
+            "cuenta": "5123",
+            "nombre": "Acreedores por arrendamiento financiero a corto plazo, empresas del grupo",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1623",
+        "1624",
+        "1625",
+        "174",
+        "5123"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1623",
+      "nombre": "Acreedores por arrendamiento financiero a largo plazo, empresas de grupo",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año por arrendamiento financiero con empresas del grupo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir el derecho de uso de los bienes, con cargo al grupo 2.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se registra un leasing de una maquinaria de 30.000 € con empresas del grup; todo el principal vence a más de un año (simplificado).",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 30000
+          },
+          {
+            "cuenta": "1623",
+            "nombre": "Acreedores por arrendamiento financiero a largo plazo, empresas de grupo",
+            "haber": 30000
+          }
+        ]
+      },
+      "relacionadas": [
+        "162",
+        "174",
+        "213"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1624",
+      "nombre": "Acreedores por arrendamiento financiero a largo plazo, empresas asociadas",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año por arrendamiento financiero con empresas asociadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir el derecho de uso de los bienes, con cargo al grupo 2.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se registra un leasing de una maquinaria de 30.000 € con empresas asociada; todo el principal vence a más de un año (simplificado).",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 30000
+          },
+          {
+            "cuenta": "1624",
+            "nombre": "Acreedores por arrendamiento financiero a largo plazo, empresas asociadas",
+            "haber": 30000
+          }
+        ]
+      },
+      "relacionadas": [
+        "162",
+        "174",
+        "213"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1625",
+      "nombre": "Acreedores por arrendamiento financiero a largo plazo, otras partes vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Deudas a más de un año por arrendamiento financiero con otras partes vinculadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir el derecho de uso de los bienes, con cargo al grupo 2.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se registra un leasing de una maquinaria de 30.000 € con otra parte vinculada; todo el principal vence a más de un año (simplificado).",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 30000
+          },
+          {
+            "cuenta": "1625",
+            "nombre": "Acreedores por arrendamiento financiero a largo plazo, otras partes vinculadas",
+            "haber": 30000
+          }
+        ]
+      },
+      "relacionadas": [
+        "162",
+        "174",
+        "213"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "163",
+      "nombre": "Otras deudas a largo plazo con partes vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Otros préstamos y deudas a más de un año con partes vinculadas no recogidos en las cuentas anteriores del subgrupo (por ejemplo, un préstamo de la sociedad matriz). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "La sociedad matriz presta a la filial 40.000 € a tres años, por transferencia.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 40000
+          },
+          {
+            "cuenta": "1633",
+            "nombre": "Otras deudas a largo plazo, empresas del grupo",
+            "haber": 40000
+          }
+        ]
+      },
+      "relacionadas": [
+        "1633",
+        "1634",
+        "1635",
+        "171"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1633",
+      "nombre": "Otras deudas a largo plazo, empresas del grupo",
+      "subgrupo": "16",
+      "descripcion": "Otros préstamos y deudas a más de un año con empresas del grupo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe por banco un préstamo a tres años de una empresa del grupo por 40.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 40000
+          },
+          {
+            "cuenta": "1633",
+            "nombre": "Otras deudas a largo plazo, empresas del grupo",
+            "haber": 40000
+          }
+        ]
+      },
+      "relacionadas": [
+        "163",
+        "171",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1634",
+      "nombre": "Otras deudas a largo plazo, empresas asociadas",
+      "subgrupo": "16",
+      "descripcion": "Otros préstamos y deudas a más de un año con empresas asociadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe por banco un préstamo a tres años de una empresa asociada por 15.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 15000
+          },
+          {
+            "cuenta": "1634",
+            "nombre": "Otras deudas a largo plazo, empresas asociadas",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "163",
+        "171",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1635",
+      "nombre": "Otras deudas a largo plazo, con otras partes vinculadas",
+      "subgrupo": "16",
+      "descripcion": "Otros préstamos y deudas a más de un año con otras partes vinculadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe por banco un préstamo a tres años de otra parte vinculada (p. ej.. un administrador) por 10.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 10000
+          },
+          {
+            "cuenta": "1635",
+            "nombre": "Otras deudas a largo plazo, con otras partes vinculadas",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "163",
+        "171",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "170",
+      "nombre": "Deudas a largo plazo con entidades de crédito",
+      "subgrupo": "17",
+      "descripcion": "Préstamos y otras deudas con bancos y entidades de crédito a devolver en más de un año. Es la cuenta típica del préstamo bancario de una pyme.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la devolución anticipada, total o parcial, generalmente con abono al subgrupo 57.",
+        "Al cierre, por la parte que vence en el año siguiente, que se traspasa a la 520."
+      ],
+      "seAbona": [
+        "Al formalizar el préstamo, por lo recibido menos los costes de transacción, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado hasta el valor de reembolso, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Una pyme firma un préstamo bancario de 60.000 € a cinco años; el banco ingresa el importe en la cuenta corriente.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 60000
+          },
+          {
+            "cuenta": "170",
+            "nombre": "Deudas a largo plazo con entidades de crédito",
+            "haber": 60000
+          }
+        ]
+      },
+      "relacionadas": [
+        "520",
+        "5200",
+        "572",
+        "662",
+        "527"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "171",
+      "nombre": "Deudas a largo plazo",
+      "subgrupo": "17",
+      "descripcion": "Préstamos y otras deudas a más de un año con terceros que no son entidades de crédito ni partes vinculadas (por ejemplo, un préstamo de un particular).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la aceptación de efectos, con abono a la 175.",
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57.",
+        "Al cierre, por la parte a corto plazo, que se traspasa a la 521."
+      ],
+      "seAbona": [
+        "Al formalizar la deuda, por lo recibido menos costes, generalmente con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Un particular no vinculado presta a la empresa 12.000 € a tres años, por transferencia.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 12000
+          },
+          {
+            "cuenta": "171",
+            "nombre": "Deudas a largo plazo",
+            "haber": 12000
+          }
+        ]
+      },
+      "relacionadas": [
+        "521",
+        "175",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "172",
+      "nombre": "Deudas a largo plazo transformables en subvenciones, donaciones y legados",
+      "subgrupo": "17",
+      "descripcion": "Subvenciones, donaciones o legados concedidos que todavía son reintegrables (hay que cumplir condiciones) y vencen a más de un año. Cuando dejan de ser reintegrables, pasan al patrimonio neto o a resultados.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Si hay que reintegrar total o parcialmente, generalmente con abono a la 4758.",
+        "Cuando deja de ser reintegrable, con abono a la 940, 941 o 942, o al subgrupo 74."
+      ],
+      "seAbona": [
+        "Por las cantidades concedidas, generalmente con cargo a los subgrupos 47 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede una subvención de 10.000 € para una máquina, condicionada a mantener el empleo tres años; todavía no se cumplen las condiciones.",
+        "asiento": [
+          {
+            "cuenta": "4708",
+            "nombre": "Hacienda Pública, deudora por subvenciones concedidas",
+            "debe": 10000
+          },
+          {
+            "cuenta": "172",
+            "nombre": "Deudas a largo plazo transformables en subvenciones, donaciones y legados",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "130",
+        "4708",
+        "4758",
+        "940",
+        "522"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "173",
+      "nombre": "Proveedores de inmovilizado a largo plazo",
+      "subgrupo": "17",
+      "descripcion": "Deudas a más de un año con proveedores de inmovilizado (bienes del grupo 2) que no son partes vinculadas.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la aceptación de efectos, con abono a la 175.",
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57.",
+        "Al cierre, por la parte a corto plazo, que se traspasa a la 523."
+      ],
+      "seAbona": [
+        "Al recibir los bienes, con cargo a las cuentas del grupo 2.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra una furgoneta de 20.000 € más 4.200 € de IVA: se pagan IVA y 4.000 € al contado y el resto en dos años (8.000 € a corto plazo y 8.000 € a largo).",
+        "asiento": [
+          {
+            "cuenta": "218",
+            "nombre": "Elementos de transporte",
+            "debe": 20000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 4200
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 8200
+          },
+          {
+            "cuenta": "523",
+            "nombre": "Proveedores de inmovilizado a corto plazo",
+            "haber": 8000
+          },
+          {
+            "cuenta": "173",
+            "nombre": "Proveedores de inmovilizado a largo plazo",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "523",
+        "218",
+        "175",
+        "472"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "174",
+      "nombre": "Acreedores por arrendamiento financiero a largo plazo",
+      "subgrupo": "17",
+      "descripcion": "Deudas a más de un año por contratos de arrendamiento financiero (leasing) con terceros no vinculados.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la cancelación anticipada, generalmente con abono al subgrupo 57.",
+        "Al cierre, por la parte a corto plazo, que se traspasa a la 524."
+      ],
+      "seAbona": [
+        "Al recibir el derecho de uso del bien, con cargo al grupo 2.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se firma un leasing de una máquina de 30.000 €; de la deuda, 6.000 € vencen el próximo año y 24.000 € después.",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 30000
+          },
+          {
+            "cuenta": "524",
+            "nombre": "Acreedores por arrendamiento financiero a corto plazo",
+            "haber": 6000
+          },
+          {
+            "cuenta": "174",
+            "nombre": "Acreedores por arrendamiento financiero a largo plazo",
+            "haber": 24000
+          }
+        ]
+      },
+      "relacionadas": [
+        "524",
+        "213",
+        "662"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "175",
+      "nombre": "Efectos a pagar a largo plazo",
+      "subgrupo": "17",
+      "descripcion": "Deudas a más de un año documentadas en efectos de giro (letras, pagarés), incluidas las de compra de inmovilizado.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el pago anticipado de los efectos, generalmente con abono al subgrupo 57.",
+        "Al cierre, por la parte a corto plazo, que se traspasa a la 525."
+      ],
+      "seAbona": [
+        "Cuando la empresa acepta los efectos, generalmente con cargo a otras cuentas del subgrupo 17.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa acepta letras por los 8.000 € que debe a largo plazo al proveedor de la furgoneta.",
+        "asiento": [
+          {
+            "cuenta": "173",
+            "nombre": "Proveedores de inmovilizado a largo plazo",
+            "debe": 8000
+          },
+          {
+            "cuenta": "175",
+            "nombre": "Efectos a pagar a largo plazo",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "173",
+        "171",
+        "525"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "176",
+      "nombre": "Pasivos por derivados financieros a largo plazo",
+      "subgrupo": "17",
+      "descripcion": "Derivados financieros con valoración desfavorable para la empresa y liquidación a más de un año (opciones, futuros, permutas...). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ganancias del ejercicio y por los pagos al liquidar (ver 1765 y 1768)."
+      ],
+      "seAbona": [
+        "Por lo cobrado al contratar y por las pérdidas del ejercicio (ver 1765 y 1768)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa cobra por banco una prima de 900 € al vender una opción a tres años que mantiene para negociar.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 900
+          },
+          {
+            "cuenta": "1765",
+            "nombre": "Pasivos por derivados financieros a largo plazo, cartera de negociación",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "1765",
+        "1768",
+        "559"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "1765",
+      "nombre": "Pasivos por derivados financieros a largo plazo, cartera de negociación",
+      "subgrupo": "17",
+      "descripcion": "Derivados con valoración desfavorable mantenidos para negociar, con liquidación a más de un año.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ganancias del ejercicio (hasta el importe registrado), con abono a la 7630.",
+        "Por lo pagado al liquidar, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por lo cobrado al contratar, generalmente con cargo al subgrupo 57.",
+        "Por las pérdidas del ejercicio, con cargo a la 6630."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, el derivado de negociación pierde 300 € de valor para la empresa.",
+        "asiento": [
+          {
+            "cuenta": "6630",
+            "nombre": "Pérdidas de cartera de negociación",
+            "debe": 300
+          },
+          {
+            "cuenta": "1765",
+            "nombre": "Pasivos por derivados financieros a largo plazo, cartera de negociación",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "6630",
+        "7630",
+        "1768"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "1768",
+      "nombre": "Pasivos por derivados financieros a largo plazo, instrumentos de cobertura",
+      "subgrupo": "17",
+      "descripcion": "Derivados con valoración desfavorable designados como instrumentos de cobertura, con liquidación a más de un año.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "En coberturas de valor razonable, por las ganancias del ejercicio o al adquirir el activo o asumir el pasivo cubierto.",
+        "En otras coberturas, por las ganancias de la parte eficaz (subgrupo 91) o ineficaz (7633).",
+        "Por lo pagado al liquidar, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por lo cobrado al contratar, generalmente con cargo al subgrupo 57.",
+        "En coberturas de valor razonable, por las pérdidas del ejercicio.",
+        "En otras coberturas, por las pérdidas de la parte eficaz (subgrupo 81) o ineficaz (6633)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un derivado de cobertura de flujos de efectivo (cobertura eficaz) pierde 800 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "810",
+            "nombre": "Pérdidas por coberturas de flujos de efectivo",
+            "debe": 800
+          },
+          {
+            "cuenta": "1768",
+            "nombre": "Pasivos por derivados financieros a largo plazo, instrumentos de cobertura",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "810",
+        "910",
+        "1340",
+        "1765"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "177",
+      "nombre": "Obligaciones y bonos",
+      "subgrupo": "17",
+      "descripcion": "Obligaciones y bonos emitidos por la empresa, no convertibles en acciones, con vencimiento a más de un año.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el importe a reembolsar en la amortización anticipada, generalmente con abono a la 509 y, en su caso, a la 775.",
+        "Al cierre, por la parte a corto plazo, que se traspasa a la 500."
+      ],
+      "seAbona": [
+        "Al emitir, por lo recibido menos los costes de transacción, con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 661."
+      ],
+      "ejemplo": {
+        "operacion": "Se emiten bonos a cinco años por 100.000 €; tras 2.000 € de gastos de emisión se ingresan 98.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 98000
+          },
+          {
+            "cuenta": "177",
+            "nombre": "Obligaciones y bonos",
+            "haber": 98000
+          }
+        ]
+      },
+      "relacionadas": [
+        "500",
+        "509",
+        "661",
+        "775",
+        "178"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "178",
+      "nombre": "Obligaciones y bonos convertibles",
+      "subgrupo": "17",
+      "descripcion": "Parte de pasivo de las obligaciones y bonos convertibles en acciones (la parte de patrimonio va a la 1110). Funciona como la 177.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Análogo a la 177: por el reembolso o amortización anticipada."
+      ],
+      "seAbona": [
+        "Análogo a la 177: al emitir y por el gasto financiero devengado (661)."
+      ],
+      "ejemplo": {
+        "operacion": "Se devenga al cierre un gasto financiero de 3.000 € de obligaciones convertibles que se suma a la deuda hasta su reembolso.",
+        "asiento": [
+          {
+            "cuenta": "661",
+            "nombre": "Intereses de obligaciones y bonos",
+            "debe": 3000
+          },
+          {
+            "cuenta": "178",
+            "nombre": "Obligaciones y bonos convertibles",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "177",
+        "1110",
+        "661"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "179",
+      "nombre": "Deudas representadas en otros valores negociables",
+      "subgrupo": "17",
+      "descripcion": "Otros pasivos financieros en valores negociables ofrecidos al público (por ejemplo, pagarés de empresa a largo plazo), distintos de obligaciones y bonos.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Análogo a la 177 o 178, según sea o no un instrumento compuesto."
+      ],
+      "seAbona": [
+        "Análogo a la 177 o 178, según sea o no un instrumento compuesto."
+      ],
+      "ejemplo": {
+        "operacion": "Se emiten pagarés a dos años colocados entre inversores; se ingresan 49.000 € netos.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 49000
+          },
+          {
+            "cuenta": "179",
+            "nombre": "Deudas representadas en otros valores negociables",
+            "haber": 49000
+          }
+        ]
+      },
+      "relacionadas": [
+        "177",
+        "178",
+        "506"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "180",
+      "nombre": "Fianzas recibidas a largo plazo",
+      "subgrupo": "18",
+      "descripcion": "Dinero recibido como garantía del cumplimiento de una obligación, a devolver en más de un año. El caso típico: la fianza que paga el inquilino al alquilarle un local.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "A la cancelación anticipada (devolución), con abono al subgrupo 57.",
+        "Si se incumple la obligación y la empresa se queda con la fianza, con abono a la 759.",
+        "Al cierre, por la parte que vence a corto, que se traspasa a la 560."
+      ],
+      "seAbona": [
+        "Al constituirse, por su valor razonable, con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa alquila un local que tiene libre y recibe del inquilino una fianza de 2.000 € por un contrato de cinco años.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 2000
+          },
+          {
+            "cuenta": "180",
+            "nombre": "Fianzas recibidas a largo plazo",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "560",
+        "260",
+        "759",
+        "185"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "181",
+      "nombre": "Anticipos recibidos por ventas o prestaciones de servicios a largo plazo",
+      "subgrupo": "18",
+      "descripcion": "Cobros anticipados de clientes por ventas o servicios que se realizarán en más de un año.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se devenga el ingreso, con abono al subgrupo 70.",
+        "Al cierre, por la parte a corto, que se traspasa a la 485."
+      ],
+      "seAbona": [
+        "Por lo cobrado, con cargo al subgrupo 57.",
+        "Por la actualización de su valor, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente paga por adelantado 5.000 € por un servicio de mantenimiento que se prestará dentro de dos años (IVA omitido para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 5000
+          },
+          {
+            "cuenta": "181",
+            "nombre": "Anticipos recibidos por ventas o prestaciones de servicios a largo plazo",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "438",
+        "485",
+        "705"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "185",
+      "nombre": "Depósitos recibidos a largo plazo",
+      "subgrupo": "18",
+      "descripcion": "Dinero recibido en depósito irregular (que puede usarse y luego devolverse) a más de un año.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "A la cancelación anticipada, con abono al subgrupo 57.",
+        "Al cierre, por la parte a corto, que se traspasa a la 561."
+      ],
+      "seAbona": [
+        "Al constituirse, por su valor razonable, con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa recibe por banco un depósito de 3.000 € a tres años.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3000
+          },
+          {
+            "cuenta": "185",
+            "nombre": "Depósitos recibidos a largo plazo",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "180",
+        "561"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "189",
+      "nombre": "Garantías financieras a largo plazo",
+      "subgrupo": "18",
+      "descripcion": "Garantías financieras (avales) concedidas por la empresa a más de un año, cuando no procede llevarlas a provisiones.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la disminución de la obligación y los ingresos devengados, con abono a la 769.",
+        "A la cancelación anticipada, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al constituirse, por su valor razonable, con cargo al subgrupo 57.",
+        "Por el gasto financiero devengado, generalmente con cargo a la 662.",
+        "Por el aumento de la obligación, con cargo a la 669."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa avala a un tercero durante tres años y cobra por ello una comisión de 600 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 600
+          },
+          {
+            "cuenta": "189",
+            "nombre": "Garantías financieras a largo plazo",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "142",
+        "769",
+        "669"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "190",
+      "nombre": "Acciones o participaciones emitidas",
+      "subgrupo": "19",
+      "descripcion": "Capital (y prima) emitido con naturaleza de patrimonio neto y aún no suscrito. Figura con signo negativo dentro de las deudas a corto plazo. Es el primer paso al constituir una sociedad o ampliar capital.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal (y prima) de las acciones o participaciones emitidas pendientes de suscribir, con abono a la 194."
+      ],
+      "seAbona": [
+        "Según se suscriben: en fundación simultánea, generalmente con cargo al subgrupo 57 o a las 1034 y 1044; en fundación sucesiva, con cargo a la 192.",
+        "Si no se suscriben, con cargo a la 194."
+      ],
+      "ejemplo": {
+        "operacion": "Constitución de una SL con 3.000 € de capital: se emiten las participaciones.",
+        "asiento": [
+          {
+            "cuenta": "190",
+            "nombre": "Acciones o participaciones emitidas",
+            "debe": 3000
+          },
+          {
+            "cuenta": "194",
+            "nombre": "Capital emitido pendiente de inscripción",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "194",
+        "192",
+        "1034",
+        "1044",
+        "100"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "192",
+      "nombre": "Suscriptores de acciones",
+      "subgrupo": "19",
+      "descripcion": "Derecho de la sociedad a cobrar a los suscriptores las acciones suscritas (fundación sucesiva). Figura con signo negativo en las deudas a corto plazo.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal (y prima) de las acciones suscritas, con abono a la 190."
+      ],
+      "seAbona": [
+        "Al dar conformidad a la suscripción, generalmente con cargo al subgrupo 57 o a las 1034 y 1044."
+      ],
+      "ejemplo": {
+        "operacion": "En una fundación sucesiva, los suscriptores suscriben acciones por 60.000 €.",
+        "asiento": [
+          {
+            "cuenta": "192",
+            "nombre": "Suscriptores de acciones",
+            "debe": 60000
+          },
+          {
+            "cuenta": "190",
+            "nombre": "Acciones o participaciones emitidas",
+            "haber": 60000
+          }
+        ]
+      },
+      "relacionadas": [
+        "190",
+        "194",
+        "1034"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "194",
+      "nombre": "Capital emitido pendiente de inscripción",
+      "subgrupo": "19",
+      "descripcion": "Capital (y prima) emitido y suscrito pendiente de inscribir en el Registro Mercantil. Si al formular las cuentas no se ha inscrito, figura en el pasivo corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al inscribirse en el Registro Mercantil, con abono a la 100 y la 110.",
+        "Si no se suscriben las acciones emitidas, con abono a la 190."
+      ],
+      "seAbona": [
+        "Por el nominal (y prima) emitido pendiente de inscripción, con cargo a la 190."
+      ],
+      "ejemplo": {
+        "operacion": "Se inscribe en el Registro Mercantil una ampliación de capital de 10.000 €.",
+        "asiento": [
+          {
+            "cuenta": "194",
+            "nombre": "Capital emitido pendiente de inscripción",
+            "debe": 10000
+          },
+          {
+            "cuenta": "100",
+            "nombre": "Capital social",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "190",
+        "100",
+        "110"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "195",
+      "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros",
+      "subgrupo": "19",
+      "descripcion": "Como la 190, pero para acciones o participaciones que se consideran pasivo financiero: emitidas y pendientes de suscribir. Signo negativo dentro de las deudas a corto plazo con características especiales.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal (y prima) emitido pendiente de suscripción, con abono a la 199."
+      ],
+      "seAbona": [
+        "Según se suscriben: en fundación simultánea, generalmente con cargo al subgrupo 57 o a las 153 y 154; en fundación sucesiva, con cargo a la 197.",
+        "Si no se suscriben, con cargo a la 199."
+      ],
+      "ejemplo": {
+        "operacion": "Se emiten acciones rescatables por 20.000 € calificadas como pasivo financiero.",
+        "asiento": [
+          {
+            "cuenta": "195",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros",
+            "debe": 20000
+          },
+          {
+            "cuenta": "199",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros pendientes de inscripción",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "199",
+        "197",
+        "150",
+        "153",
+        "154"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "197",
+      "nombre": "Suscriptores de acciones consideradas como pasivos financieros",
+      "subgrupo": "19",
+      "descripcion": "Como la 192, pero para acciones consideradas pasivo financiero: derecho a cobrar a los suscriptores. Signo negativo dentro de las deudas a corto plazo con características especiales.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el nominal (y prima) de las acciones suscritas, con abono a la 195."
+      ],
+      "seAbona": [
+        "Al dar conformidad a la suscripción, generalmente con cargo al subgrupo 57 o a las 153 y 154."
+      ],
+      "ejemplo": {
+        "operacion": "En una fundación sucesiva, se suscriben acciones sin voto (pasivo) por 20.000 €.",
+        "asiento": [
+          {
+            "cuenta": "197",
+            "nombre": "Suscriptores de acciones consideradas como pasivos financieros",
+            "debe": 20000
+          },
+          {
+            "cuenta": "195",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "195",
+        "199",
+        "153"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "199",
+      "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros pendientes de inscripción",
+      "subgrupo": "19",
+      "descripcion": "Como la 194, pero para acciones o participaciones consideradas pasivo financiero: emitidas y pendientes de inscripción. Figura en las deudas a corto plazo con características especiales.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al inscribirse en el Registro Mercantil, con abono a las 150 y 502.",
+        "Si no se suscriben las acciones, con abono a la 195."
+      ],
+      "seAbona": [
+        "Por el nominal (y prima) emitido pendiente de inscripción, con cargo a la 195."
+      ],
+      "ejemplo": {
+        "operacion": "Se inscriben acciones rescatables por 20.000 €; 15.000 € son reembolsables a largo plazo y 5.000 € a corto.",
+        "asiento": [
+          {
+            "cuenta": "199",
+            "nombre": "Acciones o participaciones emitidas consideradas como pasivos financieros pendientes de inscripción",
+            "debe": 20000
+          },
+          {
+            "cuenta": "150",
+            "nombre": "Acciones o participaciones a largo plazo consideradas como pasivos financieros",
+            "haber": 15000
+          },
+          {
+            "cuenta": "502",
+            "nombre": "Acciones o participaciones a corto plazo consideradas como pasivos financieros",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "195",
+        "150",
+        "502"
+      ],
+      "pymes": true
+    }
+  ]
+}
