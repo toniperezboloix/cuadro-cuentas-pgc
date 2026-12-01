@@ -1,0 +1,3 @@
+/* Ajustes pequeños que no cubre Tailwind por CDN */
+input[type="search"]::-webkit-search-cancel-button { cursor: pointer; }
+.num { font-variant-numeric: tabular-nums; }

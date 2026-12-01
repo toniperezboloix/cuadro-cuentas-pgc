@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuadro de cuentas PGC</title>
+  <meta name="description" content="Consulta y practica el cuadro de cuentas del Plan General de Contabilidad español.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+  <header class="sticky top-0 z-10 bg-white border-b border-slate-200">
+    <div class="max-w-2xl mx-auto px-4 py-3 flex items-center gap-3">
+      <a href="#/" class="font-bold text-slate-900 shrink-0">Cuadro PGC</a>
+      <form id="form-busqueda" class="flex-1" role="search">
+        <input id="input-busqueda" type="search" placeholder="Buscar número, nombre…" autocomplete="off"
+          class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+      </form>
+    </div>
+    <div class="max-w-2xl mx-auto px-4 pb-2 flex items-center justify-between text-sm">
+      <label class="flex items-center gap-2 select-none">
+        <input id="filtro-pymes" type="checkbox" class="h-4 w-4 accent-indigo-600">
+        Solo PYMES
+      </label>
+      <nav class="flex gap-4">
+        <a href="#/" class="text-indigo-700">Consulta</a>
+        <a href="#/juego" class="text-indigo-700">Juego</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="max-w-2xl mx-auto px-4 py-4" aria-live="polite"></main>
+
+  <footer class="max-w-2xl mx-auto px-4 py-6 text-xs text-slate-500">
+    Nombres de cuentas: literales del BOE (RD 1514/2007 y RD 1515/2007, versiones consolidadas).
+    Descripciones y ejemplos: redacción propia con fines de estudio.
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
