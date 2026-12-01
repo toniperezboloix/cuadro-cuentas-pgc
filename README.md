@@ -14,7 +14,7 @@ Los nombres de las cuentas son literales del BOE. Las descripciones, motivos de 
 ```
 index.html            Página única (Tailwind por CDN, sin compilación)
 css/estilos.css       Ajustes mínimos de estilo
-js/app.js             Arranque y enrutado por hash (#/grupo/1, #/cuenta/100…)
+js/app.js             Arranque y enrutado por hash (#grupo-1, #cuenta-100…)
 js/datos.js           Carga de data/grupo-N.json
 js/buscador.js        Búsqueda sin tildes ni mayúsculas
 js/texto.js           Normalización, escape HTML e importes

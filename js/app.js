@@ -6,15 +6,15 @@ import { vistaBusqueda } from './vistas/busqueda.js';
 import { vistaJuego } from './vistas/juego.js';
 import { aviso } from './vistas/componentes.js';
 
-const estado = { soloPymes: leer('soloPymes', false) === true };
+const estado = { soloPymes: leer('soloPymes', false) === true, busqueda: '' };
 
+// Rutas con hash simple (#grupo-1, #cuenta-100…), compatible con cualquier alojamiento.
 const RUTAS = [
-  [/^\/$/, vistaInicio],
-  [/^\/grupo\/(?<id>\d)$/, vistaGrupo],
-  [/^\/subgrupo\/(?<id>\d{2})$/, vistaSubgrupo],
-  [/^\/cuenta\/(?<id>\d{3,5})$/, vistaCuenta],
-  [/^\/buscar\/(?<q>.+)$/, vistaBusqueda],
-  [/^\/juego$/, vistaJuego],
+  [/^(inicio)?$/, vistaInicio],
+  [/^grupo-(?<id>\d)$/, vistaGrupo],
+  [/^subgrupo-(?<id>\d{2})$/, vistaSubgrupo],
+  [/^cuenta-(?<id>\d{3,5})$/, vistaCuenta],
+  [/^juego$/, vistaJuego],
 ];
 
 const app = document.getElementById('app');
@@ -22,7 +22,12 @@ const input = document.getElementById('input-busqueda');
 const filtro = document.getElementById('filtro-pymes');
 
 async function render() {
-  const ruta = location.hash.slice(1) || '/';
+  // La búsqueda se muestra sin cambiar el hash
+  if (estado.busqueda) {
+    app.innerHTML = await vistaBusqueda({ q: estado.busqueda }, estado);
+    return;
+  }
+  const ruta = location.hash.slice(1);
   for (const [patron, vista] of RUTAS) {
     const m = ruta.match(patron);
     if (!m) continue;
@@ -33,7 +38,7 @@ async function render() {
       console.error(e);
       app.innerHTML = aviso('No se han podido cargar los datos. ¿Estás abriendo la app desde un servidor web?');
     }
-    if (!ruta.startsWith('/buscar/')) window.scrollTo(0, 0);
+    window.scrollTo(0, 0);
     return;
   }
   app.innerHTML = aviso('Página no encontrada.');
@@ -50,12 +55,25 @@ let temporizador;
 input.addEventListener('input', () => {
   clearTimeout(temporizador);
   temporizador = setTimeout(() => {
-    const q = input.value.trim();
-    if (q) location.hash = `#/buscar/${encodeURIComponent(q)}`;
-    else if (location.hash.startsWith('#/buscar/')) location.hash = '#/';
+    estado.busqueda = input.value.trim();
+    render();
   }, 200);
 });
 document.getElementById('form-busqueda').addEventListener('submit', (e) => e.preventDefault());
 
-window.addEventListener('hashchange', render);
+app.addEventListener('click', (e) => {
+  const enlace = e.target.closest('a[href^="#"]');
+  if (enlace && estado.busqueda && enlace.getAttribute('href') === location.hash) {
+    estado.busqueda = '';
+    input.value = '';
+    render();
+  }
+});
+
+window.addEventListener('hashchange', () => {
+  // Al pulsar un resultado se sale del modo búsqueda
+  estado.busqueda = '';
+  input.value = '';
+  render();
+});
 render();

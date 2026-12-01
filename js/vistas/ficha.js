@@ -12,7 +12,7 @@ function listaMotivos(titulo, motivos, color) {
 
 function tablaAsiento(asiento) {
   const filas = asiento.map((l) => `<tr class="border-t border-slate-100">
-      <td class="py-1.5 pr-2 align-top"><a class="num font-mono text-indigo-700" href="#/cuenta/${l.cuenta}">${l.cuenta}</a></td>
+      <td class="py-1.5 pr-2 align-top"><a class="num font-mono text-indigo-700" href="#cuenta-${l.cuenta}">${l.cuenta}</a></td>
       <td class="py-1.5 pr-2 align-top ${l.haber ? 'pl-4' : ''}">${escaparHtml(l.nombre)}</td>
       <td class="py-1.5 text-right num align-top">${importe(l.debe)}</td>
       <td class="py-1.5 text-right num align-top">${importe(l.haber)}</td>
@@ -28,13 +28,13 @@ export async function vistaCuenta({ id }) {
   if (!c) return aviso(`La cuenta ${id} todavía no está cargada en la app.`);
   const { grupo, subgrupo } = await buscarSubgrupo(c.subgrupo);
   const relacionadas = c.relacionadas
-    .map((n) => `<a href="#/cuenta/${n}" class="num font-mono rounded bg-indigo-50 text-indigo-700 px-2 py-1 text-sm">${n}</a>`)
+    .map((n) => `<a href="#cuenta-${n}" class="num font-mono rounded bg-indigo-50 text-indigo-700 px-2 py-1 text-sm">${n}</a>`)
     .join(' ');
 
   return `${migas([
-      { texto: 'Inicio', href: '#/' },
-      { texto: `Grupo ${grupo.grupo}`, href: `#/grupo/${grupo.grupo}` },
-      { texto: subgrupo.numero, href: `#/subgrupo/${subgrupo.numero}` },
+      { texto: 'Inicio', href: '#inicio' },
+      { texto: `Grupo ${grupo.grupo}`, href: `#grupo-${grupo.grupo}` },
+      { texto: subgrupo.numero, href: `#subgrupo-${subgrupo.numero}` },
       { texto: c.numero },
     ])}
     <article class="space-y-3">
