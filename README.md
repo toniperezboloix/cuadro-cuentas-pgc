@@ -58,7 +58,7 @@ Sitio estático en Vercel, con despliegue automático en cada push a `main`. No 
 ## Estado
 
 - [x] Fase 1: estructura, consulta (navegación, ficha, buscador, filtro PYMES) y grupo 1
-- [x] Grupos 2 y 3
-- [ ] Grupos 4 a 9 (se generan y revisan uno a uno)
+- [x] Grupos 2, 3 y 4
+- [ ] Grupos 5 a 9 (se generan y revisan uno a uno)
 - [ ] Fase 2: juego (nombre↔número, test o escrito, repaso con repetición espaciada, rachas)
 - [ ] Fase 3: modo asientos
