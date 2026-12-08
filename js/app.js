@@ -33,7 +33,10 @@ async function render() {
     if (!m) continue;
     const params = Object.fromEntries(Object.entries(m.groups ?? {}).map(([k, v]) => [k, decodeURIComponent(v)]));
     try {
-      app.innerHTML = await vista(params, estado);
+      // Una vista devuelve HTML o { html, montar } si necesita enganchar eventos tras pintarse
+      const resultado = await vista(params, estado);
+      app.innerHTML = typeof resultado === 'string' ? resultado : resultado.html;
+      if (typeof resultado !== 'string') resultado.montar?.(app);
     } catch (e) {
       console.error(e);
       app.innerHTML = aviso('No se han podido cargar los datos. ¿Estás abriendo la app desde un servidor web?');
