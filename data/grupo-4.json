@@ -1,0 +1,3460 @@
+{
+  "grupo": 4,
+  "nombre": "Acreedores y deudores por operaciones comerciales",
+  "descripcion": "Instrumentos financieros y cuentas que nacen del tráfico de la empresa (proveedores, clientes, personal...) y cuentas con las Administraciones Públicas, incluso las que vencen a más de un año.",
+  "fuentes": [
+    "PGC: Real Decreto 1514/2007, versión consolidada (BOE), 4ª y 5ª parte",
+    "PGC PYMES: Real Decreto 1515/2007, versión consolidada (BOE), 4ª parte"
+  ],
+  "subgrupos": [
+    {
+      "numero": "40",
+      "nombre": "Proveedores",
+      "pymes": true
+    },
+    {
+      "numero": "41",
+      "nombre": "Acreedores varios",
+      "pymes": true
+    },
+    {
+      "numero": "43",
+      "nombre": "Clientes",
+      "pymes": true
+    },
+    {
+      "numero": "44",
+      "nombre": "Deudores varios",
+      "pymes": true
+    },
+    {
+      "numero": "46",
+      "nombre": "Personal",
+      "pymes": true
+    },
+    {
+      "numero": "47",
+      "nombre": "Administraciones públicas",
+      "pymes": true
+    },
+    {
+      "numero": "48",
+      "nombre": "Ajustes por periodificación",
+      "pymes": true
+    },
+    {
+      "numero": "49",
+      "nombre": "Deterioro de valor de créditos comerciales y provisiones a corto plazo",
+      "pymes": true
+    }
+  ],
+  "cuentas": [
+    {
+      "numero": "400",
+      "nombre": "Proveedores",
+      "subgrupo": "40",
+      "descripcion": "Deudas con los proveedores de mercaderías y demás bienes del grupo 3, y con los de servicios usados en el proceso productivo. Es la cuenta del día a día de las compras a crédito.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Una tienda compra mercaderías por 1.000 € más 210 € de IVA, a pagar en 30 días.",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 1000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 210
+          },
+          {
+            "cuenta": "400",
+            "nombre": "Proveedores",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "4000",
+        "401",
+        "600",
+        "472",
+        "407"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4000",
+      "nombre": "Proveedores (euros)",
+      "subgrupo": "40",
+      "descripcion": "Proveedores cuyas facturas están en euros. En la práctica se abre una subcuenta por proveedor (400000001, 400000002...).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se paga por transferencia una factura de un proveedor de 1.210 €.",
+        "asiento": [
+          {
+            "cuenta": "4000",
+            "nombre": "Proveedores (euros)",
+            "debe": 1210
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "4004",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4004",
+      "nombre": "Proveedores (moneda extranjera)",
+      "subgrupo": "40",
+      "descripcion": "Proveedores cuyas facturas están en moneda extranjera.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406.",
+        "Al cierre, por las diferencias de cambio positivas para la empresa, con abono a la 768."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662.",
+        "Al cierre, por las diferencias de cambio negativas, con cargo a la 668."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, la deuda con un proveedor estadounidense de 2.000 $ vale 50 € más en euros por la subida del dólar.",
+        "asiento": [
+          {
+            "cuenta": "668",
+            "nombre": "Diferencias negativas de cambio",
+            "debe": 50
+          },
+          {
+            "cuenta": "4004",
+            "nombre": "Proveedores (moneda extranjera)",
+            "haber": 50
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "668",
+        "768"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4009",
+      "nombre": "Proveedores, facturas pendientes de recibir o de formalizar",
+      "subgrupo": "40",
+      "descripcion": "Deudas con proveedores por compras ya recibidas cuya factura aún no ha llegado o no se ha formalizado (típico al cierre del ejercicio).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando llega la factura, con abono a la 4000."
+      ],
+      "seAbona": [
+        "Por las compras recibidas pendientes de factura, con cargo al subgrupo 60."
+      ],
+      "ejemplo": {
+        "operacion": "El 31 de diciembre se reciben mercaderías por 800 € cuya factura llegará en enero.",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 800
+          },
+          {
+            "cuenta": "4009",
+            "nombre": "Proveedores, facturas pendientes de recibir o de formalizar",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "4000",
+        "600"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "401",
+      "nombre": "Proveedores, efectos comerciales a pagar",
+      "subgrupo": "40",
+      "descripcion": "Deudas con proveedores documentadas en efectos de giro aceptados (letras de cambio, pagarés).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar los efectos a su vencimiento, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir compras aceptando efectos, con cargo al subgrupo 60.",
+        "Al aceptar efectos por una deuda que estaba en la 400, generalmente con cargo a la 400."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa acepta una letra a 60 días por la factura de 1.210 € que debía al proveedor.",
+        "asiento": [
+          {
+            "cuenta": "400",
+            "nombre": "Proveedores",
+            "debe": 1210
+          },
+          {
+            "cuenta": "401",
+            "nombre": "Proveedores, efectos comerciales a pagar",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "403",
+      "nombre": "Proveedores, empresas del grupo",
+      "subgrupo": "40",
+      "descripcion": "Deudas con empresas del grupo en su papel de proveedores, incluidas las documentadas en efectos. Funciona como la 400. Se puede usar por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran mercaderías a una empresa del grupo por 5.000 € más 1.050 € de IVA, a pagar en 60 días.",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 5000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 1050
+          },
+          {
+            "cuenta": "4030",
+            "nombre": "Proveedores, empresas del grupo (euros)",
+            "haber": 6050
+          }
+        ]
+      },
+      "relacionadas": [
+        "4030",
+        "4031",
+        "400",
+        "433"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4030",
+      "nombre": "Proveedores, empresas del grupo (euros)",
+      "subgrupo": "40",
+      "descripcion": "Proveedores del grupo con facturas en euros.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se paga por banco la deuda de 6.050 € con la empresa del grupo proveedora.",
+        "asiento": [
+          {
+            "cuenta": "4030",
+            "nombre": "Proveedores, empresas del grupo (euros)",
+            "debe": 6050
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 6050
+          }
+        ]
+      },
+      "relacionadas": [
+        "403",
+        "400"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4031",
+      "nombre": "Efectos comerciales a pagar, empresas del grupo",
+      "subgrupo": "40",
+      "descripcion": "Deudas con empresas del grupo proveedoras documentadas en efectos aceptados (letras, pagarés).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar los efectos a su vencimiento, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al aceptar efectos por compras o por una deuda previa con el grupo."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa acepta un pagaré por los 6.050 € que debe a una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "4030",
+            "nombre": "Proveedores, empresas del grupo (euros)",
+            "debe": 6050
+          },
+          {
+            "cuenta": "4031",
+            "nombre": "Efectos comerciales a pagar, empresas del grupo",
+            "haber": 6050
+          }
+        ]
+      },
+      "relacionadas": [
+        "401",
+        "4030",
+        "403"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4034",
+      "nombre": "Proveedores, empresas del grupo (moneda extranjera)",
+      "subgrupo": "40",
+      "descripcion": "Proveedores del grupo con facturas en moneda extranjera.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran mercaderías a una filial británica por el equivalente a 3.000 € (operación intracomunitaria o importación: IVA omitido).",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 3000
+          },
+          {
+            "cuenta": "4034",
+            "nombre": "Proveedores, empresas del grupo (moneda extranjera)",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "403",
+        "400"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4036",
+      "nombre": "Envases y embalajes a devolver a proveedores, empresas del grupo",
+      "subgrupo": "40",
+      "descripcion": "Envases y embalajes facturados por empresas del grupo proveedoras con derecho a devolverlos. Resta de la deuda con ellas, como la 406.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al recibir las mercaderías en envases facturados, con abono a la deuda con el proveedor."
+      ],
+      "seAbona": [
+        "Al devolverlos, con cargo a la deuda con el proveedor.",
+        "Por los que la empresa se queda, pierde o se estropean, con cargo a la 602."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa del grupo factura 200 € de palés retornables junto con las mercaderías.",
+        "asiento": [
+          {
+            "cuenta": "4036",
+            "nombre": "Envases y embalajes a devolver a proveedores, empresas del grupo",
+            "debe": 200
+          },
+          {
+            "cuenta": "4030",
+            "nombre": "Proveedores, empresas del grupo (euros)",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "406",
+        "4030",
+        "602"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4039",
+      "nombre": "Proveedores, empresas del grupo, facturas pendientes de recibir o de formalizar",
+      "subgrupo": "40",
+      "descripcion": "Compras recibidas de empresas del grupo cuya factura está pendiente de recibir o formalizar.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se reciben de una empresa del grupo mercaderías por 1.500 € sin factura.",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 1500
+          },
+          {
+            "cuenta": "4039",
+            "nombre": "Proveedores, empresas del grupo, facturas pendientes de recibir o de formalizar",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "403",
+        "400"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "404",
+      "nombre": "Proveedores, empresas asociadas",
+      "subgrupo": "40",
+      "descripcion": "Deudas con empresas multigrupo o asociadas en su papel de proveedores, incluso documentadas en efectos. Funciona como la 400.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran materias primas a una empresa asociada por 2.000 € más 420 € de IVA, a pagar en 30 días.",
+        "asiento": [
+          {
+            "cuenta": "601",
+            "nombre": "Compras de materias primas",
+            "debe": 2000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 420
+          },
+          {
+            "cuenta": "404",
+            "nombre": "Proveedores, empresas asociadas",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "403",
+        "434"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "405",
+      "nombre": "Proveedores, otras partes vinculadas",
+      "subgrupo": "40",
+      "descripcion": "Deudas con otras partes vinculadas (por ejemplo, una empresa del administrador) en su papel de proveedores. Funciona como la 400.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos (letras, pagarés), con abono a la 401.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Por los «rappels» concedidos por el proveedor, con abono a la 609.",
+        "Por los descuentos por pronto pago fuera de factura, con abono a la 606.",
+        "Por las devoluciones de compras, con abono a la 608.",
+        "Por los envases y embalajes devueltos con facultad de devolución, con abono a la 406."
+      ],
+      "seAbona": [
+        "Al recibir conforme las compras, con cargo al subgrupo 60.",
+        "Por los envases y embalajes facturados con facultad de devolución, con cargo a la 406.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran mercaderías a una empresa de un socio por 1.000 € más 210 € de IVA, a pagar en 30 días.",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 1000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 210
+          },
+          {
+            "cuenta": "405",
+            "nombre": "Proveedores, otras partes vinculadas",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "435"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "406",
+      "nombre": "Envases y embalajes a devolver a proveedores",
+      "subgrupo": "40",
+      "descripcion": "Envases y embalajes que el proveedor ha facturado con derecho a devolvérselos (por ejemplo, barriles o palés retornables). Resta en el pasivo de la deuda con proveedores.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al recibir las mercaderías que vienen en ellos, con abono a la 400."
+      ],
+      "seAbona": [
+        "Al devolverlos, con cargo a la 400.",
+        "Por los que la empresa decide quedarse y los perdidos o deteriorados, con cargo a la 602."
+      ],
+      "ejemplo": {
+        "operacion": "Un bar recibe cerveza por 300 € y el proveedor le factura 60 € por los barriles retornables (IVA omitido para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 300
+          },
+          {
+            "cuenta": "406",
+            "nombre": "Envases y embalajes a devolver a proveedores",
+            "debe": 60
+          },
+          {
+            "cuenta": "400",
+            "nombre": "Proveedores",
+            "haber": 360
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "602",
+        "437"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "407",
+      "nombre": "Anticipos a proveedores",
+      "subgrupo": "40",
+      "descripcion": "Pagos a cuenta a proveedores antes de recibir las compras. Se presenta en el activo dentro de \"Existencias\".",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las entregas de dinero a los proveedores, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Cuando se reciben conformes las mercaderías, generalmente con cargo al subgrupo 60."
+      ],
+      "ejemplo": {
+        "operacion": "Se entrega por banco a un proveedor un anticipo de 500 € más 105 € de IVA a cuenta de un pedido.",
+        "asiento": [
+          {
+            "cuenta": "407",
+            "nombre": "Anticipos a proveedores",
+            "debe": 500
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 105
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 605
+          }
+        ]
+      },
+      "relacionadas": [
+        "400",
+        "600",
+        "438"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "410",
+      "nombre": "Acreedores por prestaciones de servicios",
+      "subgrupo": "41",
+      "descripcion": "Deudas con quienes prestan servicios a la empresa sin ser proveedores en sentido estricto: asesoría, alquiler, luz, teléfono, publicidad, reparaciones...",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos, con abono a la 411.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir conformes los servicios, generalmente con cargo al subgrupo 62.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Llega la factura mensual de la asesoría: 300 € más 63 € de IVA, con una retención de IRPF del 15 % (45 €).",
+        "asiento": [
+          {
+            "cuenta": "623",
+            "nombre": "Servicios de profesionales independientes",
+            "debe": 300
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 63
+          },
+          {
+            "cuenta": "4751",
+            "nombre": "Hacienda Pública, acreedora por retenciones practicadas",
+            "haber": 45
+          },
+          {
+            "cuenta": "410",
+            "nombre": "Acreedores por prestaciones de servicios",
+            "haber": 318
+          }
+        ]
+      },
+      "relacionadas": [
+        "4100",
+        "411",
+        "623",
+        "4751",
+        "400"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4100",
+      "nombre": "Acreedores por prestaciones de servicios (euros)",
+      "subgrupo": "41",
+      "descripcion": "Acreedores por prestaciones de servicios con facturas en euros. En la práctica, una subcuenta por acreedor.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos, con abono a la 411.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir conformes los servicios, generalmente con cargo al subgrupo 62.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662."
+      ],
+      "ejemplo": {
+        "operacion": "Se paga por banco la factura de la asesoría, 318 €.",
+        "asiento": [
+          {
+            "cuenta": "4100",
+            "nombre": "Acreedores por prestaciones de servicios (euros)",
+            "debe": 318
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 318
+          }
+        ]
+      },
+      "relacionadas": [
+        "410",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4104",
+      "nombre": "Acreedores por prestaciones de servicios, (moneda extranjera)",
+      "subgrupo": "41",
+      "descripcion": "Acreedores por prestaciones de servicios con facturas en moneda extranjera.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al aceptar efectos, con abono a la 411.",
+        "Al pagar total o parcialmente, con abono al subgrupo 57.",
+        "Al cierre, por las diferencias de cambio positivas, con abono a la 768."
+      ],
+      "seAbona": [
+        "Al recibir conformes los servicios, generalmente con cargo al subgrupo 62.",
+        "En su caso, por el gasto financiero devengado, generalmente con cargo a la 662.",
+        "Al cierre, por las diferencias de cambio negativas, con cargo a la 668."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe la factura de una agencia de publicidad de Estados Unidos por el equivalente a 900 € (IVA por inversión del sujeto pasivo omitido para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "627",
+            "nombre": "Publicidad, propaganda y relaciones públicas",
+            "debe": 900
+          },
+          {
+            "cuenta": "4104",
+            "nombre": "Acreedores por prestaciones de servicios, (moneda extranjera)",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "410",
+        "668",
+        "768"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4109",
+      "nombre": "Acreedores por prestaciones de servicios, facturas pendientes de recibir o de formalizar",
+      "subgrupo": "41",
+      "descripcion": "Servicios ya recibidos cuya factura aún no ha llegado o no se ha formalizado (por ejemplo, la luz de diciembre facturada en enero).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando llega la factura, con abono a la 4100."
+      ],
+      "seAbona": [
+        "Por los servicios recibidos pendientes de factura, generalmente con cargo al subgrupo 62."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima en 150 € el consumo eléctrico de diciembre, que se facturará en enero.",
+        "asiento": [
+          {
+            "cuenta": "628",
+            "nombre": "Suministros",
+            "debe": 150
+          },
+          {
+            "cuenta": "4109",
+            "nombre": "Acreedores por prestaciones de servicios, facturas pendientes de recibir o de formalizar",
+            "haber": 150
+          }
+        ]
+      },
+      "relacionadas": [
+        "410",
+        "4100",
+        "628"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "411",
+      "nombre": "Acreedores, efectos comerciales a pagar",
+      "subgrupo": "41",
+      "descripcion": "Deudas con acreedores por servicios documentadas en efectos de giro aceptados.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar los efectos a su vencimiento, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al recibir servicios aceptando efectos, con cargo al subgrupo 62.",
+        "Al aceptar efectos por una deuda de la 410, generalmente con cargo a la 410."
+      ],
+      "ejemplo": {
+        "operacion": "Se acepta un pagaré a 90 días por una reparación de 1.210 € que se debía.",
+        "asiento": [
+          {
+            "cuenta": "410",
+            "nombre": "Acreedores por prestaciones de servicios",
+            "debe": 1210
+          },
+          {
+            "cuenta": "411",
+            "nombre": "Acreedores, efectos comerciales a pagar",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "410",
+        "401"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "419",
+      "nombre": "Acreedores por operaciones en común",
+      "subgrupo": "41",
+      "descripcion": "Deudas con los partícipes de operaciones en común (cuentas en participación del Código de Comercio y similares).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar las deudas, con abono al subgrupo 57.",
+        "Como gestor, por la pérdida atribuible a los no gestores mientras su saldo sea acreedor, con abono a la 7510.",
+        "Como partícipe no gestor, por el beneficio que le corresponde, con abono a la 7511."
+      ],
+      "seAbona": [
+        "Como gestor, por las aportaciones recibidas, generalmente con cargo al subgrupo 57.",
+        "Como gestor, por el beneficio atribuible a los no gestores, con cargo a la 6510.",
+        "Como no gestor, por la pérdida que le corresponde cuando su saldo pasa a ser acreedor, con cargo a la 6511."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa, como gestora de una cuenta en participación, recibe por banco 10.000 € de un partícipe.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 10000
+          },
+          {
+            "cuenta": "419",
+            "nombre": "Acreedores por operaciones en común",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "449",
+        "6510",
+        "7510"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "430",
+      "nombre": "Clientes",
+      "subgrupo": "43",
+      "descripcion": "Derechos de cobro sobre los compradores de mercaderías y productos, y sobre los usuarios de los servicios que son actividad principal de la empresa. Es la cuenta del día a día de las ventas a crédito.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa vende mercaderías por 2.000 € más 420 € de IVA, cobrables a 30 días.",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 2420
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 2000
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 420
+          }
+        ]
+      },
+      "relacionadas": [
+        "4300",
+        "431",
+        "436",
+        "700",
+        "477"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4300",
+      "nombre": "Clientes (euros)",
+      "subgrupo": "43",
+      "descripcion": "Clientes con facturas en euros. En la práctica, una subcuenta por cliente.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por transferencia la factura de 2.420 € de un cliente.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 2420
+          },
+          {
+            "cuenta": "4300",
+            "nombre": "Clientes (euros)",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4304",
+      "nombre": "Clientes (moneda extranjera)",
+      "subgrupo": "43",
+      "descripcion": "Clientes con facturas en moneda extranjera.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762.",
+        "Al cierre, por las diferencias de cambio positivas, con abono a la 768."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432.",
+        "Al cierre, por las diferencias de cambio negativas, con cargo a la 668."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende a un cliente de Suiza por el equivalente a 3.000 € (exportación exenta de IVA).",
+        "asiento": [
+          {
+            "cuenta": "4304",
+            "nombre": "Clientes (moneda extranjera)",
+            "debe": 3000
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "668",
+        "768"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4309",
+      "nombre": "Clientes, facturas pendientes de formalizar",
+      "subgrupo": "43",
+      "descripcion": "Ventas ya realizadas cuya factura aún no se ha emitido o formalizado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas pendientes de facturar, con abono al subgrupo 70."
+      ],
+      "seAbona": [
+        "Al emitir la factura, con cargo a la 4300."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se ha entregado mercancía por 900 € que se facturará en enero.",
+        "asiento": [
+          {
+            "cuenta": "4309",
+            "nombre": "Clientes, facturas pendientes de formalizar",
+            "debe": 900
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "4300",
+        "700"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "431",
+      "nombre": "Clientes, efectos comerciales a cobrar",
+      "subgrupo": "43",
+      "descripcion": "Créditos con clientes documentados en efectos aceptados (letras, pagarés). Se separa por la situación del efecto: en cartera, descontado, en gestión de cobro o impagado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por ventas en que el cliente acepta efectos, con abono al subgrupo 70.",
+        "Cuando el cliente acepta efectos por un crédito previo, generalmente con abono a la 430."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 436.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente acepta una letra a 60 días por los 2.420 € que debía.",
+        "asiento": [
+          {
+            "cuenta": "4310",
+            "nombre": "Efectos comerciales en cartera",
+            "debe": 2420
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "4310",
+        "4311",
+        "4312",
+        "4315",
+        "5208"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4310",
+      "nombre": "Efectos comerciales en cartera",
+      "subgrupo": "43",
+      "descripcion": "Efectos aceptados por clientes que la empresa guarda en su poder hasta el vencimiento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por ventas en que el cliente acepta efectos, con abono al subgrupo 70.",
+        "Cuando el cliente acepta efectos por un crédito previo, generalmente con abono a la 430."
+      ],
+      "seAbona": [
+        "Al descontarlos o enviarlos al banco en gestión de cobro, con cargo a la 4311 o 4312.",
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 436.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa lleva al banco a descontar una letra de 2.420 € que tenía en cartera.",
+        "asiento": [
+          {
+            "cuenta": "4311",
+            "nombre": "Efectos comerciales descontados",
+            "debe": 2420
+          },
+          {
+            "cuenta": "4310",
+            "nombre": "Efectos comerciales en cartera",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "431",
+        "4311",
+        "4312"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4311",
+      "nombre": "Efectos comerciales descontados",
+      "subgrupo": "43",
+      "descripcion": "Efectos de clientes que se han descontado en el banco (el banco anticipa el dinero). Mientras no venzan, la financiación recibida es una deuda en la 5208.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al descontar un efecto que estaba en cartera, con abono a la 4310."
+      ],
+      "seAbona": [
+        "Al vencimiento del efecto atendido por el cliente, con cargo a la 5208.",
+        "Si resulta impagado, con cargo a la 4315."
+      ],
+      "ejemplo": {
+        "operacion": "Vence la letra descontada de 2.420 € y el cliente la paga: se cancelan el efecto y la deuda con el banco.",
+        "asiento": [
+          {
+            "cuenta": "5208",
+            "nombre": "Deudas por efectos descontados",
+            "debe": 2420
+          },
+          {
+            "cuenta": "4311",
+            "nombre": "Efectos comerciales descontados",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "4310",
+        "4315",
+        "5208",
+        "665"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4312",
+      "nombre": "Efectos comerciales en gestión de cobro",
+      "subgrupo": "43",
+      "descripcion": "Efectos de clientes entregados al banco solo para que los cobre a su vencimiento (gestión de cobro), sin anticipo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al enviar al banco un efecto que estaba en cartera, con abono a la 4310."
+      ],
+      "seAbona": [
+        "Al cobrarse el efecto, con cargo al subgrupo 57.",
+        "Si resulta impagado, con cargo a la 4315."
+      ],
+      "ejemplo": {
+        "operacion": "El banco cobra una letra de 1.000 € enviada en gestión de cobro y cobra 5 € de comisión.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 995
+          },
+          {
+            "cuenta": "626",
+            "nombre": "Servicios bancarios y similares",
+            "debe": 5
+          },
+          {
+            "cuenta": "4312",
+            "nombre": "Efectos comerciales en gestión de cobro",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "4310",
+        "4315",
+        "626"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4315",
+      "nombre": "Efectos comerciales impagados",
+      "subgrupo": "43",
+      "descripcion": "Efectos de clientes que no se pagaron a su vencimiento y que todavía no se consideran de dudoso cobro.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando un efecto descontado o en gestión de cobro resulta impagado (contrapartida 4311 o 4312)."
+      ],
+      "seAbona": [
+        "Al cobrarlo más tarde, con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436."
+      ],
+      "ejemplo": {
+        "operacion": "Una letra en gestión de cobro de 1.000 € resulta impagada.",
+        "asiento": [
+          {
+            "cuenta": "4315",
+            "nombre": "Efectos comerciales impagados",
+            "debe": 1000
+          },
+          {
+            "cuenta": "4312",
+            "nombre": "Efectos comerciales en gestión de cobro",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "4311",
+        "4312",
+        "436"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "432",
+      "nombre": "Clientes, operaciones de «factoring»",
+      "subgrupo": "43",
+      "descripcion": "Créditos con clientes cedidos en «factoring» cuando la empresa sigue asumiendo sustancialmente sus riesgos (factoring con recurso). La financiación recibida se registra como deuda en la 5209.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al ceder los derechos de cobro, generalmente con abono a la 430."
+      ],
+      "seAbona": [
+        "Al pasarlos a dudoso cobro, con cargo a la 436.",
+        "Por la parte incobrable, con cargo a la 650.",
+        "Al vencimiento de los cobros atendidos, con cargo a la 5209."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa cede con recurso a una entidad de factoring facturas de clientes por 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "432",
+            "nombre": "Clientes, operaciones de «factoring»",
+            "debe": 5000
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "5209",
+        "665"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "433",
+      "nombre": "Clientes, empresas del grupo",
+      "subgrupo": "43",
+      "descripcion": "Créditos con empresas del grupo en su papel de clientes, incluidos efectos y factoring con recurso. Funciona como la 430. Se puede usar por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden productos a una empresa del grupo por 4.000 € más 840 € de IVA, cobrables a 60 días.",
+        "asiento": [
+          {
+            "cuenta": "4330",
+            "nombre": "Clientes empresas del grupo (euros)",
+            "debe": 4840
+          },
+          {
+            "cuenta": "701",
+            "nombre": "Ventas de productos terminados",
+            "haber": 4000
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 840
+          }
+        ]
+      },
+      "relacionadas": [
+        "4330",
+        "403",
+        "430",
+        "4933"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4330",
+      "nombre": "Clientes empresas del grupo (euros)",
+      "subgrupo": "43",
+      "descripcion": "Clientes del grupo con facturas en euros.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por banco la factura de 4.840 € de una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 4840
+          },
+          {
+            "cuenta": "4330",
+            "nombre": "Clientes empresas del grupo (euros)",
+            "haber": 4840
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "430"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4331",
+      "nombre": "Efectos comerciales a cobrar, empresas del grupo",
+      "subgrupo": "43",
+      "descripcion": "Créditos con empresas del grupo clientes documentados en efectos aceptados.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por ventas en que el cliente acepta efectos, con abono al subgrupo 70.",
+        "Cuando el cliente acepta efectos por un crédito previo, generalmente con abono a la 430."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 436.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa del grupo acepta una letra por los 4.840 € que debe.",
+        "asiento": [
+          {
+            "cuenta": "4331",
+            "nombre": "Efectos comerciales a cobrar, empresas del grupo",
+            "debe": 4840
+          },
+          {
+            "cuenta": "4330",
+            "nombre": "Clientes empresas del grupo (euros)",
+            "haber": 4840
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "4330"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4332",
+      "nombre": "Clientes empresas del grupo, operaciones de «factoring»",
+      "subgrupo": "43",
+      "descripcion": "Créditos con empresas del grupo clientes cedidos en «factoring» con recurso.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al ceder los derechos de cobro, generalmente con abono a la 4330."
+      ],
+      "seAbona": [
+        "Al pasarlos a dudoso cobro, con cargo a la 4336.",
+        "Al vencimiento de los cobros atendidos, con cargo a la 5209."
+      ],
+      "ejemplo": {
+        "operacion": "Se ceden con recurso a una entidad de factoring 3.000 € de facturas de una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "4332",
+            "nombre": "Clientes empresas del grupo, operaciones de «factoring»",
+            "debe": 3000
+          },
+          {
+            "cuenta": "4330",
+            "nombre": "Clientes empresas del grupo (euros)",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "4330"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4334",
+      "nombre": "Clientes empresas del grupo (moneda extranjera)",
+      "subgrupo": "43",
+      "descripcion": "Clientes del grupo con facturas en moneda extranjera.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende a una filial en Reino Unido por el equivalente a 6.000 € (exportación exenta de IVA).",
+        "asiento": [
+          {
+            "cuenta": "4334",
+            "nombre": "Clientes empresas del grupo (moneda extranjera)",
+            "debe": 6000
+          },
+          {
+            "cuenta": "701",
+            "nombre": "Ventas de productos terminados",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "4330"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4336",
+      "nombre": "Clientes empresas del grupo de dudoso cobro",
+      "subgrupo": "43",
+      "descripcion": "Saldos de empresas del grupo clientes que razonablemente se consideran de dudoso cobro.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los saldos de dudoso cobro, con abono a las cuentas de clientes del grupo."
+      ],
+      "seAbona": [
+        "Por las insolvencias firmes, con cargo a la 650.",
+        "Al cobrarlos, con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa del grupo en dificultades no paga una factura de 2.000 €, que pasa a dudoso cobro.",
+        "asiento": [
+          {
+            "cuenta": "4336",
+            "nombre": "Clientes empresas del grupo de dudoso cobro",
+            "debe": 2000
+          },
+          {
+            "cuenta": "4330",
+            "nombre": "Clientes empresas del grupo (euros)",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "4330"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4337",
+      "nombre": "Envases y embalajes a devolver a clientes, empresas del grupo",
+      "subgrupo": "43",
+      "descripcion": "Envases y embalajes facturados a empresas del grupo clientes con derecho a devolverlos. Resta del crédito con ellas, como la 437.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al recibir los envases devueltos, con abono a la cuenta del cliente.",
+        "Si vence el plazo sin devolución, con abono a la 704."
+      ],
+      "seAbona": [
+        "Al enviar las mercaderías en envases facturados, con cargo a la cuenta del cliente."
+      ],
+      "ejemplo": {
+        "operacion": "Se facturan 100 € de envases retornables junto con una venta a una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "4330",
+            "nombre": "Clientes empresas del grupo (euros)",
+            "debe": 100
+          },
+          {
+            "cuenta": "4337",
+            "nombre": "Envases y embalajes a devolver a clientes, empresas del grupo",
+            "haber": 100
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "4330"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4339",
+      "nombre": "Clientes empresas del grupo, facturas pendientes de formalizar",
+      "subgrupo": "43",
+      "descripcion": "Ventas a empresas del grupo realizadas y pendientes de facturar.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas pendientes de facturar, con abono al subgrupo 70."
+      ],
+      "seAbona": [
+        "Al emitir la factura, con cargo a la 4330."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se han entregado a una empresa del grupo productos por 1.200 € sin factura.",
+        "asiento": [
+          {
+            "cuenta": "4339",
+            "nombre": "Clientes empresas del grupo, facturas pendientes de formalizar",
+            "debe": 1200
+          },
+          {
+            "cuenta": "701",
+            "nombre": "Ventas de productos terminados",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "4330"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "434",
+      "nombre": "Clientes, empresas asociadas",
+      "subgrupo": "43",
+      "descripcion": "Créditos con empresas multigrupo o asociadas en su papel de clientes. Funciona como la 430.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden mercaderías a una empresa asociada por 1.500 € más 315 € de IVA, cobrables a 30 días.",
+        "asiento": [
+          {
+            "cuenta": "434",
+            "nombre": "Clientes, empresas asociadas",
+            "debe": 1815
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 1500
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 315
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "433",
+        "404",
+        "4934"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "435",
+      "nombre": "Clientes, otras partes vinculadas",
+      "subgrupo": "43",
+      "descripcion": "Créditos con otras partes vinculadas en su papel de clientes. Funciona como la 430.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las ventas, con abono al subgrupo 70.",
+        "Por los envases y embalajes facturados con facultad de devolución, con abono a la 437.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el cliente acepta efectos, con cargo a la 431.",
+        "Al cobrar o ceder en firme el crédito, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 436.",
+        "Por la parte definitivamente incobrable, con cargo a la 650.",
+        "Por «rappels» a clientes (709), descuentos por pronto pago fuera de factura (706) y devoluciones de ventas (708).",
+        "Por los envases devueltos facturados con facultad de devolución, con cargo a la 437.",
+        "Al cederlo en «factoring» con recurso, con cargo a la 432."
+      ],
+      "ejemplo": {
+        "operacion": "Se prestan servicios a una sociedad de un socio por 800 € más 168 € de IVA, cobrables a 30 días.",
+        "asiento": [
+          {
+            "cuenta": "435",
+            "nombre": "Clientes, otras partes vinculadas",
+            "debe": 968
+          },
+          {
+            "cuenta": "705",
+            "nombre": "Prestaciones de servicios",
+            "haber": 800
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 168
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "405",
+        "4935"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "436",
+      "nombre": "Clientes de dudoso cobro",
+      "subgrupo": "43",
+      "descripcion": "Saldos de clientes (incluidos efectos y factoring con recurso) que razonablemente se consideran de dudoso cobro: impagos reiterados, concurso del cliente, reclamación judicial...",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los saldos de dudoso cobro, con abono a la 430, 431 o 432."
+      ],
+      "seAbona": [
+        "Por las insolvencias firmes, con cargo a la 650.",
+        "Por el cobro total, con cargo al subgrupo 57.",
+        "Por el cobro parcial: lo cobrado con cargo al subgrupo 57 y lo incobrable con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente que debe 1.210 € entra en concurso de acreedores y su saldo pasa a dudoso cobro.",
+        "asiento": [
+          {
+            "cuenta": "436",
+            "nombre": "Clientes de dudoso cobro",
+            "debe": 1210
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "650",
+        "490",
+        "694"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "437",
+      "nombre": "Envases y embalajes a devolver por clientes",
+      "subgrupo": "43",
+      "descripcion": "Envases y embalajes facturados a clientes con derecho a devolverlos. Resta en el activo del saldo de clientes.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al recibir los envases devueltos, con abono a la 430.",
+        "Si pasa el plazo sin devolución, con abono a la 704."
+      ],
+      "seAbona": [
+        "Al enviar las mercaderías en esos envases, con cargo a la 430."
+      ],
+      "ejemplo": {
+        "operacion": "Una embotelladora vende bebidas por 500 € y factura 50 € de cajas retornables (IVA omitido para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 550
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 500
+          },
+          {
+            "cuenta": "437",
+            "nombre": "Envases y embalajes a devolver por clientes",
+            "haber": 50
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "704",
+        "406"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "438",
+      "nombre": "Anticipos de clientes",
+      "subgrupo": "43",
+      "descripcion": "Cobros a cuenta recibidos de clientes antes de entregarles la mercancía o prestar el servicio.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al entregar las mercaderías o prestar el servicio, generalmente con abono al subgrupo 70."
+      ],
+      "seAbona": [
+        "Por los cobros recibidos, con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente paga por adelantado 1.000 € más 210 € de IVA a cuenta de un pedido.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 1210
+          },
+          {
+            "cuenta": "438",
+            "nombre": "Anticipos de clientes",
+            "haber": 1000
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 210
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "700",
+        "407",
+        "181"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "440",
+      "nombre": "Deudores",
+      "subgrupo": "44",
+      "descripcion": "Créditos con quienes compran servicios que no son la actividad principal de la empresa (por ejemplo, el alquiler de un local que le sobra) y con otros deudores de tráfico.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la prestación de servicios que no son actividad principal, con abono al subgrupo 75.",
+        "Por donaciones o legados de explotación concedidos, con abono al subgrupo 74.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el deudor acepta efectos, con cargo a la 441.",
+        "Al cobrar, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Una pyme alquila un almacén que no usa y factura al inquilino 600 € más 126 € de IVA, con retención del 19 % (114 €).",
+        "asiento": [
+          {
+            "cuenta": "440",
+            "nombre": "Deudores",
+            "debe": 612
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 114
+          },
+          {
+            "cuenta": "752",
+            "nombre": "Ingresos por arrendamientos",
+            "haber": 600
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 126
+          }
+        ]
+      },
+      "relacionadas": [
+        "4400",
+        "441",
+        "752",
+        "430"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4400",
+      "nombre": "Deudores (euros)",
+      "subgrupo": "44",
+      "descripcion": "Deudores con facturas en euros.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la prestación de servicios que no son actividad principal, con abono al subgrupo 75.",
+        "Por donaciones o legados de explotación concedidos, con abono al subgrupo 74.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Cuando el deudor acepta efectos, con cargo a la 441.",
+        "Al cobrar, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por banco al inquilino el alquiler pendiente de 612 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 612
+          },
+          {
+            "cuenta": "4400",
+            "nombre": "Deudores (euros)",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "440",
+        "572"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4404",
+      "nombre": "Deudores (moneda extranjera)",
+      "subgrupo": "44",
+      "descripcion": "Deudores con facturas en moneda extranjera.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la prestación de servicios que no son actividad principal, con abono al subgrupo 75.",
+        "Por donaciones o legados de explotación concedidos, con abono al subgrupo 74.",
+        "En su caso, por el ingreso financiero devengado, generalmente con abono a la 762.",
+        "Al cierre, por las diferencias de cambio positivas, con abono a la 768."
+      ],
+      "seAbona": [
+        "Cuando el deudor acepta efectos, con cargo a la 441.",
+        "Al cobrar, generalmente con cargo al subgrupo 57.",
+        "Al pasarlo a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650.",
+        "Al cierre, por las diferencias de cambio negativas, con cargo a la 668."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un crédito con un deudor en dólares vale 30 € menos en euros.",
+        "asiento": [
+          {
+            "cuenta": "668",
+            "nombre": "Diferencias negativas de cambio",
+            "debe": 30
+          },
+          {
+            "cuenta": "4404",
+            "nombre": "Deudores (moneda extranjera)",
+            "haber": 30
+          }
+        ]
+      },
+      "relacionadas": [
+        "440",
+        "668",
+        "768"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4409",
+      "nombre": "Deudores, facturas pendientes de formalizar",
+      "subgrupo": "44",
+      "descripcion": "Servicios ya prestados a deudores pendientes de facturar.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los servicios pendientes de facturar, generalmente con abono al subgrupo 75."
+      ],
+      "seAbona": [
+        "Al emitir la factura, con cargo a la 4400."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre está pendiente de facturar una comisión de 400 € por intermediar en una operación.",
+        "asiento": [
+          {
+            "cuenta": "4409",
+            "nombre": "Deudores, facturas pendientes de formalizar",
+            "debe": 400
+          },
+          {
+            "cuenta": "759",
+            "nombre": "Ingresos por servicios diversos",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "440",
+        "4400",
+        "759"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "441",
+      "nombre": "Deudores, efectos comerciales a cobrar",
+      "subgrupo": "44",
+      "descripcion": "Créditos con deudores documentados en efectos aceptados. Se separa, como la 431, en cartera, descontados, en gestión de cobro e impagados.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por servicios en que el deudor acepta efectos, con abono al subgrupo 75.",
+        "Cuando el deudor acepta efectos por un crédito previo, generalmente con abono a la 440."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Un deudor acepta un pagaré por los 612 € que debe.",
+        "asiento": [
+          {
+            "cuenta": "4410",
+            "nombre": "Deudores, efectos comerciales en cartera",
+            "debe": 612
+          },
+          {
+            "cuenta": "440",
+            "nombre": "Deudores",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "4410",
+        "4411",
+        "4412",
+        "4415",
+        "431"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4410",
+      "nombre": "Deudores, efectos comerciales en cartera",
+      "subgrupo": "44",
+      "descripcion": "Efectos aceptados por deudores que la empresa guarda en su poder.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por servicios en que el deudor acepta efectos, con abono al subgrupo 75.",
+        "Cuando el deudor acepta efectos por un crédito previo, generalmente con abono a la 440."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Se lleva a descontar al banco un pagaré de un deudor de 612 €.",
+        "asiento": [
+          {
+            "cuenta": "4411",
+            "nombre": "Deudores, efectos comerciales descontados",
+            "debe": 612
+          },
+          {
+            "cuenta": "4410",
+            "nombre": "Deudores, efectos comerciales en cartera",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "441",
+        "4411"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4411",
+      "nombre": "Deudores, efectos comerciales descontados",
+      "subgrupo": "44",
+      "descripcion": "Efectos de deudores descontados en el banco. La financiación recibida es una deuda en la 5208 hasta el vencimiento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los efectos que pasan a esta situación (desde otras cuentas de la 441)."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Vence el pagaré descontado de 612 € y el deudor lo paga.",
+        "asiento": [
+          {
+            "cuenta": "5208",
+            "nombre": "Deudas por efectos descontados",
+            "debe": 612
+          },
+          {
+            "cuenta": "4411",
+            "nombre": "Deudores, efectos comerciales descontados",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "4410",
+        "5208",
+        "4311"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4412",
+      "nombre": "Deudores, efectos comerciales en gestión de cobro",
+      "subgrupo": "44",
+      "descripcion": "Efectos de deudores entregados al banco en gestión de cobro.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los efectos que pasan a esta situación (desde otras cuentas de la 441)."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "El banco cobra un pagaré de 612 € de un deudor enviado en gestión de cobro.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 612
+          },
+          {
+            "cuenta": "4412",
+            "nombre": "Deudores, efectos comerciales en gestión de cobro",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "4410",
+        "4415"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4415",
+      "nombre": "Deudores, efectos comerciales impagados",
+      "subgrupo": "44",
+      "descripcion": "Efectos de deudores impagados a su vencimiento que aún no se consideran de dudoso cobro.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los efectos que pasan a esta situación (desde otras cuentas de la 441)."
+      ],
+      "seAbona": [
+        "Al cobrar los efectos a su vencimiento, con cargo al subgrupo 57.",
+        "Al pasarlos a dudoso cobro, con cargo a la 446.",
+        "Por la parte incobrable, con cargo a la 650."
+      ],
+      "ejemplo": {
+        "operacion": "Resulta impagado un pagaré de un deudor de 612 € enviado en gestión de cobro.",
+        "asiento": [
+          {
+            "cuenta": "4415",
+            "nombre": "Deudores, efectos comerciales impagados",
+            "debe": 612
+          },
+          {
+            "cuenta": "4412",
+            "nombre": "Deudores, efectos comerciales en gestión de cobro",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "4411",
+        "4412",
+        "446"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "446",
+      "nombre": "Deudores de dudoso cobro",
+      "subgrupo": "44",
+      "descripcion": "Saldos de deudores del subgrupo 44 (incluidos efectos) que razonablemente se consideran de dudoso cobro. Funciona como la 436.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los saldos de dudoso cobro, con abono a la 440 o 441."
+      ],
+      "seAbona": [
+        "Por las insolvencias firmes, con cargo a la 650.",
+        "Por el cobro total o parcial, con cargo al subgrupo 57 (y a la 650 por lo incobrable)."
+      ],
+      "ejemplo": {
+        "operacion": "El inquilino del almacén deja de pagar y su deuda de 612 € pasa a dudoso cobro.",
+        "asiento": [
+          {
+            "cuenta": "446",
+            "nombre": "Deudores de dudoso cobro",
+            "debe": 612
+          },
+          {
+            "cuenta": "440",
+            "nombre": "Deudores",
+            "haber": 612
+          }
+        ]
+      },
+      "relacionadas": [
+        "440",
+        "436",
+        "650"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "449",
+      "nombre": "Deudores por operaciones en común",
+      "subgrupo": "44",
+      "descripcion": "Créditos con los partícipes de operaciones en común (cuentas en participación y similares).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Como no gestor, por las aportaciones realizadas, generalmente con abono al subgrupo 57.",
+        "Como gestor, por la pérdida atribuible a los no gestores cuando su saldo pasa a ser deudor, con abono a la 7510.",
+        "Como no gestor, por el beneficio que le corresponde, con abono a la 7511."
+      ],
+      "seAbona": [
+        "Al cobrar, con cargo al subgrupo 57.",
+        "Como gestor, por el beneficio atribuible a los no gestores mientras su saldo sea deudor, con cargo a la 6510.",
+        "Como no gestor, por la pérdida que le corresponde, con cargo a la 6511."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa aporta por banco 10.000 € como partícipe no gestor en una cuenta en participación.",
+        "asiento": [
+          {
+            "cuenta": "449",
+            "nombre": "Deudores por operaciones en común",
+            "debe": 10000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "419",
+        "7511",
+        "6511"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "460",
+      "nombre": "Anticipos de remuneraciones",
+      "subgrupo": "46",
+      "descripcion": "Anticipos de nómina entregados a los trabajadores, que se descuentan de la siguiente nómina. Los préstamos al personal van a la 544 o la 254.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al entregar el anticipo, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al descontarlo de la nómina devengada, con cargo al subgrupo 64."
+      ],
+      "ejemplo": {
+        "operacion": "Se adelantan por banco 300 € de la nómina a un trabajador.",
+        "asiento": [
+          {
+            "cuenta": "460",
+            "nombre": "Anticipos de remuneraciones",
+            "debe": 300
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "465",
+        "640",
+        "544"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "465",
+      "nombre": "Remuneraciones pendientes de pago",
+      "subgrupo": "46",
+      "descripcion": "Sueldos e indemnizaciones devengados y pendientes de pagar al personal (el neto de la nómina).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar las remuneraciones, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por las remuneraciones devengadas y no pagadas, con cargo a las cuentas 640 y 641."
+      ],
+      "ejemplo": {
+        "operacion": "Nómina del mes: sueldo bruto 2.000 €, retención IRPF 240 €, Seguridad Social del trabajador 130 €; queda un neto de 1.630 € pendiente de pago.",
+        "asiento": [
+          {
+            "cuenta": "640",
+            "nombre": "Sueldos y salarios",
+            "debe": 2000
+          },
+          {
+            "cuenta": "4751",
+            "nombre": "Hacienda Pública, acreedora por retenciones practicadas",
+            "haber": 240
+          },
+          {
+            "cuenta": "476",
+            "nombre": "Organismos de la Seguridad Social, acreedores",
+            "haber": 130
+          },
+          {
+            "cuenta": "465",
+            "nombre": "Remuneraciones pendientes de pago",
+            "haber": 1630
+          }
+        ]
+      },
+      "relacionadas": [
+        "640",
+        "4751",
+        "476",
+        "460"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "466",
+      "nombre": "Remuneraciones mediante sistemas de aportación definida pendientes de pago",
+      "subgrupo": "46",
+      "descripcion": "Aportaciones pendientes de pago a una entidad externa (plan de pensiones, mutualidad) por compromisos de jubilación de aportación definida con el personal.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar las aportaciones pendientes, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por las aportaciones devengadas y no pagadas, con cargo a la 643."
+      ],
+      "ejemplo": {
+        "operacion": "Se devenga la aportación mensual de 200 € al plan de pensiones de empleo de los trabajadores, que se pagará el mes siguiente.",
+        "asiento": [
+          {
+            "cuenta": "643",
+            "nombre": "Retribuciones a largo plazo mediante sistemas de aportación definida",
+            "debe": 200
+          },
+          {
+            "cuenta": "466",
+            "nombre": "Remuneraciones mediante sistemas de aportación definida pendientes de pago",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "643",
+        "140"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "470",
+      "nombre": "Hacienda Pública, deudora por diversos conceptos",
+      "subgrupo": "47",
+      "descripcion": "Créditos con las Administraciones Públicas (salvo la Seguridad Social): devoluciones de impuestos, IVA a compensar o devolver, subvenciones concedidas... Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los créditos que nacen (ver 4700, 4708 y 4709)."
+      ],
+      "seAbona": [
+        "Al cobrarlos o compensarlos (ver 4700, 4708 y 4709)."
+      ],
+      "ejemplo": {
+        "operacion": "En la liquidación trimestral el IVA soportado (900 €) supera al repercutido (600 €): quedan 300 € a compensar.",
+        "asiento": [
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 600
+          },
+          {
+            "cuenta": "4700",
+            "nombre": "Hacienda Pública, deudora por IVA",
+            "debe": 300
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "4700",
+        "4708",
+        "4709",
+        "475"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4700",
+      "nombre": "Hacienda Pública, deudora por IVA",
+      "subgrupo": "47",
+      "descripcion": "Exceso del IVA soportado deducible sobre el IVA repercutido en una liquidación: lo que Hacienda \"debe\" a la empresa, para compensar o devolver.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al terminar el periodo de liquidación, por el exceso de IVA soportado, con abono a la 472."
+      ],
+      "seAbona": [
+        "Al compensarlo en una liquidación posterior, con cargo a la 477.",
+        "Si Hacienda lo devuelve, con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "En el trimestre siguiente se compensan los 300 € pendientes con el IVA repercutido.",
+        "asiento": [
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 300
+          },
+          {
+            "cuenta": "4700",
+            "nombre": "Hacienda Pública, deudora por IVA",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "472",
+        "477",
+        "4750"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4708",
+      "nombre": "Hacienda Pública, deudora por subvenciones concedidas",
+      "subgrupo": "47",
+      "descripcion": "Subvenciones concedidas por la Administración pendientes de cobro.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al concederse la subvención, generalmente con abono a la 172, a la 740 o al subgrupo 94."
+      ],
+      "seAbona": [
+        "Al cobrarla, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a la empresa una subvención de 2.000 € para pagar gastos de explotación del ejercicio.",
+        "asiento": [
+          {
+            "cuenta": "4708",
+            "nombre": "Hacienda Pública, deudora por subvenciones concedidas",
+            "debe": 2000
+          },
+          {
+            "cuenta": "740",
+            "nombre": "Subvenciones, donaciones y legados a la explotación",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "740",
+        "172",
+        "130"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4709",
+      "nombre": "Hacienda Pública, deudora por devolución de impuestos",
+      "subgrupo": "47",
+      "descripcion": "Impuestos que Hacienda tiene que devolver a la empresa: retenciones y pagos a cuenta en exceso, cuotas recuperadas de ejercicios anteriores, otros impuestos.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las retenciones y pagos a cuenta a devolver, con abono a la 473.",
+        "Por cuotas de ejercicios anteriores recuperadas, con abono a la 6300 (o a la 8300).",
+        "Por devoluciones de otros impuestos registrados como gasto, con abono a la 636."
+      ],
+      "seAbona": [
+        "Al cobrar la devolución, con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "En el impuesto sobre sociedades, las retenciones y pagos a cuenta (1.500 €) superan la cuota (1.000 €): hay 500 € a devolver.",
+        "asiento": [
+          {
+            "cuenta": "6300",
+            "nombre": "Impuesto corriente",
+            "debe": 1000
+          },
+          {
+            "cuenta": "4709",
+            "nombre": "Hacienda Pública, deudora por devolución de impuestos",
+            "debe": 500
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "473",
+        "6300",
+        "4752"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "471",
+      "nombre": "Organismos de la Seguridad Social, deudores",
+      "subgrupo": "47",
+      "descripcion": "Créditos con la Seguridad Social por prestaciones que la empresa adelanta a los trabajadores (por ejemplo, la incapacidad temporal en pago delegado).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las prestaciones a cargo de la Seguridad Social que paga la empresa, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al cancelar el crédito (normalmente compensándolo en el pago de cuotas, con cargo a la 476)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa paga a un trabajador de baja 400 € de prestación por incapacidad temporal a cargo de la Seguridad Social.",
+        "asiento": [
+          {
+            "cuenta": "471",
+            "nombre": "Organismos de la Seguridad Social, deudores",
+            "debe": 400
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "476",
+        "642"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "472",
+      "nombre": "Hacienda Pública, IVA soportado",
+      "subgrupo": "47",
+      "descripcion": "IVA soportado deducible en compras y gastos. Al final de cada periodo se compensa con el IVA repercutido.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el IVA deducible al devengarse, con abono a proveedores, acreedores o al subgrupo 57.",
+        "Por las regularizaciones positivas de la prorrata, con abono a la 639.",
+        "Por alteraciones de precios u operaciones anuladas, según corresponda."
+      ],
+      "seAbona": [
+        "En la liquidación del periodo, con cargo a la 477; si queda saldo, se traspasa a la 4700.",
+        "Por las regularizaciones negativas de la prorrata, con cargo a la 634.",
+        "Por descuentos, devoluciones o anulaciones posteriores, según corresponda."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran mercaderías por 1.000 € más 210 € de IVA, que se pagan al contado por banco.",
+        "asiento": [
+          {
+            "cuenta": "600",
+            "nombre": "Compras de mercaderías",
+            "debe": 1000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 210
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "477",
+        "4700",
+        "4750",
+        "634",
+        "639"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "473",
+      "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+      "subgrupo": "47",
+      "descripcion": "Retenciones que le practican a la empresa (por ejemplo, en alquileres o intereses cobrados) y pagos a cuenta del impuesto sobre sociedades.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la retención o pago a cuenta, generalmente con abono a cuentas del grupo 5 y del subgrupo 76."
+      ],
+      "seAbona": [
+        "Al liquidar el impuesto sobre sociedades, hasta la cuota, con cargo a la 6300 (o a la 8300).",
+        "Por el exceso a devolver, con cargo a la 4709."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa presenta el pago fraccionado del impuesto sobre sociedades e ingresa 800 € por banco.",
+        "asiento": [
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 800
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "4709",
+        "4752",
+        "6300"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "474",
+      "nombre": "Activos por impuesto diferido",
+      "subgrupo": "47",
+      "descripcion": "Activos por impuesto diferido: diferencias temporarias deducibles, bases imponibles negativas y deducciones pendientes de aplicar en el impuesto sobre beneficios. Va en el activo no corriente. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los activos por impuesto diferido que surgen o aumentan (ver 4740, 4742 y 4745)."
+      ],
+      "seAbona": [
+        "Por su reducción o aplicación (ver 4740, 4742 y 4745)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa tiene una pérdida fiscal de 10.000 € y reconoce un crédito por su compensación futura al 25 %: 2.500 €.",
+        "asiento": [
+          {
+            "cuenta": "4745",
+            "nombre": "Crédito por pérdidas a compensar del ejercicio",
+            "debe": 2500
+          },
+          {
+            "cuenta": "6301",
+            "nombre": "Impuesto diferido",
+            "haber": 2500
+          }
+        ]
+      },
+      "relacionadas": [
+        "4740",
+        "4742",
+        "4745",
+        "479",
+        "6301"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4740",
+      "nombre": "Activos por diferencias temporarias deducibles",
+      "subgrupo": "47",
+      "descripcion": "Activos por diferencias temporarias deducibles: gastos contables que fiscalmente se deducirán en años futuros, lo que hará pagar menos impuesto entonces.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el activo originado en el ejercicio, generalmente con abono a la 6301 (o a la 8301 si nace en patrimonio neto).",
+        "Por su aumento, generalmente con abono a la 638 (o a la 838)."
+      ],
+      "seAbona": [
+        "Por su reducción, generalmente con cargo a la 633 (o a la 833).",
+        "Al revertir la diferencia, generalmente con cargo a la 6301 (o a la 8301)."
+      ],
+      "ejemplo": {
+        "operacion": "Una amortización contable de 2.000 € no es deducible este año pero lo será más adelante; al 25 % surge un activo de 500 €.",
+        "asiento": [
+          {
+            "cuenta": "4740",
+            "nombre": "Activos por diferencias temporarias deducibles",
+            "debe": 500
+          },
+          {
+            "cuenta": "6301",
+            "nombre": "Impuesto diferido",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "474",
+        "6301",
+        "479"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4742",
+      "nombre": "Derechos por deducciones y bonificaciones pendientes de aplicar",
+      "subgrupo": "47",
+      "descripcion": "Deducciones y bonificaciones del impuesto sobre beneficios obtenidas y pendientes de aplicar en años futuros.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la deducción o bonificación obtenida en el ejercicio, generalmente con abono a la 6301.",
+        "Por su aumento, generalmente con abono a la 638."
+      ],
+      "seAbona": [
+        "Por su disminución, generalmente con cargo a la 633.",
+        "Al aplicarla en la liquidación, generalmente con cargo a la 6301."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa genera una deducción por I+D de 1.200 € que no puede aplicar este año por falta de cuota.",
+        "asiento": [
+          {
+            "cuenta": "4742",
+            "nombre": "Derechos por deducciones y bonificaciones pendientes de aplicar",
+            "debe": 1200
+          },
+          {
+            "cuenta": "6301",
+            "nombre": "Impuesto diferido",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "474",
+        "6301"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4745",
+      "nombre": "Crédito por pérdidas a compensar del ejercicio",
+      "subgrupo": "47",
+      "descripcion": "Crédito fiscal por las bases imponibles negativas (pérdidas fiscales) del ejercicio pendientes de compensar.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el crédito derivado de la base imponible negativa del ejercicio, generalmente con abono a la 6301.",
+        "Por su aumento, generalmente con abono a la 638."
+      ],
+      "seAbona": [
+        "Por su reducción, generalmente con cargo a la 633.",
+        "Al compensar la base negativa en años siguientes, generalmente con cargo a la 6301."
+      ],
+      "ejemplo": {
+        "operacion": "Al año siguiente la empresa gana dinero y compensa la pérdida fiscal anterior, aplicando el crédito de 2.500 €.",
+        "asiento": [
+          {
+            "cuenta": "6301",
+            "nombre": "Impuesto diferido",
+            "debe": 2500
+          },
+          {
+            "cuenta": "4745",
+            "nombre": "Crédito por pérdidas a compensar del ejercicio",
+            "haber": 2500
+          }
+        ]
+      },
+      "relacionadas": [
+        "474",
+        "6301",
+        "121"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "475",
+      "nombre": "Hacienda Pública, acreedora por conceptos fiscales",
+      "subgrupo": "47",
+      "descripcion": "Impuestos pendientes de pagar a las Administraciones Públicas, como contribuyente o como retenedor: IVA a ingresar, retenciones practicadas, impuesto sobre sociedades... Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagar (ver 4750, 4751, 4752 y 4758)."
+      ],
+      "seAbona": [
+        "Al devengarse la deuda (ver 4750, 4751, 4752 y 4758)."
+      ],
+      "ejemplo": {
+        "operacion": "En la liquidación trimestral el IVA repercutido (2.100 €) supera al soportado (1.300 €): hay 800 € a ingresar.",
+        "asiento": [
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 2100
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "haber": 1300
+          },
+          {
+            "cuenta": "4750",
+            "nombre": "Hacienda Pública, acreedora por IVA",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "4750",
+        "4751",
+        "4752",
+        "4758",
+        "470"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4750",
+      "nombre": "Hacienda Pública, acreedora por IVA",
+      "subgrupo": "47",
+      "descripcion": "Exceso del IVA repercutido sobre el soportado en una liquidación: el IVA a ingresar en Hacienda (modelo 303).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagarlo, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al terminar el periodo de liquidación, por el exceso de IVA repercutido, con cargo a la 477."
+      ],
+      "ejemplo": {
+        "operacion": "Se ingresan por banco los 800 € del modelo 303 del trimestre.",
+        "asiento": [
+          {
+            "cuenta": "4750",
+            "nombre": "Hacienda Pública, acreedora por IVA",
+            "debe": 800
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "477",
+        "472",
+        "4700"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4751",
+      "nombre": "Hacienda Pública, acreedora por retenciones practicadas",
+      "subgrupo": "47",
+      "descripcion": "Retenciones practicadas por la empresa (IRPF de nóminas, profesionales, alquileres...) pendientes de ingresar en Hacienda (modelos 111 y 115).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al ingresarlas, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al practicar la retención, con cargo a cuentas de los grupos 4, 5 o 6."
+      ],
+      "ejemplo": {
+        "operacion": "Se ingresan por banco las retenciones del trimestre (modelo 111): 720 €.",
+        "asiento": [
+          {
+            "cuenta": "4751",
+            "nombre": "Hacienda Pública, acreedora por retenciones practicadas",
+            "debe": 720
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 720
+          }
+        ]
+      },
+      "relacionadas": [
+        "465",
+        "410",
+        "640",
+        "623"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4752",
+      "nombre": "Hacienda Pública, acreedora por impuesto sobre sociedades",
+      "subgrupo": "47",
+      "descripcion": "Impuesto sobre sociedades pendiente de pago (cuota a ingresar).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagarlo, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por la cuota a ingresar, generalmente con cargo a la 6300 (y, en su caso, a la 8300)."
+      ],
+      "ejemplo": {
+        "operacion": "La cuota del impuesto sobre sociedades es de 3.000 € y se han hecho pagos a cuenta por 800 €: quedan 2.200 € a ingresar.",
+        "asiento": [
+          {
+            "cuenta": "6300",
+            "nombre": "Impuesto corriente",
+            "debe": 3000
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "haber": 800
+          },
+          {
+            "cuenta": "4752",
+            "nombre": "Hacienda Pública, acreedora por impuesto sobre sociedades",
+            "haber": 2200
+          }
+        ]
+      },
+      "relacionadas": [
+        "6300",
+        "473",
+        "4709"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4758",
+      "nombre": "Hacienda Pública, acreedora por subvenciones a reintegrar",
+      "subgrupo": "47",
+      "descripcion": "Subvenciones que la empresa tiene que devolver a Hacienda por no cumplir sus condiciones.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al reintegrarlas, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por la subvención que hay que devolver, generalmente con cargo a la 172 o la 522."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa no cumple las condiciones de una subvención reintegrable de 5.000 € y debe devolverla.",
+        "asiento": [
+          {
+            "cuenta": "172",
+            "nombre": "Deudas a largo plazo transformables en subvenciones, donaciones y legados",
+            "debe": 5000
+          },
+          {
+            "cuenta": "4758",
+            "nombre": "Hacienda Pública, acreedora por subvenciones a reintegrar",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "172",
+        "522",
+        "4708"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "476",
+      "nombre": "Organismos de la Seguridad Social, acreedores",
+      "subgrupo": "47",
+      "descripcion": "Deudas con la Seguridad Social: cuotas a cargo de la empresa y las retenidas a los trabajadores, pendientes de ingresar.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al pagarlas, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por las cuotas a cargo de la empresa, con cargo a la 642.",
+        "Por las cuotas retenidas al personal, con cargo a la 465 o la 640."
+      ],
+      "ejemplo": {
+        "operacion": "Se registra la Seguridad Social a cargo de la empresa del mes: 640 €.",
+        "asiento": [
+          {
+            "cuenta": "642",
+            "nombre": "Seguridad Social a cargo de la empresa",
+            "debe": 640
+          },
+          {
+            "cuenta": "476",
+            "nombre": "Organismos de la Seguridad Social, acreedores",
+            "haber": 640
+          }
+        ]
+      },
+      "relacionadas": [
+        "642",
+        "465",
+        "640",
+        "471"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "477",
+      "nombre": "Hacienda Pública, IVA repercutido",
+      "subgrupo": "47",
+      "descripcion": "IVA repercutido a los clientes en las ventas y servicios. Al final de cada periodo se compensa con el soportado.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "En la liquidación del periodo, por el IVA soportado que se compensa, con abono a la 472; si queda saldo, se traspasa a la 4750.",
+        "Por descuentos, devoluciones o anulaciones posteriores, según corresponda."
+      ],
+      "seAbona": [
+        "Por el IVA repercutido al devengarse, con cargo a clientes, deudores o al subgrupo 57.",
+        "Por el autoconsumo del empresario individual, con cargo a la 550.",
+        "Por alteraciones de precios posteriores, según corresponda."
+      ],
+      "ejemplo": {
+        "operacion": "Un comercio vende al contado por 500 € más 105 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "570",
+            "nombre": "Caja, euros",
+            "debe": 605
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 500
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 105
+          }
+        ]
+      },
+      "relacionadas": [
+        "472",
+        "4750",
+        "4700",
+        "430"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "479",
+      "nombre": "Pasivos por diferencias temporarias imponibles",
+      "subgrupo": "47",
+      "descripcion": "Pasivos por diferencias temporarias imponibles: impuesto que se pagará en años futuros por diferencias entre la contabilidad y el impuesto. Va en el pasivo no corriente.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por su reducción, generalmente con abono a la 638 (o a la 838).",
+        "Al cancelarse, generalmente con abono a la 6301 (o a la 8301)."
+      ],
+      "seAbona": [
+        "Por el pasivo originado en el ejercicio, generalmente con cargo a la 6301 (o a la 8301 si nace en patrimonio neto).",
+        "Por su aumento, generalmente con cargo a la 633 (o a la 833)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa aplica libertad de amortización fiscal: deduce 4.000 € más que en contabilidad; al 25 % surge un pasivo de 1.000 €.",
+        "asiento": [
+          {
+            "cuenta": "6301",
+            "nombre": "Impuesto diferido",
+            "debe": 1000
+          },
+          {
+            "cuenta": "479",
+            "nombre": "Pasivos por diferencias temporarias imponibles",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "4740",
+        "6301",
+        "8301"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "480",
+      "nombre": "Gastos anticipados",
+      "subgrupo": "48",
+      "descripcion": "Gastos contabilizados en el ejercicio que se cierra pero que corresponden al siguiente (por ejemplo, la parte de un seguro anual que cubre meses del año próximo).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, con abono a las cuentas del grupo 6 que registraron esos gastos."
+      ],
+      "seAbona": [
+        "Al principio del ejercicio siguiente, con cargo a cuentas del grupo 6."
+      ],
+      "ejemplo": {
+        "operacion": "El 1 de octubre se pagó un seguro anual de 1.200 €; al cierre, 900 € corresponden al año siguiente.",
+        "asiento": [
+          {
+            "cuenta": "480",
+            "nombre": "Gastos anticipados",
+            "debe": 900
+          },
+          {
+            "cuenta": "625",
+            "nombre": "Primas de seguros",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "485",
+        "625"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "485",
+      "nombre": "Ingresos anticipados",
+      "subgrupo": "48",
+      "descripcion": "Ingresos contabilizados en el ejercicio que se cierra pero que corresponden al siguiente (por ejemplo, alquileres cobrados por adelantado).",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al principio del ejercicio siguiente, con abono a cuentas del grupo 7."
+      ],
+      "seAbona": [
+        "Al cierre, con cargo a las cuentas del grupo 7 que registraron esos ingresos."
+      ],
+      "ejemplo": {
+        "operacion": "En diciembre se facturaron y cobraron 600 € de alquiler de enero; al cierre se periodifican.",
+        "asiento": [
+          {
+            "cuenta": "752",
+            "nombre": "Ingresos por arrendamientos",
+            "debe": 600
+          },
+          {
+            "cuenta": "485",
+            "nombre": "Ingresos anticipados",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "480",
+        "752",
+        "181"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "490",
+      "nombre": "Deterioro de valor de créditos por operaciones comerciales",
+      "subgrupo": "49",
+      "descripcion": "Correcciones por deterioro de créditos comerciales (clientes y deudores) por riesgo de impago. Resta en el activo. Puede calcularse de forma global al cierre o cliente a cliente durante el año.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Sistema global: al cierre, por la corrección del año anterior, con abono a la 794.",
+        "Sistema individualizado: al dar de baja el saldo dotado o si la pérdida estimada disminuye, con abono a la 794."
+      ],
+      "seAbona": [
+        "Sistema global: al cierre, por la estimación del ejercicio, con cargo a la 694.",
+        "Sistema individualizado: durante el año, por la pérdida que se va estimando, con cargo a la 694."
+      ],
+      "ejemplo": {
+        "operacion": "Por el cliente en concurso que debe 1.210 €, la empresa dota un deterioro del importe sin IVA: 1.000 €.",
+        "asiento": [
+          {
+            "cuenta": "694",
+            "nombre": "Pérdidas por deterioro de créditos por operaciones comerciales",
+            "debe": 1000
+          },
+          {
+            "cuenta": "490",
+            "nombre": "Deterioro de valor de créditos por operaciones comerciales",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "436",
+        "694",
+        "794",
+        "650"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "493",
+      "nombre": "Deterioro de valor de créditos por operaciones comerciales con partes vinculadas",
+      "subgrupo": "49",
+      "descripcion": "Correcciones por deterioro de créditos comerciales con partes vinculadas. Se usa por sus cuentas de 4 cifras, que funcionan como la 490.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Análogo a la 490: por la reversión o la baja del saldo, con abono a la 794."
+      ],
+      "seAbona": [
+        "Análogo a la 490: por el deterioro estimado, con cargo a la 694."
+      ],
+      "ejemplo": {
+        "operacion": "Se estima un deterioro de 1.500 € en el saldo de un cliente que es empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "694",
+            "nombre": "Pérdidas por deterioro de créditos por operaciones comerciales",
+            "debe": 1500
+          },
+          {
+            "cuenta": "4933",
+            "nombre": "Deterioro de valor de créditos por operaciones comerciales con empresas del grupo",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "4933",
+        "4934",
+        "4935",
+        "490"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4933",
+      "nombre": "Deterioro de valor de créditos por operaciones comerciales con empresas del grupo",
+      "subgrupo": "49",
+      "descripcion": "Deterioro de créditos comerciales con empresas del grupo (cuenta 433). Resta en el activo. Funciona como la 490.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la reversión o la baja del saldo dotado, con abono a la 794."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 694."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 1500 € en el saldo de un cliente que es empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "694",
+            "nombre": "Pérdidas por deterioro de créditos por operaciones comerciales",
+            "debe": 1500
+          },
+          {
+            "cuenta": "4933",
+            "nombre": "Deterioro de valor de créditos por operaciones comerciales con empresas del grupo",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "433",
+        "493",
+        "694",
+        "794"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4934",
+      "nombre": "Deterioro de valor de créditos por operaciones comerciales con empresas asociadas",
+      "subgrupo": "49",
+      "descripcion": "Deterioro de créditos comerciales con empresas asociadas (cuenta 434). Resta en el activo. Funciona como la 490.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la reversión o la baja del saldo dotado, con abono a la 794."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 694."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 800 € en el saldo de un cliente que es empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "694",
+            "nombre": "Pérdidas por deterioro de créditos por operaciones comerciales",
+            "debe": 800
+          },
+          {
+            "cuenta": "4934",
+            "nombre": "Deterioro de valor de créditos por operaciones comerciales con empresas asociadas",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "434",
+        "493",
+        "694",
+        "794"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4935",
+      "nombre": "Deterioro de valor de créditos por operaciones comerciales con otras partes vinculadas",
+      "subgrupo": "49",
+      "descripcion": "Deterioro de créditos comerciales con otras partes vinculadas (cuenta 435). Resta en el activo. Funciona como la 490.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la reversión o la baja del saldo dotado, con abono a la 794."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 694."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 400 € en el saldo de un cliente que es otra parte vinculada.",
+        "asiento": [
+          {
+            "cuenta": "694",
+            "nombre": "Pérdidas por deterioro de créditos por operaciones comerciales",
+            "debe": 400
+          },
+          {
+            "cuenta": "4935",
+            "nombre": "Deterioro de valor de créditos por operaciones comerciales con otras partes vinculadas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "435",
+        "493",
+        "694",
+        "794"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "499",
+      "nombre": "Provisiones por operaciones comerciales",
+      "subgrupo": "49",
+      "descripcion": "Provisiones por obligaciones presentes del tráfico comercial: contratos onerosos, devoluciones de ventas, garantías de reparación... Va en el pasivo (no corriente si se cancelará a largo plazo). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la aplicación o el exceso de la provisión (ver 4994 y 4999)."
+      ],
+      "seAbona": [
+        "Al cierre, por la estimación realizada (ver 4994 y 4999)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una tienda de electrodomésticos estima en 700 € el coste de las reparaciones en garantía de lo vendido en el año.",
+        "asiento": [
+          {
+            "cuenta": "6959",
+            "nombre": "Dotación a la provisión para otras operaciones comerciales",
+            "debe": 700
+          },
+          {
+            "cuenta": "4999",
+            "nombre": "Provisión para otras operaciones comerciales",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "4994",
+        "4999",
+        "6954",
+        "6959"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4994",
+      "nombre": "Provisión por contratos onerosos",
+      "subgrupo": "49",
+      "descripcion": "Provisión por contratos onerosos: cuando cumplir un contrato costará más que los beneficios que se esperan de él.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, si se opta por cumplir el contrato, por el exceso de provisión (contrapartida en el subgrupo 79).",
+        "Si se opta por cancelar el contrato, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Al cierre, por la estimación realizada, con cargo a la 6954."
+      ],
+      "ejemplo": {
+        "operacion": "Un contrato de suministro firmado a precio cerrado costará 3.000 € más de lo que se va a cobrar por él.",
+        "asiento": [
+          {
+            "cuenta": "6954",
+            "nombre": "Dotación a la provisión por contratos onerosos",
+            "debe": 3000
+          },
+          {
+            "cuenta": "4994",
+            "nombre": "Provisión por contratos onerosos",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "499",
+        "6954",
+        "7954"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "4999",
+      "nombre": "Provisión para otras operaciones comerciales",
+      "subgrupo": "49",
+      "descripcion": "Provisión para cubrir gastos por devoluciones de ventas, garantías de reparación, revisiones y conceptos similares.",
+      "naturaleza": "pasivo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por la dotación del año anterior (contrapartida en el subgrupo 79)."
+      ],
+      "seAbona": [
+        "Al cierre, por la estimación realizada, con cargo a la 6959."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estiman en 700 € las reparaciones en garantía de los productos vendidos en el año.",
+        "asiento": [
+          {
+            "cuenta": "6959",
+            "nombre": "Dotación a la provisión para otras operaciones comerciales",
+            "debe": 700
+          },
+          {
+            "cuenta": "4999",
+            "nombre": "Provisión para otras operaciones comerciales",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "499",
+        "6959",
+        "7954"
+      ],
+      "pymes": true
+    }
+  ]
+}
