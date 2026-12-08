@@ -14,10 +14,10 @@ export function etiquetaPymes(enPymes) {
 }
 
 export function filaCuenta(c) {
-  const sangria = c.numero.length > 3 ? 'pl-6' : '';
+  const sangria = c.numero.length > 4 ? 'pl-10' : c.numero.length > 3 ? 'pl-6' : '';
   return `<li>
     <a href="#cuenta-${c.numero}" class="flex items-start gap-3 px-3 py-3 ${sangria} hover:bg-indigo-50">
-      <span class="num font-mono font-semibold text-indigo-700 w-12 shrink-0">${c.numero}</span>
+      <span class="num font-mono font-semibold text-indigo-700 w-14 shrink-0">${c.numero}</span>
       <span class="flex-1">${escaparHtml(c.nombre)}</span>
       ${c.pymes ? '' : etiquetaPymes(false)}
     </a>
