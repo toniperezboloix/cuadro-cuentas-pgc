@@ -1,0 +1,4180 @@
+{
+  "grupo": 2,
+  "nombre": "Activo no corriente",
+  "descripcion": "Activos destinados a servir de forma duradera en la actividad de la empresa, incluidas las inversiones financieras que se espera vender, cobrar o realizar en más de un año.",
+  "fuentes": [
+    "PGC: Real Decreto 1514/2007, versión consolidada (BOE), 4ª y 5ª parte",
+    "PGC PYMES: Real Decreto 1515/2007, versión consolidada (BOE), 4ª parte"
+  ],
+  "subgrupos": [
+    {
+      "numero": "20",
+      "nombre": "Inmovilizaciones intangibles",
+      "pymes": true
+    },
+    {
+      "numero": "21",
+      "nombre": "Inmovilizaciones materiales",
+      "pymes": true
+    },
+    {
+      "numero": "22",
+      "nombre": "Inversiones inmobiliarias",
+      "pymes": true
+    },
+    {
+      "numero": "23",
+      "nombre": "Inmovilizaciones materiales en curso",
+      "pymes": true
+    },
+    {
+      "numero": "24",
+      "nombre": "Inversiones financieras a largo plazo en partes vinculadas",
+      "pymes": true
+    },
+    {
+      "numero": "25",
+      "nombre": "Otras inversiones financieras a largo plazo",
+      "pymes": true
+    },
+    {
+      "numero": "26",
+      "nombre": "Fianzas y depósitos constituidos a largo plazo",
+      "pymes": true
+    },
+    {
+      "numero": "28",
+      "nombre": "Amortización acumulada del inmovilizado",
+      "pymes": true
+    },
+    {
+      "numero": "29",
+      "nombre": "Deterioro de valor de activos no corrientes",
+      "pymes": true
+    }
+  ],
+  "cuentas": [
+    {
+      "numero": "200",
+      "nombre": "Investigación",
+      "subgrupo": "20",
+      "descripcion": "Gastos de investigación (búsqueda de conocimientos científicos o técnicos nuevos) que la empresa activa porque cumplen las condiciones de las normas de valoración, ya sea investigación propia o encargada a terceros.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los gastos de investigación que se activan, con abono a la 730."
+      ],
+      "seAbona": [
+        "Por su baja del activo, con cargo a la 670."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, la empresa activa 12.000 € de gastos de un proyecto de investigación que se habían contabilizado como gastos del ejercicio.",
+        "asiento": [
+          {
+            "cuenta": "200",
+            "nombre": "Investigación",
+            "debe": 12000
+          },
+          {
+            "cuenta": "730",
+            "nombre": "Trabajos realizados para el inmovilizado intangible",
+            "haber": 12000
+          }
+        ]
+      },
+      "relacionadas": [
+        "201",
+        "730",
+        "2800",
+        "670"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "201",
+      "nombre": "Desarrollo",
+      "subgrupo": "20",
+      "descripcion": "Gastos de desarrollo activados: aplicación de la investigación a un producto, proceso o sistema concreto hasta que empieza su producción comercial.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los gastos de desarrollo que se activan, con abono a la 730."
+      ],
+      "seAbona": [
+        "Por su baja del activo, con cargo a la 670.",
+        "Si el resultado es positivo y se inscribe en un registro público, con cargo a la 203 o la 206."
+      ],
+      "ejemplo": {
+        "operacion": "El proyecto de desarrollo de un nuevo producto, activado por 30.000 €, termina con éxito y se registra la patente.",
+        "asiento": [
+          {
+            "cuenta": "203",
+            "nombre": "Propiedad industrial",
+            "debe": 30000
+          },
+          {
+            "cuenta": "201",
+            "nombre": "Desarrollo",
+            "haber": 30000
+          }
+        ]
+      },
+      "relacionadas": [
+        "200",
+        "203",
+        "206",
+        "730",
+        "2801"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "202",
+      "nombre": "Concesiones administrativas",
+      "subgrupo": "20",
+      "descripcion": "Gastos para obtener derechos de investigación o explotación otorgados por la Administración (por ejemplo, la concesión de un quiosco o de un servicio público), o el precio pagado por adquirir una concesión transmisible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los gastos para obtener la concesión o por su precio de adquisición, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 670."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa paga por banco 15.000 € a un ayuntamiento por la concesión de explotación de un aparcamiento durante 10 años.",
+        "asiento": [
+          {
+            "cuenta": "202",
+            "nombre": "Concesiones administrativas",
+            "debe": 15000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2802",
+        "2902",
+        "670"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "203",
+      "nombre": "Propiedad industrial",
+      "subgrupo": "20",
+      "descripcion": "Patentes, marcas, modelos de utilidad y otros derechos de propiedad industrial: lo pagado por su propiedad o derecho de uso, y los gastos de desarrollo con éxito que se inscriben en el registro.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la compra a otras empresas, generalmente con abono al subgrupo 57.",
+        "Por los resultados positivos de desarrollo inscritos en el registro, con abono a la 201.",
+        "Por los gastos de inscripción en el registro, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 670."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa registra su marca comercial y paga por banco 1.200 € de tasas y gastos de inscripción.",
+        "asiento": [
+          {
+            "cuenta": "203",
+            "nombre": "Propiedad industrial",
+            "debe": 1200
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "201",
+        "2803",
+        "2903",
+        "670"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "204",
+      "nombre": "Fondo de comercio",
+      "subgrupo": "20",
+      "descripcion": "Exceso del precio pagado en una combinación de negocios (por ejemplo, la compra de un negocio entero) sobre el valor de los activos identificables menos los pasivos asumidos. Solo se reconoce si se ha comprado a título oneroso.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el importe que resulta de aplicar el método de adquisición, generalmente con abono al subgrupo 57 o a la 553."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690.",
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 670."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra un negocio por 100.000 €. Sus activos identificables valen 80.000 € y no hay pasivos: el fondo de comercio es de 20.000 € (los activos se cargan en sus cuentas; aquí solo la parte del fondo de comercio).",
+        "asiento": [
+          {
+            "cuenta": "204",
+            "nombre": "Fondo de comercio",
+            "debe": 20000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 20000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2804",
+        "690",
+        "553"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "205",
+      "nombre": "Derechos de traspaso",
+      "subgrupo": "20",
+      "descripcion": "Lo pagado por los derechos de arrendamiento de un local cuando el nuevo inquilino se subroga en el contrato del anterior (el clásico \"traspaso\" de un local).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el importe de su adquisición, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 670."
+      ],
+      "ejemplo": {
+        "operacion": "Un autónomo paga por banco 18.000 € por el traspaso de un local comercial, más 3.780 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "205",
+            "nombre": "Derechos de traspaso",
+            "debe": 18000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 3780
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 21780
+          }
+        ]
+      },
+      "relacionadas": [
+        "2805",
+        "2905",
+        "670"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "206",
+      "nombre": "Aplicaciones informáticas",
+      "subgrupo": "20",
+      "descripcion": "Programas informáticos comprados o hechos por la propia empresa (propiedad o derecho de uso) y gastos de desarrollo de páginas web que se usarán varios años.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por la compra a otras empresas, generalmente con abono al subgrupo 57.",
+        "Por la elaboración propia, con abono a la 730 y, en su caso, a la 201."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 670."
+      ],
+      "ejemplo": {
+        "operacion": "Una pyme compra un programa de contabilidad y facturación por 2.000 € más 420 € de IVA, que paga por banco.",
+        "asiento": [
+          {
+            "cuenta": "206",
+            "nombre": "Aplicaciones informáticas",
+            "debe": 2000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 420
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "2806",
+        "2906",
+        "217",
+        "730"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "209",
+      "nombre": "Anticipos para inmovilizaciones intangibles",
+      "subgrupo": "20",
+      "descripcion": "Pagos a cuenta entregados a proveedores de inmovilizado intangible antes de recibirlo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las entregas de dinero a los proveedores, con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Cuando se recibe el bien o servicio, generalmente con cargo a las cuentas del subgrupo 20."
+      ],
+      "ejemplo": {
+        "operacion": "Se entregan por banco 1.000 € (más 210 € de IVA) a cuenta del desarrollo de una aplicación a medida.",
+        "asiento": [
+          {
+            "cuenta": "209",
+            "nombre": "Anticipos para inmovilizaciones intangibles",
+            "debe": 1000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 210
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 1210
+          }
+        ]
+      },
+      "relacionadas": [
+        "206",
+        "239"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "210",
+      "nombre": "Terrenos y bienes naturales",
+      "subgrupo": "21",
+      "descripcion": "Terrenos y bienes naturales: solares urbanos, fincas rústicas, otros terrenos, minas y canteras. No se amortizan, salvo casos como las canteras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra un solar para construir la nave de la empresa por 50.000 €, pagado por banco (operación sin IVA, sujeta a ITP, para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "210",
+            "nombre": "Terrenos y bienes naturales",
+            "debe": 50000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 50000
+          }
+        ]
+      },
+      "relacionadas": [
+        "211",
+        "2910",
+        "230"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "211",
+      "nombre": "Construcciones",
+      "subgrupo": "21",
+      "descripcion": "Edificios de la empresa (oficinas, naves, almacenes, locales) sea cual sea su uso dentro de la actividad. Si el inmueble es para alquilar o especular, va al subgrupo 22.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra un local para la actividad por 90.000 € (60.000 € la construcción y 30.000 € el suelo), pagado por banco; impuestos omitidos.",
+        "asiento": [
+          {
+            "cuenta": "211",
+            "nombre": "Construcciones",
+            "debe": 60000
+          },
+          {
+            "cuenta": "210",
+            "nombre": "Terrenos y bienes naturales",
+            "debe": 30000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 90000
+          }
+        ]
+      },
+      "relacionadas": [
+        "210",
+        "2811",
+        "231",
+        "221"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "212",
+      "nombre": "Instalaciones técnicas",
+      "subgrupo": "21",
+      "descripcion": "Instalaciones complejas especializadas del proceso productivo (edificación, maquinaria, piezas y sistemas unidos que funcionan y se amortizan como un todo), incluidos sus repuestos exclusivos.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se instala una línea de envasado completa por 40.000 € más IVA; se paga la mitad y el resto a seis meses.",
+        "asiento": [
+          {
+            "cuenta": "212",
+            "nombre": "Instalaciones técnicas",
+            "debe": 40000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 8400
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 24200
+          },
+          {
+            "cuenta": "523",
+            "nombre": "Proveedores de inmovilizado a corto plazo",
+            "haber": 24200
+          }
+        ]
+      },
+      "relacionadas": [
+        "2812",
+        "232",
+        "215"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "213",
+      "nombre": "Maquinaria",
+      "subgrupo": "21",
+      "descripcion": "Máquinas y bienes de equipo con los que se fabrican o elaboran los productos. Incluye los elementos de transporte interno (carretillas, toros) que no salen a la vía pública.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Un taller compra una máquina por 10.000 € más 2.100 € de IVA y la paga por banco.",
+        "asiento": [
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "debe": 10000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 2100
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 12100
+          }
+        ]
+      },
+      "relacionadas": [
+        "2813",
+        "233",
+        "214",
+        "218"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "214",
+      "nombre": "Utillaje",
+      "subgrupo": "21",
+      "descripcion": "Utensilios y herramientas que se usan solos o con la maquinaria, incluidos moldes y plantillas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22.",
+        "Por la regularización anual tras el recuento físico, con cargo a la 659."
+      ],
+      "ejemplo": {
+        "operacion": "En el recuento de fin de año faltan herramientas valoradas en 300 €.",
+        "asiento": [
+          {
+            "cuenta": "659",
+            "nombre": "Otras pérdidas en gestión corriente",
+            "debe": 300
+          },
+          {
+            "cuenta": "214",
+            "nombre": "Utillaje",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "213",
+        "2814",
+        "659"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "215",
+      "nombre": "Otras instalaciones",
+      "subgrupo": "21",
+      "descripcion": "Otras instalaciones unidas de forma definitiva y que se amortizan como un conjunto, distintas de las técnicas de la 212 (por ejemplo, aire acondicionado, instalación eléctrica o de seguridad de un local).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se instala aire acondicionado en la oficina por 4.000 € más 840 € de IVA, que se pagan por banco.",
+        "asiento": [
+          {
+            "cuenta": "215",
+            "nombre": "Otras instalaciones",
+            "debe": 4000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 840
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 4840
+          }
+        ]
+      },
+      "relacionadas": [
+        "212",
+        "2815"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "216",
+      "nombre": "Mobiliario",
+      "subgrupo": "21",
+      "descripcion": "Muebles, material y equipos de oficina, salvo los equipos informáticos (217).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran mesas y sillas para la oficina por 1.500 € más 315 € de IVA, con pago a 30 días al proveedor.",
+        "asiento": [
+          {
+            "cuenta": "216",
+            "nombre": "Mobiliario",
+            "debe": 1500
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 315
+          },
+          {
+            "cuenta": "523",
+            "nombre": "Proveedores de inmovilizado a corto plazo",
+            "haber": 1815
+          }
+        ]
+      },
+      "relacionadas": [
+        "2816",
+        "217",
+        "523"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "217",
+      "nombre": "Equipos para procesos de información",
+      "subgrupo": "21",
+      "descripcion": "Ordenadores y demás equipos electrónicos. Los programas van a la 206.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran dos ordenadores portátiles por 1.800 € más 378 € de IVA, pagados por banco.",
+        "asiento": [
+          {
+            "cuenta": "217",
+            "nombre": "Equipos para procesos de información",
+            "debe": 1800
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 378
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 2178
+          }
+        ]
+      },
+      "relacionadas": [
+        "2817",
+        "206",
+        "237"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "218",
+      "nombre": "Elementos de transporte",
+      "subgrupo": "21",
+      "descripcion": "Vehículos de todo tipo para transportar personas o mercancías por tierra, mar o aire, salvo el transporte interno de la 213.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se compra una furgoneta de reparto por 20.000 € más 4.200 € de IVA, pagada por banco.",
+        "asiento": [
+          {
+            "cuenta": "218",
+            "nombre": "Elementos de transporte",
+            "debe": 20000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 4200
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 24200
+          }
+        ]
+      },
+      "relacionadas": [
+        "2818",
+        "213"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "219",
+      "nombre": "Otro inmovilizado material",
+      "subgrupo": "21",
+      "descripcion": "Otro inmovilizado material no incluido en las cuentas anteriores, como envases y embalajes reutilizables o repuestos de inmovilizado que se almacenan más de un año.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o el coste de producción, generalmente con abono a los subgrupos 57 o 52 (proveedores de inmovilizado), a la 731 si lo fabrica la propia empresa o al subgrupo 23 al terminar una obra.",
+        "Por cambio de uso, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por su venta o baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 671.",
+        "Por cambio de uso, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran palés y contenedores reutilizables para varios años por 2.000 € más 420 € de IVA, pagados por banco.",
+        "asiento": [
+          {
+            "cuenta": "219",
+            "nombre": "Otro inmovilizado material",
+            "debe": 2000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 420
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 2420
+          }
+        ]
+      },
+      "relacionadas": [
+        "2819",
+        "216"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "220",
+      "nombre": "Inversiones en terrenos y bienes naturales",
+      "subgrupo": "22",
+      "descripcion": "Terrenos que la empresa tiene para obtener rentas o plusvalías, no para su actividad ni para venderlos en el curso ordinario del negocio.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o coste de producción o por cambio de uso, generalmente con abono a los subgrupos 21 o 57, o a la 732."
+      ],
+      "seAbona": [
+        "Por su venta, cambio de uso o baja, generalmente con cargo a los subgrupos 21 o 57 y, si hay pérdida, a la 672."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa compra un solar por 40.000 € para revenderlo dentro de unos años, pagado por banco (impuestos omitidos).",
+        "asiento": [
+          {
+            "cuenta": "220",
+            "nombre": "Inversiones en terrenos y bienes naturales",
+            "debe": 40000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 40000
+          }
+        ]
+      },
+      "relacionadas": [
+        "221",
+        "210",
+        "2920"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "221",
+      "nombre": "Inversiones en construcciones",
+      "subgrupo": "22",
+      "descripcion": "Edificios que la empresa tiene para alquilarlos o para obtener plusvalías, no para usarlos en su actividad.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el precio de adquisición o coste de producción o por cambio de uso, generalmente con abono a los subgrupos 21 o 57, o a la 732."
+      ],
+      "seAbona": [
+        "Por su venta, cambio de uso o baja, generalmente con cargo a los subgrupos 21 o 57 y, si hay pérdida, a la 672."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa deja de usar su antiguo local (coste 60.000 €) y lo destina a alquiler: cambio de uso.",
+        "asiento": [
+          {
+            "cuenta": "221",
+            "nombre": "Inversiones en construcciones",
+            "debe": 60000
+          },
+          {
+            "cuenta": "211",
+            "nombre": "Construcciones",
+            "haber": 60000
+          }
+        ]
+      },
+      "relacionadas": [
+        "211",
+        "282",
+        "2921"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "230",
+      "nombre": "Adaptación de terrenos y bienes naturales",
+      "subgrupo": "23",
+      "descripcion": "Trabajos de adaptación de terrenos (explanación, vallado, drenaje...) en marcha al cierre, antes de que el terreno esté en condiciones de uso.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las obras y trabajos recibidos de terceros, generalmente con abono a proveedores de inmovilizado o al subgrupo 57.",
+        "Por las obras y trabajos hechos por la propia empresa, con abono a la 733."
+      ],
+      "seAbona": [
+        "Al terminar las obras o el montaje, con cargo a las cuentas del subgrupo 21."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa contratada factura 5.000 € más IVA por la explanación de un terreno, que sigue en curso al cierre; pago a 60 días.",
+        "asiento": [
+          {
+            "cuenta": "230",
+            "nombre": "Adaptación de terrenos y bienes naturales",
+            "debe": 5000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 1050
+          },
+          {
+            "cuenta": "523",
+            "nombre": "Proveedores de inmovilizado a corto plazo",
+            "haber": 6050
+          }
+        ]
+      },
+      "relacionadas": [
+        "210",
+        "733"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "231",
+      "nombre": "Construcciones en curso",
+      "subgrupo": "23",
+      "descripcion": "Edificios en construcción al cierre del ejercicio.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las obras y trabajos recibidos de terceros, generalmente con abono a proveedores de inmovilizado o al subgrupo 57.",
+        "Por las obras y trabajos hechos por la propia empresa, con abono a la 733."
+      ],
+      "seAbona": [
+        "Al terminar las obras o el montaje, con cargo a las cuentas del subgrupo 21."
+      ],
+      "ejemplo": {
+        "operacion": "Termina la construcción de la nave: los 150.000 € acumulados en construcciones en curso pasan a construcciones.",
+        "asiento": [
+          {
+            "cuenta": "211",
+            "nombre": "Construcciones",
+            "debe": 150000
+          },
+          {
+            "cuenta": "231",
+            "nombre": "Construcciones en curso",
+            "haber": 150000
+          }
+        ]
+      },
+      "relacionadas": [
+        "211",
+        "733",
+        "239"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "232",
+      "nombre": "Instalaciones técnicas en montaje",
+      "subgrupo": "23",
+      "descripcion": "Instalaciones técnicas que se están montando y aún no funcionan.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las obras y trabajos recibidos de terceros, generalmente con abono a proveedores de inmovilizado o al subgrupo 57.",
+        "Por las obras y trabajos hechos por la propia empresa, con abono a la 733."
+      ],
+      "seAbona": [
+        "Al terminar las obras o el montaje, con cargo a las cuentas del subgrupo 21."
+      ],
+      "ejemplo": {
+        "operacion": "Se recibe la factura del montador de una instalación técnica que sigue sin terminar: 8.000 € más IVA, a pagar en 90 días.",
+        "asiento": [
+          {
+            "cuenta": "232",
+            "nombre": "Instalaciones técnicas en montaje",
+            "debe": 8000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 1680
+          },
+          {
+            "cuenta": "523",
+            "nombre": "Proveedores de inmovilizado a corto plazo",
+            "haber": 9680
+          }
+        ]
+      },
+      "relacionadas": [
+        "212"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "233",
+      "nombre": "Maquinaria en montaje",
+      "subgrupo": "23",
+      "descripcion": "Maquinaria que se está montando y todavía no está en condiciones de funcionamiento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las obras y trabajos recibidos de terceros, generalmente con abono a proveedores de inmovilizado o al subgrupo 57.",
+        "Por las obras y trabajos hechos por la propia empresa, con abono a la 733."
+      ],
+      "seAbona": [
+        "Al terminar las obras o el montaje, con cargo a las cuentas del subgrupo 21."
+      ],
+      "ejemplo": {
+        "operacion": "La propia plantilla monta una máquina; al cierre se activan 3.000 € de costes del montaje aún no terminado.",
+        "asiento": [
+          {
+            "cuenta": "233",
+            "nombre": "Maquinaria en montaje",
+            "debe": 3000
+          },
+          {
+            "cuenta": "733",
+            "nombre": "Trabajos realizados para el inmovilizado material en curso",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "213",
+        "733"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "237",
+      "nombre": "Equipos para procesos de información en montaje",
+      "subgrupo": "23",
+      "descripcion": "Equipos informáticos en fase de montaje o instalación al cierre.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las obras y trabajos recibidos de terceros, generalmente con abono a proveedores de inmovilizado o al subgrupo 57.",
+        "Por las obras y trabajos hechos por la propia empresa, con abono a la 733."
+      ],
+      "seAbona": [
+        "Al terminar las obras o el montaje, con cargo a las cuentas del subgrupo 21."
+      ],
+      "ejemplo": {
+        "operacion": "Termina la instalación de un servidor cuyo coste acumulado es 6.000 €: pasa a equipos para procesos de información.",
+        "asiento": [
+          {
+            "cuenta": "217",
+            "nombre": "Equipos para procesos de información",
+            "debe": 6000
+          },
+          {
+            "cuenta": "237",
+            "nombre": "Equipos para procesos de información en montaje",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "217"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "239",
+      "nombre": "Anticipos para inmovilizaciones materiales",
+      "subgrupo": "23",
+      "descripcion": "Pagos a cuenta a proveedores de inmovilizado material antes de recibir el bien o la obra.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las entregas de dinero a los proveedores, generalmente con abono al subgrupo 57."
+      ],
+      "seAbona": [
+        "Cuando se recibe el bien o la obra, generalmente con cargo a cuentas del subgrupo 23 o del 21."
+      ],
+      "ejemplo": {
+        "operacion": "Se entrega por banco un anticipo de 5.000 € (más 1.050 € de IVA) al concesionario por una furgoneta que se recibirá el mes que viene.",
+        "asiento": [
+          {
+            "cuenta": "239",
+            "nombre": "Anticipos para inmovilizaciones materiales",
+            "debe": 5000
+          },
+          {
+            "cuenta": "472",
+            "nombre": "Hacienda Pública, IVA soportado",
+            "debe": 1050
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 6050
+          }
+        ]
+      },
+      "relacionadas": [
+        "218",
+        "209",
+        "231"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "240",
+      "nombre": "Participaciones a largo plazo en partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Acciones o participaciones a largo plazo en el capital de partes vinculadas (empresas del grupo, asociadas u otras vinculadas). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra o suscripción (ver 2403, 2404 y 2405)."
+      ],
+      "seAbona": [
+        "Por la venta o baja y, en su caso, por deterioro (ver 2403, 2404 y 2405)."
+      ],
+      "ejemplo": {
+        "operacion": "Una sociedad compra el 60 % de una SL (que pasa a ser del grupo) por 30.000 €, pagados por banco.",
+        "asiento": [
+          {
+            "cuenta": "2403",
+            "nombre": "Participaciones a largo plazo en empresas del grupo",
+            "debe": 30000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 30000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2403",
+        "2404",
+        "2405",
+        "249",
+        "293"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2403",
+      "nombre": "Participaciones a largo plazo en empresas del grupo",
+      "subgrupo": "24",
+      "descripcion": "Participaciones a largo plazo en el capital de empresas del grupo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra o suscripción, generalmente con abono al subgrupo 57 y, si queda capital por desembolsar, a la 249.",
+        "Cuando el importe recuperable supera al valor contable, hasta el límite de ajustes negativos previos en patrimonio neto, con abono a la 991."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, hasta el límite de ajustes positivos previos en patrimonio neto, con cargo a la 891.",
+        "Por la venta o baja, generalmente con cargo al subgrupo 57, a la 249 o a la 539 si hay desembolsos pendientes y, si hay pérdida, a la 673."
+      ],
+      "ejemplo": {
+        "operacion": "Se suscriben participaciones de una empresa del grupo por 20.000 €: se desembolsa el 50 % por banco y el resto queda pendiente.",
+        "asiento": [
+          {
+            "cuenta": "2403",
+            "nombre": "Participaciones a largo plazo en empresas del grupo",
+            "debe": 20000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 10000
+          },
+          {
+            "cuenta": "2493",
+            "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas del grupo",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "240",
+        "2493",
+        "2933",
+        "673"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2404",
+      "nombre": "Participaciones a largo plazo en empresas asociadas",
+      "subgrupo": "24",
+      "descripcion": "Participaciones a largo plazo en el capital de empresas asociadas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra o suscripción, generalmente con abono al subgrupo 57 y, si queda capital por desembolsar, a la 249.",
+        "Cuando el importe recuperable supera al valor contable, hasta el límite de ajustes negativos previos en patrimonio neto, con abono a la 992."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, hasta el límite de ajustes positivos previos en patrimonio neto, con cargo a la 892.",
+        "Por la venta o baja, generalmente con cargo al subgrupo 57, a la 249 o a la 539 si hay desembolsos pendientes y, si hay pérdida, a la 673."
+      ],
+      "ejemplo": {
+        "operacion": "Se suscriben participaciones de una empresa asociada por 20.000 €: se desembolsa el 50 % por banco y el resto queda pendiente.",
+        "asiento": [
+          {
+            "cuenta": "2404",
+            "nombre": "Participaciones a largo plazo en empresas asociadas",
+            "debe": 20000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 10000
+          },
+          {
+            "cuenta": "2494",
+            "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas asociadas",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "240",
+        "2494",
+        "2934",
+        "673"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2405",
+      "nombre": "Participaciones a largo plazo en otras partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Participaciones a largo plazo en el capital de otras partes vinculadas (que no son del grupo ni asociadas).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra o suscripción, generalmente con abono al subgrupo 57 y, en su caso, a la 249.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las subidas de valor, con abono a la 900."
+      ],
+      "seAbona": [
+        "Por la venta o baja, generalmente con cargo al subgrupo 57, a la 249 o a la 539 si hay desembolsos pendientes y, si hay pérdida, a la 673.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las bajadas de valor, con cargo a la 800."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran por banco participaciones de una sociedad controlada por el administrador de la empresa por 8.000 €.",
+        "asiento": [
+          {
+            "cuenta": "2405",
+            "nombre": "Participaciones a largo plazo en otras partes vinculadas",
+            "debe": 8000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "240",
+        "2495",
+        "2935",
+        "673"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "241",
+      "nombre": "Valores representativos de deuda a largo plazo de partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Obligaciones, bonos y otros valores de deuda emitidos por partes vinculadas, con vencimiento a más de un año. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra, por el precio sin los intereses explícitos devengados, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 761."
+      ],
+      "seAbona": [
+        "Por la venta, amortización o baja, con cargo al subgrupo 57 y, si hay pérdida, a la 666."
+      ],
+      "ejemplo": {
+        "operacion": "Se compran por banco bonos a cinco años emitidos por una empresa del grupo por 10.000 €.",
+        "asiento": [
+          {
+            "cuenta": "2413",
+            "nombre": "Valores representativos de deuda a largo plazo de empresas del grupo",
+            "debe": 10000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2413",
+        "2414",
+        "2415",
+        "294",
+        "761"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2413",
+      "nombre": "Valores representativos de deuda a largo plazo de empresas del grupo",
+      "subgrupo": "24",
+      "descripcion": "Valores de deuda (obligaciones, bonos...) a más de un año emitidos por empresas del grupo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra, por el precio sin los intereses explícitos devengados, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 761.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las subidas de valor, con abono a la 900 (las diferencias de cambio, a la 768)."
+      ],
+      "seAbona": [
+        "Por la venta, amortización anticipada o baja, con cargo al subgrupo 57 y, si hay pérdida, a la 666.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las bajadas de valor, con cargo a la 800 (las diferencias de cambio, a la 668)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se devengan 300 € de intereses implícitos de bonos de una empresa del grupo que se cobrarán al vencimiento.",
+        "asiento": [
+          {
+            "cuenta": "2413",
+            "nombre": "Valores representativos de deuda a largo plazo de empresas del grupo",
+            "debe": 300
+          },
+          {
+            "cuenta": "761",
+            "nombre": "Ingresos de valores representativos de deuda",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "241",
+        "2943",
+        "761",
+        "666"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2414",
+      "nombre": "Valores representativos de deuda a largo plazo de empresas asociadas",
+      "subgrupo": "24",
+      "descripcion": "Valores de deuda (obligaciones, bonos...) a más de un año emitidos por empresas asociadas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra, por el precio sin los intereses explícitos devengados, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 761.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las subidas de valor, con abono a la 900 (las diferencias de cambio, a la 768)."
+      ],
+      "seAbona": [
+        "Por la venta, amortización anticipada o baja, con cargo al subgrupo 57 y, si hay pérdida, a la 666.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las bajadas de valor, con cargo a la 800 (las diferencias de cambio, a la 668)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se devengan 300 € de intereses implícitos de bonos de una empresa asociada que se cobrarán al vencimiento.",
+        "asiento": [
+          {
+            "cuenta": "2414",
+            "nombre": "Valores representativos de deuda a largo plazo de empresas asociadas",
+            "debe": 300
+          },
+          {
+            "cuenta": "761",
+            "nombre": "Ingresos de valores representativos de deuda",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "241",
+        "2944",
+        "761",
+        "666"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2415",
+      "nombre": "Valores representativos de deuda a largo plazo de otras partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Valores de deuda (obligaciones, bonos...) a más de un año emitidos por otras partes vinculadas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra, por el precio sin los intereses explícitos devengados, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 761.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las subidas de valor, con abono a la 900 (las diferencias de cambio, a la 768)."
+      ],
+      "seAbona": [
+        "Por la venta, amortización anticipada o baja, con cargo al subgrupo 57 y, si hay pérdida, a la 666.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las bajadas de valor, con cargo a la 800 (las diferencias de cambio, a la 668)."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se devengan 300 € de intereses implícitos de bonos de otra parte vinculada que se cobrarán al vencimiento.",
+        "asiento": [
+          {
+            "cuenta": "2415",
+            "nombre": "Valores representativos de deuda a largo plazo de otras partes vinculadas",
+            "debe": 300
+          },
+          {
+            "cuenta": "761",
+            "nombre": "Ingresos de valores representativos de deuda",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "241",
+        "2945",
+        "761",
+        "666"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "242",
+      "nombre": "Créditos a largo plazo a partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Préstamos y otros créditos no comerciales a más de un año concedidos a partes vinculadas, incluidos los de venta de inmovilizado, los de arrendamiento financiero y las imposiciones en entidades de crédito vinculadas. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al conceder el crédito, generalmente con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "La sociedad matriz presta 25.000 € a tres años a una filial, por transferencia.",
+        "asiento": [
+          {
+            "cuenta": "2423",
+            "nombre": "Créditos a largo plazo a empresas del grupo",
+            "debe": 25000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 25000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2423",
+        "2424",
+        "2425",
+        "295",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2423",
+      "nombre": "Créditos a largo plazo a empresas del grupo",
+      "subgrupo": "24",
+      "descripcion": "Préstamos y créditos no comerciales a más de un año concedidos a empresas del grupo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al conceder el crédito, generalmente con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa presta por banco 25.000 € a una empresa del grupo. a devolver en tres años.",
+        "asiento": [
+          {
+            "cuenta": "2423",
+            "nombre": "Créditos a largo plazo a empresas del grupo",
+            "debe": 25000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 25000
+          }
+        ]
+      },
+      "relacionadas": [
+        "242",
+        "2953",
+        "762",
+        "667"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2424",
+      "nombre": "Créditos a largo plazo a empresas asociadas",
+      "subgrupo": "24",
+      "descripcion": "Préstamos y créditos no comerciales a más de un año concedidos a empresas asociadas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al conceder el crédito, generalmente con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa presta por banco 12.000 € a una empresa asociada. a devolver en tres años.",
+        "asiento": [
+          {
+            "cuenta": "2424",
+            "nombre": "Créditos a largo plazo a empresas asociadas",
+            "debe": 12000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 12000
+          }
+        ]
+      },
+      "relacionadas": [
+        "242",
+        "2954",
+        "762",
+        "667"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2425",
+      "nombre": "Créditos a largo plazo a otras partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Préstamos y créditos no comerciales a más de un año concedidos a otras partes vinculadas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al conceder el crédito, generalmente con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa presta por banco 6.000 € a otra parte vinculada. a devolver en tres años.",
+        "asiento": [
+          {
+            "cuenta": "2425",
+            "nombre": "Créditos a largo plazo a otras partes vinculadas",
+            "debe": 6000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "242",
+        "2955",
+        "762",
+        "667"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "249",
+      "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Parte no exigida del capital suscrito en partes vinculadas que la empresa todavía no ha desembolsado. Resta en el activo de la cuenta de participaciones. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se exigen los desembolsos, con abono a la 556, o a la 240 si se venden participaciones no desembolsadas del todo."
+      ],
+      "seAbona": [
+        "Al suscribir o comprar las participaciones, por lo pendiente de desembolsar, con cargo a la 240."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa del grupo exige el 50 % pendiente (10.000 €) de unas participaciones suscritas.",
+        "asiento": [
+          {
+            "cuenta": "2493",
+            "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas del grupo",
+            "debe": 10000
+          },
+          {
+            "cuenta": "556",
+            "nombre": "Desembolsos exigidos sobre participaciones en el patrimonio neto",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2493",
+        "2494",
+        "2495",
+        "240",
+        "556"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2493",
+      "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas del grupo",
+      "subgrupo": "24",
+      "descripcion": "Desembolsos pendientes y no exigidos sobre participaciones a largo plazo en empresas del grupo. Minora la cuenta de participaciones.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los desembolsos que se exigen, con abono a la 556, o a la 240 por los saldos pendientes al vender participaciones no desembolsadas totalmente."
+      ],
+      "seAbona": [
+        "Al suscribir o comprar las participaciones, por el importe pendiente de desembolsar, con cargo a la 240."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa del grupo en la que se participa exige los 10.000 € que quedaban pendientes de desembolso.",
+        "asiento": [
+          {
+            "cuenta": "2493",
+            "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas del grupo",
+            "debe": 10000
+          },
+          {
+            "cuenta": "556",
+            "nombre": "Desembolsos exigidos sobre participaciones en el patrimonio neto",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2403",
+        "240",
+        "556"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2494",
+      "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas asociadas",
+      "subgrupo": "24",
+      "descripcion": "Desembolsos pendientes y no exigidos sobre participaciones a largo plazo en empresas asociadas. Minora la cuenta de participaciones.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los desembolsos que se exigen, con abono a la 556, o a la 240 por los saldos pendientes al vender participaciones no desembolsadas totalmente."
+      ],
+      "seAbona": [
+        "Al suscribir o comprar las participaciones, por el importe pendiente de desembolsar, con cargo a la 240."
+      ],
+      "ejemplo": {
+        "operacion": "Una empresa asociada en la que se participa exige los 10.000 € que quedaban pendientes de desembolso.",
+        "asiento": [
+          {
+            "cuenta": "2494",
+            "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en empresas asociadas",
+            "debe": 10000
+          },
+          {
+            "cuenta": "556",
+            "nombre": "Desembolsos exigidos sobre participaciones en el patrimonio neto",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2404",
+        "240",
+        "556"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2495",
+      "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en otras partes vinculadas",
+      "subgrupo": "24",
+      "descripcion": "Desembolsos pendientes y no exigidos sobre participaciones a largo plazo en otras partes vinculadas. Minora la cuenta de participaciones.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por los desembolsos que se exigen, con abono a la 556, o a la 240 por los saldos pendientes al vender participaciones no desembolsadas totalmente."
+      ],
+      "seAbona": [
+        "Al suscribir o comprar las participaciones, por el importe pendiente de desembolsar, con cargo a la 240."
+      ],
+      "ejemplo": {
+        "operacion": "Otra parte vinculada en la que se participa exige los 10.000 € que quedaban pendientes de desembolso.",
+        "asiento": [
+          {
+            "cuenta": "2495",
+            "nombre": "Desembolsos pendientes sobre participaciones a largo plazo en otras partes vinculadas",
+            "debe": 10000
+          },
+          {
+            "cuenta": "556",
+            "nombre": "Desembolsos exigidos sobre participaciones en el patrimonio neto",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2405",
+        "240",
+        "556"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "250",
+      "nombre": "Inversiones financieras a largo plazo en instrumentos de patrimonio",
+      "subgrupo": "25",
+      "descripcion": "Acciones, participaciones en fondos de inversión u otros instrumentos de patrimonio de empresas no vinculadas que se piensan mantener a largo plazo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra o suscripción, generalmente con abono al subgrupo 57 y, en su caso, a la 259.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las subidas de valor, con abono a la 900."
+      ],
+      "seAbona": [
+        "Por la venta o baja, generalmente con cargo al subgrupo 57, a la 259 o a la 549 si hay desembolsos pendientes y, si hay pérdida, a la 666.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las bajadas de valor, con cargo a la 800."
+      ],
+      "ejemplo": {
+        "operacion": "Una pyme compra por banco acciones de una sociedad cotizada por 5.000 € para mantenerlas a largo plazo.",
+        "asiento": [
+          {
+            "cuenta": "250",
+            "nombre": "Inversiones financieras a largo plazo en instrumentos de patrimonio",
+            "debe": 5000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "259",
+        "2936",
+        "540",
+        "666"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "251",
+      "nombre": "Valores representativos de deuda a largo plazo",
+      "subgrupo": "25",
+      "descripcion": "Obligaciones, bonos y otros valores de deuda a más de un año emitidos por entidades no vinculadas.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "A la compra, por el precio sin los intereses explícitos devengados, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado hasta el valor de reembolso, generalmente con abono a la 761.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las subidas de valor, con abono a la 900."
+      ],
+      "seAbona": [
+        "Por la venta, amortización anticipada o baja, con cargo al subgrupo 57 y, si hay pérdida, a la 666.",
+        "Si se valoran a valor razonable con cambios en el patrimonio neto, por las bajadas de valor, con cargo a la 800."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa compra por banco bonos del Estado a cinco años por 10.000 €.",
+        "asiento": [
+          {
+            "cuenta": "251",
+            "nombre": "Valores representativos de deuda a largo plazo",
+            "debe": 10000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "241",
+        "297",
+        "541",
+        "761"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "252",
+      "nombre": "Créditos a largo plazo",
+      "subgrupo": "25",
+      "descripcion": "Préstamos y otros créditos no comerciales a más de un año concedidos a terceros no vinculados, incluidos los documentados en efectos.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al conceder el crédito, generalmente con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa presta 6.000 € a tres años a otra empresa no vinculada, por transferencia.",
+        "asiento": [
+          {
+            "cuenta": "252",
+            "nombre": "Créditos a largo plazo",
+            "debe": 6000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "242",
+        "298",
+        "542",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "253",
+      "nombre": "Créditos a largo plazo por enajenación de inmovilizado",
+      "subgrupo": "25",
+      "descripcion": "Créditos a más de un año con terceros no vinculados que nacen de vender inmovilizado con cobro aplazado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por el importe del crédito, sin los intereses pactados, con abono a cuentas del grupo 2.",
+        "Por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "A la cancelación anticipada o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende una máquina totalmente amortizada (coste 8.000 €) por 2.000 € cobrables a dos años (IVA omitido): la ganancia es de 2.000 €.",
+        "asiento": [
+          {
+            "cuenta": "253",
+            "nombre": "Créditos a largo plazo por enajenación de inmovilizado",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2813",
+            "nombre": "Amortización acumulada de maquinaria",
+            "debe": 8000
+          },
+          {
+            "cuenta": "213",
+            "nombre": "Maquinaria",
+            "haber": 8000
+          },
+          {
+            "cuenta": "771",
+            "nombre": "Beneficios procedentes del inmovilizado material",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "543",
+        "771",
+        "213"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "254",
+      "nombre": "Créditos a largo plazo al personal",
+      "subgrupo": "25",
+      "descripcion": "Préstamos a más de un año concedidos a empleados que no son partes vinculadas. Funciona como la 252.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al conceder el préstamo, generalmente con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa presta 3.000 € a un trabajador para devolver en tres años, descontándolos de la nómina.",
+        "asiento": [
+          {
+            "cuenta": "254",
+            "nombre": "Créditos a largo plazo al personal",
+            "debe": 3000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "544",
+        "252"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "255",
+      "nombre": "Activos por derivados financieros a largo plazo",
+      "subgrupo": "25",
+      "descripcion": "Derivados financieros con valoración favorable para la empresa y liquidación a más de un año (opciones, futuros, permutas, seguros de cambio...). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por lo pagado al contratar y por las ganancias del ejercicio (ver 2550 y 2553)."
+      ],
+      "seAbona": [
+        "Por las pérdidas del ejercicio y por lo cobrado al liquidar (ver 2550 y 2553)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa paga por banco una prima de 600 € por una opción a dos años que mantiene para negociar.",
+        "asiento": [
+          {
+            "cuenta": "2550",
+            "nombre": "Activos por derivados financieros a largo plazo, cartera de negociación",
+            "debe": 600
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "2550",
+        "2553",
+        "176"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2550",
+      "nombre": "Activos por derivados financieros a largo plazo, cartera de negociación",
+      "subgrupo": "25",
+      "descripcion": "Derivados con valoración favorable mantenidos para negociar, con liquidación a más de un año.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por lo pagado al contratar, generalmente con abono al subgrupo 57.",
+        "Por las ganancias del ejercicio, con abono a la 7630."
+      ],
+      "seAbona": [
+        "Por las pérdidas del ejercicio (hasta el importe registrado), con cargo a la 6630.",
+        "Por lo cobrado al liquidar, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, la opción de negociación gana 250 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "2550",
+            "nombre": "Activos por derivados financieros a largo plazo, cartera de negociación",
+            "debe": 250
+          },
+          {
+            "cuenta": "7630",
+            "nombre": "Beneficios de cartera de negociación",
+            "haber": 250
+          }
+        ]
+      },
+      "relacionadas": [
+        "7630",
+        "6630",
+        "1765"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "2553",
+      "nombre": "Activos por derivados financieros a largo plazo, instrumentos de cobertura",
+      "subgrupo": "25",
+      "descripcion": "Derivados con valoración favorable designados como instrumentos de cobertura, con liquidación a más de un año.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por lo pagado al contratar, generalmente con abono al subgrupo 57.",
+        "En coberturas de valor razonable, por las ganancias del ejercicio.",
+        "En otras coberturas, por las ganancias de la parte eficaz (subgrupo 91) o ineficaz (7633)."
+      ],
+      "seAbona": [
+        "En coberturas de valor razonable, por las pérdidas del ejercicio o al adquirir el activo o asumir el pasivo cubierto.",
+        "En otras coberturas, por las pérdidas de la parte eficaz (subgrupo 81) o ineficaz (6633).",
+        "Por lo cobrado al liquidar, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un derivado de cobertura de flujos de efectivo (cobertura eficaz) gana 900 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "2553",
+            "nombre": "Activos por derivados financieros a largo plazo, instrumentos de cobertura",
+            "debe": 900
+          },
+          {
+            "cuenta": "910",
+            "nombre": "Beneficios por coberturas de flujos de efectivo",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "910",
+        "810",
+        "1340",
+        "1768"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "257",
+      "nombre": "Derechos de reembolso derivados de contratos de seguro relativos a retribuciones a largo plazo al personal",
+      "subgrupo": "25",
+      "descripcion": "Derecho a cobrar de una aseguradora por compromisos de retribuciones a largo plazo con el personal, cuando la póliza no cumple los requisitos para considerarse activo afecto.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Por las primas pagadas, generalmente con abono al subgrupo 57.",
+        "Por ganancias actuariales (950, si son post-empleo).",
+        "Por el rendimiento esperado del derecho de reembolso, con abono a la 767."
+      ],
+      "seAbona": [
+        "Por la disposición del derecho, con cargo a la 140 o al subgrupo 57.",
+        "Por pérdidas actuariales (850, si son post-empleo).",
+        "Por el exceso de valor que suponga un reembolso directo, con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa paga por banco 2.000 € de prima de un seguro que cubre un compromiso de pensiones con su personal.",
+        "asiento": [
+          {
+            "cuenta": "257",
+            "nombre": "Derechos de reembolso derivados de contratos de seguro relativos a retribuciones a largo plazo al personal",
+            "debe": 2000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "140",
+        "767",
+        "850",
+        "950"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "258",
+      "nombre": "Imposiciones a largo plazo",
+      "subgrupo": "25",
+      "descripcion": "Depósitos a plazo en bancos con vencimiento a más de un año. Si el banco es parte vinculada, van a la 242.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al formalizar la imposición, por el importe entregado."
+      ],
+      "seAbona": [
+        "A la recuperación o traspaso anticipado de los fondos."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa coloca 15.000 € de su cuenta corriente en un depósito a plazo a dos años.",
+        "asiento": [
+          {
+            "cuenta": "258",
+            "nombre": "Imposiciones a largo plazo",
+            "debe": 15000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "548",
+        "572",
+        "242"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "259",
+      "nombre": "Desembolsos pendientes sobre participaciones en el patrimonio neto a largo plazo",
+      "subgrupo": "25",
+      "descripcion": "Parte no exigida del capital suscrito en sociedades no vinculadas que la empresa aún no ha desembolsado. Resta en el activo de la cuenta 250.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se exigen los desembolsos, con abono a la 556, o a la 250 si se venden participaciones no desembolsadas del todo."
+      ],
+      "seAbona": [
+        "Al suscribir o comprar las participaciones, por lo pendiente de desembolsar, con cargo a la 250."
+      ],
+      "ejemplo": {
+        "operacion": "Se suscriben acciones de una SA no vinculada por 8.000 €, de los que se desembolsan por banco 2.000 € (el 25 %).",
+        "asiento": [
+          {
+            "cuenta": "250",
+            "nombre": "Inversiones financieras a largo plazo en instrumentos de patrimonio",
+            "debe": 8000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 2000
+          },
+          {
+            "cuenta": "259",
+            "nombre": "Desembolsos pendientes sobre participaciones en el patrimonio neto a largo plazo",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "250",
+        "556",
+        "549"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "260",
+      "nombre": "Fianzas constituidas a largo plazo",
+      "subgrupo": "26",
+      "descripcion": "Dinero entregado como garantía de una obligación a más de un año. El caso típico: la fianza que la empresa paga al alquilar un local.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al constituirla, por su valor razonable, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "Por la cancelación anticipada (devolución), con cargo al subgrupo 57.",
+        "Si se incumple la obligación y se pierde la fianza, con cargo a la 659.",
+        "Al cierre, por la parte que vence a corto, que se traspasa a la 565."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa alquila un local por cinco años y entrega por banco una fianza de dos mensualidades: 1.600 €.",
+        "asiento": [
+          {
+            "cuenta": "260",
+            "nombre": "Fianzas constituidas a largo plazo",
+            "debe": 1600
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 1600
+          }
+        ]
+      },
+      "relacionadas": [
+        "565",
+        "180",
+        "621",
+        "659"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "265",
+      "nombre": "Depósitos constituidos a largo plazo",
+      "subgrupo": "26",
+      "descripcion": "Dinero entregado en depósito irregular (que el receptor puede usar y luego devolver) a más de un año.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al constituirlo, por el efectivo entregado, con abono al subgrupo 57.",
+        "Por el ingreso financiero devengado, generalmente con abono a la 762."
+      ],
+      "seAbona": [
+        "A la cancelación anticipada, con cargo al subgrupo 57.",
+        "Al cierre, por la parte que vence a corto, que se traspasa a la 566."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa entrega por banco un depósito de 1.000 € a tres años a la compañía suministradora de un servicio.",
+        "asiento": [
+          {
+            "cuenta": "265",
+            "nombre": "Depósitos constituidos a largo plazo",
+            "debe": 1000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "566",
+        "260"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "280",
+      "nombre": "Amortización acumulada del inmovilizado intangible",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada del inmovilizado intangible: depreciación ya registrada según un plan sistemático. Resta en el activo del valor de cada intangible. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el intangible, con abono al subgrupo 20."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un programa informático de 2.000 € en 4 años: 500 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 500
+          },
+          {
+            "cuenta": "2806",
+            "nombre": "Amortización acumulada de aplicaciones informáticas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "680",
+        "2806",
+        "290"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2800",
+      "nombre": "Amortización acumulada de investigación",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de investigación (cuenta 200). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 200."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortizan al cierre 2.400 € de unos gastos de investigación activados (12.000 € en 5 años).",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 2400
+          },
+          {
+            "cuenta": "2800",
+            "nombre": "Amortización acumulada de investigación",
+            "haber": 2400
+          }
+        ]
+      },
+      "relacionadas": [
+        "200",
+        "280",
+        "680",
+        "2900"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2801",
+      "nombre": "Amortización acumulada de desarrollo",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de desarrollo (cuenta 201). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 201."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortizan al cierre 6.000 € de un proyecto de desarrollo activado (30.000 € en 5 años).",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 6000
+          },
+          {
+            "cuenta": "2801",
+            "nombre": "Amortización acumulada de desarrollo",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "201",
+        "280",
+        "680",
+        "2901"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2802",
+      "nombre": "Amortización acumulada de concesiones administrativas",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de concesiones administrativas (cuenta 202). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 202."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortiza al cierre una concesión de 15.000 € por 10 años: 1.500 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 1500
+          },
+          {
+            "cuenta": "2802",
+            "nombre": "Amortización acumulada de concesiones administrativas",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "202",
+        "280",
+        "680",
+        "2902"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2803",
+      "nombre": "Amortización acumulada de propiedad industrial",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de propiedad industrial (cuenta 203). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 203."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortiza al cierre una marca registrada de 1.200 € en 10 años: 120 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 120
+          },
+          {
+            "cuenta": "2803",
+            "nombre": "Amortización acumulada de propiedad industrial",
+            "haber": 120
+          }
+        ]
+      },
+      "relacionadas": [
+        "203",
+        "280",
+        "680",
+        "2903"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2804",
+      "nombre": "Amortización acumulada de fondo de comercio",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de fondo de comercio (cuenta 204). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 204."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortiza al cierre un fondo de comercio de 20.000 € en 10 años: 2.000 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2804",
+            "nombre": "Amortización acumulada de fondo de comercio",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "204",
+        "280",
+        "680"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "2805",
+      "nombre": "Amortización acumulada de derechos de traspaso",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de derechos de traspaso (cuenta 205). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 205."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortiza al cierre un traspaso de 18.000 € en 10 años: 1.800 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 1800
+          },
+          {
+            "cuenta": "2805",
+            "nombre": "Amortización acumulada de derechos de traspaso",
+            "haber": 1800
+          }
+        ]
+      },
+      "relacionadas": [
+        "205",
+        "280",
+        "680",
+        "2905"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2806",
+      "nombre": "Amortización acumulada de aplicaciones informáticas",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de aplicaciones informáticas (cuenta 206). Resta en el activo del valor de ese intangible.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 206."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 680."
+      ],
+      "ejemplo": {
+        "operacion": "Se amortiza al cierre un programa de contabilidad de 2.000 € en 4 años: 500 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "680",
+            "nombre": "Amortización del inmovilizado intangible",
+            "debe": 500
+          },
+          {
+            "cuenta": "2806",
+            "nombre": "Amortización acumulada de aplicaciones informáticas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "206",
+        "280",
+        "680",
+        "2906"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "281",
+      "nombre": "Amortización acumulada del inmovilizado material",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada del inmovilizado material: depreciación ya registrada según un plan sistemático. Resta en el activo del valor de cada elemento. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono al subgrupo 21."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza una furgoneta de 20.000 € en 5 años: 4.000 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2818",
+            "nombre": "Amortización acumulada de elementos de transporte",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "681",
+        "2818",
+        "291"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2811",
+      "nombre": "Amortización acumulada de construcciones",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de construcciones (cuenta 211). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 211."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un edificio que costó 60.000 € con una vida útil de 50 años: 1.200 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 1200
+          },
+          {
+            "cuenta": "2811",
+            "nombre": "Amortización acumulada de construcciones",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "211",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2812",
+      "nombre": "Amortización acumulada de instalaciones técnicas",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de instalaciones técnicas (cuenta 212). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 212."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza una instalación técnica que costó 40.000 € con una vida útil de 10 años: 4.000 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2812",
+            "nombre": "Amortización acumulada de instalaciones técnicas",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "212",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2813",
+      "nombre": "Amortización acumulada de maquinaria",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de maquinaria (cuenta 213). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 213."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza una máquina que costó 10.000 € con una vida útil de 10 años: 1.000 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 1000
+          },
+          {
+            "cuenta": "2813",
+            "nombre": "Amortización acumulada de maquinaria",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "213",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2814",
+      "nombre": "Amortización acumulada de utillaje",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de utillaje (cuenta 214). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 214."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un juego de herramientas que costó 1.000 € con una vida útil de 4 años: 250 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 250
+          },
+          {
+            "cuenta": "2814",
+            "nombre": "Amortización acumulada de utillaje",
+            "haber": 250
+          }
+        ]
+      },
+      "relacionadas": [
+        "214",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2815",
+      "nombre": "Amortización acumulada de otras instalaciones",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de otras instalaciones (cuenta 215). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 215."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza una instalación de aire acondicionado que costó 4.000 € con una vida útil de 10 años: 400 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 400
+          },
+          {
+            "cuenta": "2815",
+            "nombre": "Amortización acumulada de otras instalaciones",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "215",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2816",
+      "nombre": "Amortización acumulada de mobiliario",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de mobiliario (cuenta 216). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 216."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un lote de mobiliario de oficina que costó 1.500 € con una vida útil de 10 años: 150 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 150
+          },
+          {
+            "cuenta": "2816",
+            "nombre": "Amortización acumulada de mobiliario",
+            "haber": 150
+          }
+        ]
+      },
+      "relacionadas": [
+        "216",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2817",
+      "nombre": "Amortización acumulada de equipos para procesos de información",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de equipos para procesos de información (cuenta 217). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 217."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un equipo informático que costó 1.800 € con una vida útil de 4 años: 450 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 450
+          },
+          {
+            "cuenta": "2817",
+            "nombre": "Amortización acumulada de equipos para procesos de información",
+            "haber": 450
+          }
+        ]
+      },
+      "relacionadas": [
+        "217",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2818",
+      "nombre": "Amortización acumulada de elementos de transporte",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de elementos de transporte (cuenta 218). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 218."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza una furgoneta que costó 20.000 € con una vida útil de 5 años: 4.000 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2818",
+            "nombre": "Amortización acumulada de elementos de transporte",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "218",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2819",
+      "nombre": "Amortización acumulada de otro inmovilizado material",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de otro inmovilizado material (cuenta 219). Resta en el activo del valor de ese elemento.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja el elemento, con abono a la 219."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 681."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un lote de envases reutilizables que costó 2.000 € con una vida útil de 5 años: 400 € anuales (amortización lineal).",
+        "asiento": [
+          {
+            "cuenta": "681",
+            "nombre": "Amortización del inmovilizado material",
+            "debe": 400
+          },
+          {
+            "cuenta": "2819",
+            "nombre": "Amortización acumulada de otro inmovilizado material",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "219",
+        "281",
+        "681"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "282",
+      "nombre": "Amortización acumulada de las inversiones inmobiliarias",
+      "subgrupo": "28",
+      "descripcion": "Amortización acumulada de las inversiones inmobiliarias (los edificios del subgrupo 22; los terrenos no se amortizan). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando se vende o da de baja la inversión inmobiliaria, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por la dotación anual, con cargo a la 682."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se amortiza un local alquilado a terceros cuya construcción costó 60.000 € a 50 años: 1.200 € anuales.",
+        "asiento": [
+          {
+            "cuenta": "682",
+            "nombre": "Amortización de las inversiones inmobiliarias",
+            "debe": 1200
+          },
+          {
+            "cuenta": "282",
+            "nombre": "Amortización acumulada de las inversiones inmobiliarias",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "221",
+        "682",
+        "292"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "290",
+      "nombre": "Deterioro de valor del inmovilizado intangible",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro del inmovilizado intangible (pérdidas reversibles, distintas de la amortización). Resta en el activo. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro (reversión), con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono al subgrupo 20."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Una concesión administrativa vale 3.000 € menos de lo que figura en libros por un cambio en las condiciones de la explotación.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 3000
+          },
+          {
+            "cuenta": "2902",
+            "nombre": "Deterioro de valor de concesiones administrativas",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "690",
+        "790",
+        "280"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2900",
+      "nombre": "Deterioro de valor de investigación",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de investigación (cuenta 200). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono a la 200."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un proyecto de investigación activado es 1.000 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 1000
+          },
+          {
+            "cuenta": "2900",
+            "nombre": "Deterioro de valor de investigación",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "200",
+        "290",
+        "690",
+        "790"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2901",
+      "nombre": "Deterioro del valor de desarrollo",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de desarrollo (cuenta 201). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono a la 201."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un proyecto de desarrollo activado es 2.500 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 2500
+          },
+          {
+            "cuenta": "2901",
+            "nombre": "Deterioro del valor de desarrollo",
+            "haber": 2500
+          }
+        ]
+      },
+      "relacionadas": [
+        "201",
+        "290",
+        "690",
+        "790"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2902",
+      "nombre": "Deterioro de valor de concesiones administrativas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de concesiones administrativas (cuenta 202). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono a la 202."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de una concesión administrativa es 3.000 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 3000
+          },
+          {
+            "cuenta": "2902",
+            "nombre": "Deterioro de valor de concesiones administrativas",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "202",
+        "290",
+        "690",
+        "790"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2903",
+      "nombre": "Deterioro de valor de propiedad industrial",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de propiedad industrial (cuenta 203). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono a la 203."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de una patente es 400 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 400
+          },
+          {
+            "cuenta": "2903",
+            "nombre": "Deterioro de valor de propiedad industrial",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "203",
+        "290",
+        "690",
+        "790"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2905",
+      "nombre": "Deterioro de valor de derechos de traspaso",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de derechos de traspaso (cuenta 205). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono a la 205."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un traspaso de local es 2.000 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2905",
+            "nombre": "Deterioro de valor de derechos de traspaso",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "205",
+        "290",
+        "690",
+        "790"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2906",
+      "nombre": "Deterioro de valor de aplicaciones informáticas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de aplicaciones informáticas (cuenta 206). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 790.",
+        "Cuando se vende o da de baja el elemento, con abono a la 206."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 690."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un programa informático es 300 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "690",
+            "nombre": "Pérdidas por deterioro del inmovilizado intangible",
+            "debe": 300
+          },
+          {
+            "cuenta": "2906",
+            "nombre": "Deterioro de valor de aplicaciones informáticas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "206",
+        "290",
+        "690",
+        "790"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "291",
+      "nombre": "Deterioro de valor del inmovilizado material",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro del inmovilizado material. Resta en el activo. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro (reversión), con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono al subgrupo 21."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Una máquina queda en parte obsoleta y su valor recuperable es 2.000 € inferior al contable.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2913",
+            "nombre": "Deterioro de valor de maquinaria",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "691",
+        "791",
+        "281"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2910",
+      "nombre": "Deterioro de valor de terrenos y bienes naturales",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de terrenos y bienes naturales (cuenta 210). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 210."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un terreno es 5.000 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 5000
+          },
+          {
+            "cuenta": "2910",
+            "nombre": "Deterioro de valor de terrenos y bienes naturales",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "210",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2911",
+      "nombre": "Deterioro de valor de construcciones",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de construcciones (cuenta 211). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 211."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Desaparecen las causas del deterioro de un edificio registrado el año anterior por 8.000 € y se revierte.",
+        "asiento": [
+          {
+            "cuenta": "2911",
+            "nombre": "Deterioro de valor de construcciones",
+            "debe": 8000
+          },
+          {
+            "cuenta": "791",
+            "nombre": "Reversión del deterioro del inmovilizado material",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "211",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2912",
+      "nombre": "Deterioro de valor de instalaciones técnicas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de instalaciones técnicas (cuenta 212). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 212."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de una instalación técnica es 3.000 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 3000
+          },
+          {
+            "cuenta": "2912",
+            "nombre": "Deterioro de valor de instalaciones técnicas",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "212",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2913",
+      "nombre": "Deterioro de valor de maquinaria",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de maquinaria (cuenta 213). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 213."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de una máquina es 2.000 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2913",
+            "nombre": "Deterioro de valor de maquinaria",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "213",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2914",
+      "nombre": "Deterioro de valor de utillaje",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de utillaje (cuenta 214). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 214."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un juego de herramientas es 200 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 200
+          },
+          {
+            "cuenta": "2914",
+            "nombre": "Deterioro de valor de utillaje",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "214",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2915",
+      "nombre": "Deterioro de valor de otras instalaciones",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de otras instalaciones (cuenta 215). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 215."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de una instalación de aire acondicionado es 500 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 500
+          },
+          {
+            "cuenta": "2915",
+            "nombre": "Deterioro de valor de otras instalaciones",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "215",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2916",
+      "nombre": "Deterioro de valor de mobiliario",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de mobiliario (cuenta 216). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 216."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un lote de mobiliario de oficina es 300 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 300
+          },
+          {
+            "cuenta": "2916",
+            "nombre": "Deterioro de valor de mobiliario",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "216",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2917",
+      "nombre": "Deterioro de valor de equipos para procesos de información",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de equipos para procesos de información (cuenta 217). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 217."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un equipo informático es 400 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 400
+          },
+          {
+            "cuenta": "2917",
+            "nombre": "Deterioro de valor de equipos para procesos de información",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "217",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2918",
+      "nombre": "Deterioro de valor de elementos de transporte",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de elementos de transporte (cuenta 218). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 218."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de una furgoneta es 1.500 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 1500
+          },
+          {
+            "cuenta": "2918",
+            "nombre": "Deterioro de valor de elementos de transporte",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "218",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2919",
+      "nombre": "Deterioro de valor de otro inmovilizado material",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de otro inmovilizado material (cuenta 219). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 791.",
+        "Cuando se vende o da de baja el elemento, con abono a la 219."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 691."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que el valor recuperable de un lote de envases reutilizables es 250 € inferior a su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "691",
+            "nombre": "Pérdidas por deterioro del inmovilizado material",
+            "debe": 250
+          },
+          {
+            "cuenta": "2919",
+            "nombre": "Deterioro de valor de otro inmovilizado material",
+            "haber": 250
+          }
+        ]
+      },
+      "relacionadas": [
+        "219",
+        "291",
+        "691",
+        "791"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "292",
+      "nombre": "Deterioro de valor de las inversiones inmobiliarias",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro de las inversiones inmobiliarias. Resta en el activo. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro (reversión), con abono a la 792.",
+        "Cuando se vende o da de baja el elemento, con abono al subgrupo 22."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 692."
+      ],
+      "ejemplo": {
+        "operacion": "Un local que la empresa tiene alquilado pierde valor por la caída del mercado: 4.000 € por debajo de su valor contable.",
+        "asiento": [
+          {
+            "cuenta": "692",
+            "nombre": "Pérdidas por deterioro de las inversiones inmobiliarias",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2921",
+            "nombre": "Deterioro de valor de construcciones",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "692",
+        "792",
+        "282"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2920",
+      "nombre": "Deterioro de valor de los terrenos y bienes naturales",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de los terrenos y bienes naturales que son inversiones inmobiliarias (cuenta 220). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 792.",
+        "Cuando se vende o da de baja el inmueble, con abono a la 220."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 692."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que un solar mantenido para especular vale 3.000 € menos que su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "692",
+            "nombre": "Pérdidas por deterioro de las inversiones inmobiliarias",
+            "debe": 3000
+          },
+          {
+            "cuenta": "2920",
+            "nombre": "Deterioro de valor de los terrenos y bienes naturales",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "220",
+        "292",
+        "692",
+        "792"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2921",
+      "nombre": "Deterioro de valor de construcciones",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de construcciones que son inversiones inmobiliarias (cuenta 221). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 792.",
+        "Cuando se vende o da de baja el inmueble, con abono a la 221."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 692."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que un local alquilado a terceros vale 4.000 € menos que su valor en libros.",
+        "asiento": [
+          {
+            "cuenta": "692",
+            "nombre": "Pérdidas por deterioro de las inversiones inmobiliarias",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2921",
+            "nombre": "Deterioro de valor de construcciones",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "221",
+        "292",
+        "692",
+        "792"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "293",
+      "nombre": "Deterioro de valor de participaciones a largo plazo",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro de participaciones a largo plazo valoradas en la categoría de \"activos financieros a coste\" (del grupo, asociadas, otras vinculadas y otras empresas). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja las participaciones, con abono al subgrupo 24 o a la 250."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado que se imputa a resultados, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "La filial acumula pérdidas y se estima que la participación en ella (coste 30.000 €) vale 5.000 € menos.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 5000
+          },
+          {
+            "cuenta": "2933",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en empresas del grupo",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2933",
+        "2934",
+        "2935",
+        "2936",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2933",
+      "nombre": "Deterioro de valor de participaciones a largo plazo en empresas del grupo",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de participaciones a largo plazo en empresas del grupo (cuenta 2403). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja las participaciones, con abono a la 2403."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado que se imputa a resultados, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 5.000 € en la participación en una empresa del grupo valorada al coste.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 5000
+          },
+          {
+            "cuenta": "2933",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en empresas del grupo",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2403",
+        "293",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2934",
+      "nombre": "Deterioro de valor de participaciones a largo plazo en empresas asociadas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de participaciones a largo plazo en empresas asociadas (cuenta 2404). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja las participaciones, con abono a la 2404."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado que se imputa a resultados, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 3.000 € en la participación en una empresa asociada valorada al coste.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 3000
+          },
+          {
+            "cuenta": "2934",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en empresas asociadas",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2404",
+        "293",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2935",
+      "nombre": "Deterioro de valor de participaciones a largo plazo en otras partes vinculadas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de participaciones a largo plazo en otras partes vinculadas (cuenta 2405). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja las participaciones, con abono a la 2405."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado que se imputa a resultados, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 1.500 € en la participación en otra parte vinculada valorada al coste.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 1500
+          },
+          {
+            "cuenta": "2935",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en otras partes vinculadas",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "2405",
+        "293",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2936",
+      "nombre": "Deterioro de valor de participaciones a largo plazo en otras empresas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de participaciones a largo plazo en otras empresas (cuenta 250). Resta en el activo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja las participaciones, con abono a la 250."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado que se imputa a resultados, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 800 € en la participación en otra empresa valorada al coste.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 800
+          },
+          {
+            "cuenta": "2936",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en otras empresas",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "250",
+        "293",
+        "696",
+        "796"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "294",
+      "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de partes vinculadas",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro de valores de deuda a largo plazo emitidos por partes vinculadas. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja los valores, con abono al subgrupo 24."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa del grupo emisora de unos bonos atraviesa dificultades: se estima un deterioro de 2.000 €.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2943",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas del grupo",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2943",
+        "2944",
+        "2945",
+        "241",
+        "696"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2943",
+      "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas del grupo",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de valores de deuda a largo plazo emitidos por empresas del grupo (cuenta 2413).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja los valores, con abono al subgrupo 24."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 2.000 € en bonos emitidos por una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2943",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas del grupo",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2413",
+        "294",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2944",
+      "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas asociadas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de valores de deuda a largo plazo emitidos por empresas asociadas (cuenta 2414).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja los valores, con abono al subgrupo 24."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 1.200 € en bonos emitidos por una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 1200
+          },
+          {
+            "cuenta": "2944",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas asociadas",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "2414",
+        "294",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2945",
+      "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de otras partes vinculadas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de valores de deuda a largo plazo emitidos por otras partes vinculadas (cuenta 2415).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja los valores, con abono al subgrupo 24."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 800 € en bonos emitidos por otra parte vinculada.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 800
+          },
+          {
+            "cuenta": "2945",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de otras partes vinculadas",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "2415",
+        "294",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "295",
+      "nombre": "Deterioro de valor de créditos a largo plazo a partes vinculadas",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro de créditos a largo plazo concedidos a partes vinculadas. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 797.",
+        "Por la parte del crédito que resulta incobrable, con abono a la 242."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 697."
+      ],
+      "ejemplo": {
+        "operacion": "Se estima que no se cobrarán 4.000 € de un préstamo concedido a una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "697",
+            "nombre": "Pérdidas por deterioro de créditos a largo plazo",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2953",
+            "nombre": "Deterioro de valor de créditos a largo plazo a empresas del grupo",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2953",
+        "2954",
+        "2955",
+        "242",
+        "697"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2953",
+      "nombre": "Deterioro de valor de créditos a largo plazo a empresas del grupo",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de créditos a largo plazo concedidos a empresas del grupo (cuenta 2423).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 797.",
+        "Por la parte del crédito que resulta incobrable, con abono a la 2423."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 697."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que no se cobrarán 4.000 € de un préstamo a largo plazo concedido a una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "697",
+            "nombre": "Pérdidas por deterioro de créditos a largo plazo",
+            "debe": 4000
+          },
+          {
+            "cuenta": "2953",
+            "nombre": "Deterioro de valor de créditos a largo plazo a empresas del grupo",
+            "haber": 4000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2423",
+        "295",
+        "697",
+        "797"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2954",
+      "nombre": "Deterioro de valor de créditos a largo plazo a empresas asociadas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de créditos a largo plazo concedidos a empresas asociadas (cuenta 2424).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 797.",
+        "Por la parte del crédito que resulta incobrable, con abono a la 2424."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 697."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima que no se cobrarán 2.500 € de un préstamo a largo plazo concedido a una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "697",
+            "nombre": "Pérdidas por deterioro de créditos a largo plazo",
+            "debe": 2500
+          },
+          {
+            "cuenta": "2954",
+            "nombre": "Deterioro de valor de créditos a largo plazo a empresas asociadas",
+            "haber": 2500
+          }
+        ]
+      },
+      "relacionadas": [
+        "2424",
+        "295",
+        "697",
+        "797"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "2955",
+      "nombre": "Deterioro de valor de créditos a largo plazo a otras partes vinculadas",
+      "subgrupo": "29",
+      "descripcion": "Deterioro de valor de créditos a largo plazo concedidos a otras partes vinculadas (cuenta 2425).",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 797.",
+        "Por la parte del crédito que resulta incobrable, con abono a la 2425."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 697."
+      ],
+      "ejemplo": {
+        "operacion": "Se confirma que es incobrable un crédito de 1.000 € a otra parte vinculada que ya estaba deteriorado por ese importe.",
+        "asiento": [
+          {
+            "cuenta": "2955",
+            "nombre": "Deterioro de valor de créditos a largo plazo a otras partes vinculadas",
+            "debe": 1000
+          },
+          {
+            "cuenta": "2425",
+            "nombre": "Créditos a largo plazo a otras partes vinculadas",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "2425",
+        "295",
+        "697",
+        "797"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "297",
+      "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro de valores de deuda a largo plazo de entidades no vinculadas (cuenta 251). Funciona como la 294.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 796.",
+        "Cuando se venden o dan de baja los valores, con abono a la 251."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 696."
+      ],
+      "ejemplo": {
+        "operacion": "El emisor de unos bonos que tiene la empresa entra en concurso: se estima un deterioro de 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "696",
+            "nombre": "Pérdidas por deterioro de participaciones y valores representativos de deuda a largo plazo",
+            "debe": 3000
+          },
+          {
+            "cuenta": "297",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "251",
+        "294",
+        "696",
+        "796"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "298",
+      "nombre": "Deterioro de valor de créditos a largo plazo",
+      "subgrupo": "29",
+      "descripcion": "Correcciones de valor por deterioro de los créditos a largo plazo del subgrupo 25. Funciona como la 295.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Cuando desaparecen las causas del deterioro, con abono a la 797.",
+        "Por la parte del crédito que resulta incobrable, con abono a la cuenta del crédito (subgrupo 25)."
+      ],
+      "seAbona": [
+        "Por el deterioro estimado, con cargo a la 697."
+      ],
+      "ejemplo": {
+        "operacion": "El comprador de una máquina con pago aplazado a dos años está en dificultades: se deterioran 1.500 € del crédito.",
+        "asiento": [
+          {
+            "cuenta": "697",
+            "nombre": "Pérdidas por deterioro de créditos a largo plazo",
+            "debe": 1500
+          },
+          {
+            "cuenta": "298",
+            "nombre": "Deterioro de valor de créditos a largo plazo",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "252",
+        "253",
+        "254",
+        "697",
+        "797"
+      ],
+      "pymes": true
+    }
+  ]
+}
