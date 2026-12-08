@@ -19,7 +19,8 @@ js/datos.js           Carga de data/grupo-N.json
 js/buscador.js        Búsqueda sin tildes ni mayúsculas
 js/texto.js           Normalización, escape HTML e importes
 js/almacen.js         localStorage con try/catch
-js/vistas/            Vistas: navegación, ficha, búsqueda, juego
+js/juego/             Lógica del juego: corrección, preguntas, repaso y estadísticas
+js/vistas/            Vistas: navegación, ficha, búsqueda y juego
 data/grupo-N.json     Un archivo por grupo del cuadro de cuentas
 ```
 
@@ -59,5 +60,5 @@ Sitio estático en Vercel, con despliegue automático en cada push a `main`. No 
 
 - [x] Fase 1: estructura, consulta (navegación, ficha, buscador, filtro PYMES) y grupo 1
 - [x] Grupos 2 a 9 (cuadro completo: 826 cuentas)
-- [ ] Fase 2: juego (nombre↔número, test o escrito, repaso con repetición espaciada, rachas)
+- [x] Fase 2: juego (nombre↔número, test o escrito, partida libre, fallos que vuelven a las 25 preguntas, rachas y estadísticas)
 - [ ] Fase 3: modo asientos
