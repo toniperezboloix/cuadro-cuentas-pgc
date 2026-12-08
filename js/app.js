@@ -4,6 +4,7 @@ import { vistaInicio, vistaGrupo, vistaSubgrupo } from './vistas/navegacion.js';
 import { vistaCuenta } from './vistas/ficha.js';
 import { vistaBusqueda } from './vistas/busqueda.js';
 import { vistaJuego } from './vistas/juego.js';
+import { vistaAsientos } from './vistas/asientos.js';
 import { aviso } from './vistas/componentes.js';
 
 const estado = { soloPymes: leer('soloPymes', false) === true, busqueda: '' };
@@ -15,6 +16,7 @@ const RUTAS = [
   [/^subgrupo-(?<id>\d{2})$/, vistaSubgrupo],
   [/^cuenta-(?<id>\d{3,5})$/, vistaCuenta],
   [/^juego$/, vistaJuego],
+  [/^asientos$/, vistaAsientos],
 ];
 
 const app = document.getElementById('app');
