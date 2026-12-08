@@ -1,0 +1,1373 @@
+{
+  "grupo": 3,
+  "nombre": "Existencias",
+  "descripcion": "Activos que se tienen para venderlos en el curso normal de la actividad, que están en proceso de producción o que son materiales o suministros para consumir en la producción o en la prestación de servicios.",
+  "fuentes": [
+    "PGC: Real Decreto 1514/2007, versión consolidada (BOE), 4ª y 5ª parte",
+    "PGC PYMES: Real Decreto 1515/2007, versión consolidada (BOE), 4ª parte"
+  ],
+  "subgrupos": [
+    {
+      "numero": "30",
+      "nombre": "Comerciales",
+      "pymes": true
+    },
+    {
+      "numero": "31",
+      "nombre": "Materias primas",
+      "pymes": true
+    },
+    {
+      "numero": "32",
+      "nombre": "Otros aprovisionamientos",
+      "pymes": true
+    },
+    {
+      "numero": "33",
+      "nombre": "Productos en curso",
+      "pymes": true
+    },
+    {
+      "numero": "34",
+      "nombre": "Productos semiterminados",
+      "pymes": true
+    },
+    {
+      "numero": "35",
+      "nombre": "Productos terminados",
+      "pymes": true
+    },
+    {
+      "numero": "36",
+      "nombre": "Subproductos, residuos y materiales recuperados",
+      "pymes": true
+    },
+    {
+      "numero": "39",
+      "nombre": "Deterioro de valor de las existencias",
+      "pymes": true
+    }
+  ],
+  "cuentas": [
+    {
+      "numero": "300",
+      "nombre": "Mercaderías A",
+      "subgrupo": "30",
+      "descripcion": "Mercaderías: bienes que la empresa compra para revenderlos sin transformarlos (la tienda, el distribuidor). La \"A\" indica que se puede abrir una cuenta por cada tipo de mercadería. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 610."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 610."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una tienda hace el recuento de su almacén: se da de baja el inventario inicial de 5.000 € y se registra el final de 8.000 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "610",
+            "nombre": "Variación de existencias de mercaderías",
+            "debe": 5000
+          },
+          {
+            "cuenta": "300",
+            "nombre": "Mercaderías A",
+            "haber": 5000
+          },
+          {
+            "cuenta": "300",
+            "nombre": "Mercaderías A",
+            "debe": 8000
+          },
+          {
+            "cuenta": "610",
+            "nombre": "Variación de existencias de mercaderías",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "301",
+        "600",
+        "610",
+        "700",
+        "390"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "301",
+      "nombre": "Mercaderías B",
+      "subgrupo": "30",
+      "descripcion": "Mercaderías de una segunda clase o familia (B), con el mismo funcionamiento que la 300. La empresa puede usar las cuentas 300 a 309 para separar sus tipos de mercaderías. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 610."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 610."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un comercio que vende dos líneas de producto cuenta las existencias de la línea B: se da de baja el inventario inicial de 2.000 € y se registra el final de 1.500 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "610",
+            "nombre": "Variación de existencias de mercaderías",
+            "debe": 2000
+          },
+          {
+            "cuenta": "301",
+            "nombre": "Mercaderías B",
+            "haber": 2000
+          },
+          {
+            "cuenta": "301",
+            "nombre": "Mercaderías B",
+            "debe": 1500
+          },
+          {
+            "cuenta": "610",
+            "nombre": "Variación de existencias de mercaderías",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "300",
+        "600",
+        "610",
+        "390"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "310",
+      "nombre": "Materias primas A",
+      "subgrupo": "31",
+      "descripcion": "Materias primas: lo que se transforma en la fabricación para formar parte del producto (la madera de una carpintería, la harina de una panadería). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 611."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 611."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una carpintería cuenta la madera que le queda en el almacén: se da de baja el inventario inicial de 3.000 € y se registra el final de 4.200 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "611",
+            "nombre": "Variación de existencias de materias primas",
+            "debe": 3000
+          },
+          {
+            "cuenta": "310",
+            "nombre": "Materias primas A",
+            "haber": 3000
+          },
+          {
+            "cuenta": "310",
+            "nombre": "Materias primas A",
+            "debe": 4200
+          },
+          {
+            "cuenta": "611",
+            "nombre": "Variación de existencias de materias primas",
+            "haber": 4200
+          }
+        ]
+      },
+      "relacionadas": [
+        "311",
+        "601",
+        "611",
+        "391"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "311",
+      "nombre": "Materias primas B",
+      "subgrupo": "31",
+      "descripcion": "Materias primas de una segunda clase (B), con el mismo funcionamiento que la 310. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 611."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 611."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una panadería cuenta la harina integral que tiene en el almacén: se da de baja el inventario inicial de 1.200 € y se registra el final de 900 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "611",
+            "nombre": "Variación de existencias de materias primas",
+            "debe": 1200
+          },
+          {
+            "cuenta": "311",
+            "nombre": "Materias primas B",
+            "haber": 1200
+          },
+          {
+            "cuenta": "311",
+            "nombre": "Materias primas B",
+            "debe": 900
+          },
+          {
+            "cuenta": "611",
+            "nombre": "Variación de existencias de materias primas",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "310",
+        "601",
+        "611",
+        "391"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "320",
+      "nombre": "Elementos y conjuntos incorporables",
+      "subgrupo": "32",
+      "descripcion": "Elementos y conjuntos fabricados fuera que se compran para incorporarlos al producto sin transformarlos (por ejemplo, las ruedas que compra un fabricante de bicicletas). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un fabricante de bicicletas cuenta las ruedas compradas para montar: se da de baja el inventario inicial de 2.500 € y se registra el final de 3.100 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 2500
+          },
+          {
+            "cuenta": "320",
+            "nombre": "Elementos y conjuntos incorporables",
+            "haber": 2500
+          },
+          {
+            "cuenta": "320",
+            "nombre": "Elementos y conjuntos incorporables",
+            "debe": 3100
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 3100
+          }
+        ]
+      },
+      "relacionadas": [
+        "321",
+        "322",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "321",
+      "nombre": "Combustibles",
+      "subgrupo": "32",
+      "descripcion": "Combustibles y otras materias energéticas que se pueden almacenar (gasóleo, gas en depósito...). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una empresa de transporte mide el gasóleo de su depósito: se da de baja el inventario inicial de 800 € y se registra el final de 600 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 800
+          },
+          {
+            "cuenta": "321",
+            "nombre": "Combustibles",
+            "haber": 800
+          },
+          {
+            "cuenta": "321",
+            "nombre": "Combustibles",
+            "debe": 600
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "322",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "322",
+      "nombre": "Repuestos",
+      "subgrupo": "32",
+      "descripcion": "Piezas de recambio para instalaciones, equipos o máquinas que se almacenan menos de un año. Las de ciclo superior a un año van a la 219. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un taller cuenta las piezas de recambio de sus máquinas: se da de baja el inventario inicial de 700 € y se registra el final de 950 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 700
+          },
+          {
+            "cuenta": "322",
+            "nombre": "Repuestos",
+            "haber": 700
+          },
+          {
+            "cuenta": "322",
+            "nombre": "Repuestos",
+            "debe": 950
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 950
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "321",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "325",
+      "nombre": "Materiales diversos",
+      "subgrupo": "32",
+      "descripcion": "Otros materiales que se consumen en la actividad pero no se incorporan al producto (productos de limpieza, lubricantes...). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, se cuentan los productos de limpieza y lubricantes almacenados: se da de baja el inventario inicial de 300 € y se registra el final de 250 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 300
+          },
+          {
+            "cuenta": "325",
+            "nombre": "Materiales diversos",
+            "haber": 300
+          },
+          {
+            "cuenta": "325",
+            "nombre": "Materiales diversos",
+            "debe": 250
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 250
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "321",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "326",
+      "nombre": "Embalajes",
+      "subgrupo": "32",
+      "descripcion": "Embalajes: envolturas, normalmente no recuperables, para proteger los productos durante el transporte (cajas de cartón, film...). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un almacén cuenta las cajas de cartón y el film que le quedan: se da de baja el inventario inicial de 400 € y se registra el final de 550 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 400
+          },
+          {
+            "cuenta": "326",
+            "nombre": "Embalajes",
+            "haber": 400
+          },
+          {
+            "cuenta": "326",
+            "nombre": "Embalajes",
+            "debe": 550
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 550
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "321",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "327",
+      "nombre": "Envases",
+      "subgrupo": "32",
+      "descripcion": "Envases: recipientes que normalmente se venden junto con el producto que contienen (botellas, tarros, latas...). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una conservera cuenta los tarros de cristal vacíos que tiene: se da de baja el inventario inicial de 1.000 € y se registra el final de 1.300 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 1000
+          },
+          {
+            "cuenta": "327",
+            "nombre": "Envases",
+            "haber": 1000
+          },
+          {
+            "cuenta": "327",
+            "nombre": "Envases",
+            "debe": 1300
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 1300
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "321",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "328",
+      "nombre": "Material de oficina",
+      "subgrupo": "32",
+      "descripcion": "Material de oficina almacenado al cierre, salvo que la empresa opte por considerar que todo lo comprado en el año se consume en el mismo año (lo habitual en una pyme). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 612."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 612."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una empresa que controla su material de oficina hace recuento: se da de baja el inventario inicial de 150 € y se registra el final de 200 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "debe": 150
+          },
+          {
+            "cuenta": "328",
+            "nombre": "Material de oficina",
+            "haber": 150
+          },
+          {
+            "cuenta": "328",
+            "nombre": "Material de oficina",
+            "debe": 200
+          },
+          {
+            "cuenta": "612",
+            "nombre": "Variación de existencias de otros aprovisionamientos",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "321",
+        "602",
+        "612",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "330",
+      "nombre": "Productos en curso A",
+      "subgrupo": "33",
+      "descripcion": "Productos en curso: bienes o servicios que al cierre están a medio fabricar o prestar y no son semiterminados ni subproductos. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 710."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 710."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una carpintería valora los muebles que están a medio hacer: se da de baja el inventario inicial de 4.000 € y se registra el final de 6.500 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "710",
+            "nombre": "Variación de existencias de productos en curso",
+            "debe": 4000
+          },
+          {
+            "cuenta": "330",
+            "nombre": "Productos en curso A",
+            "haber": 4000
+          },
+          {
+            "cuenta": "330",
+            "nombre": "Productos en curso A",
+            "debe": 6500
+          },
+          {
+            "cuenta": "710",
+            "nombre": "Variación de existencias de productos en curso",
+            "haber": 6500
+          }
+        ]
+      },
+      "relacionadas": [
+        "331",
+        "340",
+        "350",
+        "710",
+        "393"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "331",
+      "nombre": "Productos en curso B",
+      "subgrupo": "33",
+      "descripcion": "Productos en curso de una segunda clase (B), con el mismo funcionamiento que la 330. Incluye, por ejemplo, servicios a medio prestar en una consultora. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 710."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 710."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una consultora valora un proyecto a medio realizar: se da de baja el inventario inicial de 2.000 € y se registra el final de 1.800 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "710",
+            "nombre": "Variación de existencias de productos en curso",
+            "debe": 2000
+          },
+          {
+            "cuenta": "331",
+            "nombre": "Productos en curso B",
+            "haber": 2000
+          },
+          {
+            "cuenta": "331",
+            "nombre": "Productos en curso B",
+            "debe": 1800
+          },
+          {
+            "cuenta": "710",
+            "nombre": "Variación de existencias de productos en curso",
+            "haber": 1800
+          }
+        ]
+      },
+      "relacionadas": [
+        "330",
+        "710",
+        "393"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "340",
+      "nombre": "Productos semiterminados A",
+      "subgrupo": "34",
+      "descripcion": "Productos semiterminados: fabricados por la empresa que normalmente no se venden hasta pasar por otra fase de elaboración (por ejemplo, tableros cortados pendientes de montar). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 711."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 711."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una fábrica de muebles cuenta los tableros ya cortados y pendientes de montaje: se da de baja el inventario inicial de 1.500 € y se registra el final de 2.200 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "711",
+            "nombre": "Variación de existencias de productos semiterminados",
+            "debe": 1500
+          },
+          {
+            "cuenta": "340",
+            "nombre": "Productos semiterminados A",
+            "haber": 1500
+          },
+          {
+            "cuenta": "340",
+            "nombre": "Productos semiterminados A",
+            "debe": 2200
+          },
+          {
+            "cuenta": "711",
+            "nombre": "Variación de existencias de productos semiterminados",
+            "haber": 2200
+          }
+        ]
+      },
+      "relacionadas": [
+        "341",
+        "330",
+        "350",
+        "711",
+        "394"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "341",
+      "nombre": "Productos semiterminados B",
+      "subgrupo": "34",
+      "descripcion": "Productos semiterminados de una segunda clase (B), con el mismo funcionamiento que la 340. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 711."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 711."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, se valoran las piezas semiterminadas de la línea B: se da de baja el inventario inicial de 900 € y se registra el final de 700 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "711",
+            "nombre": "Variación de existencias de productos semiterminados",
+            "debe": 900
+          },
+          {
+            "cuenta": "341",
+            "nombre": "Productos semiterminados B",
+            "haber": 900
+          },
+          {
+            "cuenta": "341",
+            "nombre": "Productos semiterminados B",
+            "debe": 700
+          },
+          {
+            "cuenta": "711",
+            "nombre": "Variación de existencias de productos semiterminados",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "340",
+        "711",
+        "394"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "350",
+      "nombre": "Productos terminados A",
+      "subgrupo": "35",
+      "descripcion": "Productos terminados: fabricados por la empresa y listos para venderse al consumidor final o a otras empresas. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 712."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 712."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una fábrica de muebles cuenta las mesas terminadas en su almacén: se da de baja el inventario inicial de 10.000 € y se registra el final de 12.500 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "712",
+            "nombre": "Variación de existencias de productos terminados",
+            "debe": 10000
+          },
+          {
+            "cuenta": "350",
+            "nombre": "Productos terminados A",
+            "haber": 10000
+          },
+          {
+            "cuenta": "350",
+            "nombre": "Productos terminados A",
+            "debe": 12500
+          },
+          {
+            "cuenta": "712",
+            "nombre": "Variación de existencias de productos terminados",
+            "haber": 12500
+          }
+        ]
+      },
+      "relacionadas": [
+        "351",
+        "330",
+        "701",
+        "712",
+        "395"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "351",
+      "nombre": "Productos terminados B",
+      "subgrupo": "35",
+      "descripcion": "Productos terminados de una segunda clase (B), con el mismo funcionamiento que la 350. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 712."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 712."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una panadería industrial cuenta los paquetes de pan de molde terminados: se da de baja el inventario inicial de 3.000 € y se registra el final de 2.600 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "712",
+            "nombre": "Variación de existencias de productos terminados",
+            "debe": 3000
+          },
+          {
+            "cuenta": "351",
+            "nombre": "Productos terminados B",
+            "haber": 3000
+          },
+          {
+            "cuenta": "351",
+            "nombre": "Productos terminados B",
+            "debe": 2600
+          },
+          {
+            "cuenta": "712",
+            "nombre": "Variación de existencias de productos terminados",
+            "haber": 2600
+          }
+        ]
+      },
+      "relacionadas": [
+        "350",
+        "701",
+        "712",
+        "395"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "360",
+      "nombre": "Subproductos A",
+      "subgrupo": "36",
+      "descripcion": "Subproductos: productos secundarios o accesorios que salen de la fabricación principal (por ejemplo, el serrín que vende una serrería). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 713."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 713."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, una serrería cuenta el serrín almacenado para vender: se da de baja el inventario inicial de 400 € y se registra el final de 600 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 400
+          },
+          {
+            "cuenta": "360",
+            "nombre": "Subproductos A",
+            "haber": 400
+          },
+          {
+            "cuenta": "360",
+            "nombre": "Subproductos A",
+            "debe": 600
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "361",
+        "365",
+        "703",
+        "713",
+        "396"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "361",
+      "nombre": "Subproductos B",
+      "subgrupo": "36",
+      "descripcion": "Subproductos de una segunda clase (B), con el mismo funcionamiento que la 360. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 713."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 713."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, se valoran los subproductos de la línea B: se da de baja el inventario inicial de 200 € y se registra el final de 150 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 200
+          },
+          {
+            "cuenta": "361",
+            "nombre": "Subproductos B",
+            "haber": 200
+          },
+          {
+            "cuenta": "361",
+            "nombre": "Subproductos B",
+            "debe": 150
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 150
+          }
+        ]
+      },
+      "relacionadas": [
+        "360",
+        "703",
+        "713",
+        "396"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "365",
+      "nombre": "Residuos A",
+      "subgrupo": "36",
+      "descripcion": "Residuos: restos que se obtienen inevitablemente al fabricar y que tienen valor porque se pueden usar o vender (por ejemplo, retales de tela o virutas metálicas). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 713."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 713."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un taller textil cuenta los retales que vende como residuo: se da de baja el inventario inicial de 100 € y se registra el final de 180 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 100
+          },
+          {
+            "cuenta": "365",
+            "nombre": "Residuos A",
+            "haber": 100
+          },
+          {
+            "cuenta": "365",
+            "nombre": "Residuos A",
+            "debe": 180
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 180
+          }
+        ]
+      },
+      "relacionadas": [
+        "366",
+        "360",
+        "703",
+        "713",
+        "396"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "366",
+      "nombre": "Residuos B",
+      "subgrupo": "36",
+      "descripcion": "Residuos de una segunda clase (B), con el mismo funcionamiento que la 365. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 713."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 713."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, se valoran las virutas metálicas almacenadas: se da de baja el inventario inicial de 80 € y se registra el final de 60 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 80
+          },
+          {
+            "cuenta": "366",
+            "nombre": "Residuos B",
+            "haber": 80
+          },
+          {
+            "cuenta": "366",
+            "nombre": "Residuos B",
+            "debe": 60
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 60
+          }
+        ]
+      },
+      "relacionadas": [
+        "365",
+        "703",
+        "713",
+        "396"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "368",
+      "nombre": "Materiales recuperados A",
+      "subgrupo": "36",
+      "descripcion": "Materiales recuperados: los que vuelven al almacén después de usarse en la producción porque todavía tienen valor (por ejemplo, moldes o palés reutilizables recuperados). Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 713."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 713."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, se cuentan los materiales recuperados que han vuelto al almacén: se da de baja el inventario inicial de 250 € y se registra el final de 300 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 250
+          },
+          {
+            "cuenta": "368",
+            "nombre": "Materiales recuperados A",
+            "haber": 250
+          },
+          {
+            "cuenta": "368",
+            "nombre": "Materiales recuperados A",
+            "debe": 300
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "369",
+        "713",
+        "396"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "369",
+      "nombre": "Materiales recuperados B",
+      "subgrupo": "36",
+      "descripcion": "Materiales recuperados de una segunda clase (B), con el mismo funcionamiento que la 368. Solo se mueve al cierre del ejercicio: durante el año las compras van al grupo 6 y las ventas al grupo 7, y la variación de existencias ajusta el resultado.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el inventario final del ejercicio, con abono a la 713."
+      ],
+      "seAbona": [
+        "Al cierre, por el inventario inicial (el final del año anterior), con cargo a la 713."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, se valoran los materiales recuperados de la línea B: se da de baja el inventario inicial de 120 € y se registra el final de 90 €. Son dos asientos: las dos primeras líneas dan de baja el inventario inicial y las dos últimas registran el final.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 120
+          },
+          {
+            "cuenta": "369",
+            "nombre": "Materiales recuperados B",
+            "haber": 120
+          },
+          {
+            "cuenta": "369",
+            "nombre": "Materiales recuperados B",
+            "debe": 90
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 90
+          }
+        ]
+      },
+      "relacionadas": [
+        "368",
+        "713",
+        "396"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "390",
+      "nombre": "Deterioro de valor de las mercaderías",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de mercaderías (subgrupo 30): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 600 € en unas mercaderías pasadas de moda, que se venderán por debajo de su coste.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 600
+          },
+          {
+            "cuenta": "390",
+            "nombre": "Deterioro de valor de las mercaderías",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "300",
+        "301",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "391",
+      "nombre": "Deterioro de valor de las materias primas",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de materias primas (subgrupo 31): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 400 € en materia prima cuyo precio de mercado ha caído por debajo del de compra.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 400
+          },
+          {
+            "cuenta": "391",
+            "nombre": "Deterioro de valor de las materias primas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "310",
+        "311",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "392",
+      "nombre": "Deterioro de valor de otros aprovisionamientos",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de otros aprovisionamientos (subgrupo 32): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 150 € en unos repuestos que han quedado parcialmente obsoletos.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 150
+          },
+          {
+            "cuenta": "392",
+            "nombre": "Deterioro de valor de otros aprovisionamientos",
+            "haber": 150
+          }
+        ]
+      },
+      "relacionadas": [
+        "320",
+        "322",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "393",
+      "nombre": "Deterioro de valor de los productos en curso",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de productos en curso (subgrupo 33): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 300 € en productos en curso cuyo valor neto realizable es inferior a su coste.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 300
+          },
+          {
+            "cuenta": "393",
+            "nombre": "Deterioro de valor de los productos en curso",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "330",
+        "331",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "394",
+      "nombre": "Deterioro de valor de los productos semiterminados",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de productos semiterminados (subgrupo 34): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 200 € en productos semiterminados dañados en el almacén.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 200
+          },
+          {
+            "cuenta": "394",
+            "nombre": "Deterioro de valor de los productos semiterminados",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "340",
+        "341",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "395",
+      "nombre": "Deterioro de valor de los productos terminados",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de productos terminados (subgrupo 35): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 800 € en productos terminados que se venderán con descuento por defectos de fabricación.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 800
+          },
+          {
+            "cuenta": "395",
+            "nombre": "Deterioro de valor de los productos terminados",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "350",
+        "351",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "396",
+      "nombre": "Deterioro de valor de los subproductos, residuos y materiales recuperados",
+      "subgrupo": "39",
+      "descripcion": "Deterioro de valor de las existencias de subproductos, residuos y materiales recuperados (subgrupo 36): pérdidas reversibles que se ponen de manifiesto en el inventario de cierre. Resta en el activo del valor de esas existencias. Cada año se anula el deterioro anterior y se registra el nuevo.",
+      "naturaleza": "activo",
+      "destino": "balance",
+      "seCarga": [
+        "Al cierre, por el deterioro estimado el año anterior, con abono a la 793."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro estimado en el ejercicio, con cargo a la 693."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se estima un deterioro de 100 € en subproductos cuyo precio de venta ha bajado.",
+        "asiento": [
+          {
+            "cuenta": "693",
+            "nombre": "Pérdidas por deterioro de existencias",
+            "debe": 100
+          },
+          {
+            "cuenta": "396",
+            "nombre": "Deterioro de valor de los subproductos, residuos y materiales recuperados",
+            "haber": 100
+          }
+        ]
+      },
+      "relacionadas": [
+        "360",
+        "365",
+        "368",
+        "693",
+        "793"
+      ],
+      "pymes": true
+    }
+  ]
+}
