@@ -1,7 +1,7 @@
 // Estadísticas del juego: rachas, días seguidos, aciertos por grupo y cuentas más falladas.
 import { leer, guardar } from '../almacen.js';
 
-const CLAVE = 'juego:estadisticas';
+const CLAVE = 'juego:estadisticas'; // el modo asientos usa 'asientos:estadisticas'
 
 function vacias() {
   return {
@@ -12,9 +12,11 @@ function vacias() {
   };
 }
 
-export function cargarEstadisticas() {
-  const e = leer(CLAVE, null);
-  return e && typeof e.respondidas === 'number' ? { ...vacias(), ...e } : vacias();
+export function cargarEstadisticas(clave = CLAVE) {
+  const e = leer(clave, null);
+  const est = e && typeof e.respondidas === 'number' ? { ...vacias(), ...e } : vacias();
+  Object.defineProperty(est, 'clave', { value: clave, enumerable: false });
+  return est;
 }
 
 /** Fecha local en formato AAAA-MM-DD. */
@@ -54,7 +56,7 @@ export function registrarEnEstadisticas(est, cuenta, resultado) {
 
   if (resultado !== 'acierto') est.fallosPorCuenta[cuenta.numero] = (est.fallosPorCuenta[cuenta.numero] ?? 0) + 1;
 
-  guardar(CLAVE, est);
+  guardar(est.clave ?? CLAVE, est);
 }
 
 /** Días seguidos vigentes: si el último día jugado no es hoy ni ayer, la racha de días ya se ha roto. */
@@ -72,7 +74,8 @@ export function porcentaje(puntos, total) {
   return total ? Math.round((puntos / total) * 100) : 0;
 }
 
-export function borrarProgreso() {
-  guardar(CLAVE, vacias());
-  guardar('juego:repaso', { contador: 0, pendientes: {} });
+/** Borra estadísticas y repaso de un modo ('juego' o 'asientos'). */
+export function borrarProgreso(modo = 'juego') {
+  guardar(`${modo}:estadisticas`, vacias());
+  guardar(`${modo}:repaso`, { contador: 0, pendientes: {} });
 }

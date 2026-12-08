@@ -3,17 +3,19 @@
 import { leer, guardar } from '../almacen.js';
 
 export const PREGUNTAS_HASTA_REPASO = 25;
-const CLAVE = 'juego:repaso';
+const CLAVE = 'juego:repaso'; // el modo asientos usa 'asientos:repaso'
 
 /** Estado: { contador: preguntas respondidas en total, pendientes: { numero: pregunta en la que vuelve } } */
-export function cargarRepaso() {
-  const r = leer(CLAVE, null);
+export function cargarRepaso(clave = CLAVE) {
+  const r = leer(clave, null);
   const valido = r && typeof r.contador === 'number' && r.pendientes && typeof r.pendientes === 'object';
-  return valido ? r : { contador: 0, pendientes: {} };
+  const repaso = valido ? r : { contador: 0, pendientes: {} };
+  Object.defineProperty(repaso, 'clave', { value: clave, enumerable: false });
+  return repaso;
 }
 
 export function guardarRepaso(repaso) {
-  guardar(CLAVE, repaso);
+  guardar(repaso.clave ?? CLAVE, repaso);
 }
 
 export function estaPendiente(repaso, numero) {
