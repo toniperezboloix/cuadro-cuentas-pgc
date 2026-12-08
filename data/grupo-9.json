@@ -1,0 +1,733 @@
+{
+  "grupo": 9,
+  "nombre": "Ingresos imputados al patrimonio neto",
+  "descripcion": "Ingresos y beneficios que no pasan por la cuenta de pérdidas y ganancias sino que se registran directamente en el patrimonio neto (subgrupo 13 y cuenta 115), y traspasos a resultados de gastos que antes se imputaron allí.",
+  "fuentes": [
+    "PGC: Real Decreto 1514/2007, versión consolidada (BOE), 4ª y 5ª parte",
+    "PGC PYMES: Real Decreto 1515/2007, versión consolidada (BOE), 4ª parte"
+  ],
+  "subgrupos": [
+    {
+      "numero": "90",
+      "nombre": "Ingresos financieros por valoración de activos y pasivos",
+      "pymes": false
+    },
+    {
+      "numero": "91",
+      "nombre": "Ingresos en operaciones de cobertura",
+      "pymes": false
+    },
+    {
+      "numero": "92",
+      "nombre": "Ingresos por diferencias de conversión",
+      "pymes": false
+    },
+    {
+      "numero": "94",
+      "nombre": "Ingresos por subvenciones, donaciones y legados",
+      "pymes": false
+    },
+    {
+      "numero": "95",
+      "nombre": "Ingresos por ganancias actuariales y ajustes en los activos por retribuciones a largo plazo de prestación definida",
+      "pymes": false
+    },
+    {
+      "numero": "96",
+      "nombre": "Ingresos por activos no corrientes en venta",
+      "pymes": false
+    },
+    {
+      "numero": "99",
+      "nombre": "Ingresos de participaciones en empresas del grupo o asociadas con ajustes valorativos negativos previos",
+      "pymes": false
+    }
+  ],
+  "cuentas": [
+    {
+      "numero": "900",
+      "nombre": "Beneficios en activos financieros a valor razonable con cambios en el patrimonio neto",
+      "subgrupo": "90",
+      "descripcion": "Subidas de valor razonable de los activos financieros valorados a valor razonable con cambios en el patrimonio neto. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 133."
+      ],
+      "seAbona": [
+        "Por las subidas de valor razonable de esos activos, incluidas las de su reclasificación, con cargo a la cuenta del activo."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, unos bonos a largo plazo valorados a valor razonable con cambios en el patrimonio neto ganan 400 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "251",
+            "nombre": "Valores representativos de deuda a largo plazo",
+            "debe": 400
+          },
+          {
+            "cuenta": "900",
+            "nombre": "Beneficios en activos financieros a valor razonable con cambios en el patrimonio neto",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "133",
+        "800",
+        "7632",
+        "251"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "902",
+      "nombre": "Transferencia de pérdidas de activos financieros a valor razonable con cambios en el patrimonio neto",
+      "subgrupo": "90",
+      "descripcion": "Traspaso a resultados de la pérdida acumulada en el patrimonio neto de un activo financiero a valor razonable con cambios en el patrimonio neto, al venderlo, darlo de baja o deteriorarse. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 133."
+      ],
+      "seAbona": [
+        "Al vender o dar de baja el activo, por el saldo negativo acumulado en el patrimonio neto, con cargo a la 6632.",
+        "Al deteriorarse, con cargo a la cuenta del instrumento de deuda o a la 696 si es una inversión en instrumentos de patrimonio.",
+        "En una combinación de negocios por etapas, por las bajadas de valor previas de la participación, con cargo a la 6632."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden unos bonos de esta categoría que acumulaban en el patrimonio neto una pérdida de 300 €.",
+        "asiento": [
+          {
+            "cuenta": "6632",
+            "nombre": "Pérdidas de activos financieros a valor razonable con cambios en el patrimonio neto",
+            "debe": 300
+          },
+          {
+            "cuenta": "902",
+            "nombre": "Transferencia de pérdidas de activos financieros a valor razonable con cambios en el patrimonio neto",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "6632",
+        "133",
+        "800"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "910",
+      "nombre": "Beneficios por coberturas de flujos de efectivo",
+      "subgrupo": "91",
+      "descripcion": "Beneficios de la parte eficaz de una cobertura de flujos de efectivo (por ejemplo, un seguro de cambio que cubre un pago futuro en divisas). No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 1340."
+      ],
+      "seAbona": [
+        "Por el menor importe entre el resultado positivo acumulado del instrumento de cobertura y el cambio acumulado en los flujos cubiertos, generalmente con cargo a la 176, 255 o 559."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, un seguro de cambio que cubre una compra futura en dólares (cobertura eficaz) gana 300 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "5593",
+            "nombre": "Activos por derivados financieros a corto plazo, instrumentos de cobertura",
+            "debe": 300
+          },
+          {
+            "cuenta": "910",
+            "nombre": "Beneficios por coberturas de flujos de efectivo",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "1340",
+        "810",
+        "5593",
+        "255"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "911",
+      "nombre": "Beneficios por coberturas de una inversión neta en un negocio en el extranjero",
+      "subgrupo": "91",
+      "descripcion": "Beneficios de la parte eficaz de la cobertura de una inversión neta en un negocio en el extranjero. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 1341."
+      ],
+      "seAbona": [
+        "Por el resultado positivo de la cobertura que se determine eficaz, generalmente con cargo a la 176, 255 o 559."
+      ],
+      "ejemplo": {
+        "operacion": "Un derivado que cubre la inversión en una filial extranjera gana 600 € en la parte eficaz.",
+        "asiento": [
+          {
+            "cuenta": "255",
+            "nombre": "Activos por derivados financieros a largo plazo",
+            "debe": 600
+          },
+          {
+            "cuenta": "911",
+            "nombre": "Beneficios por coberturas de una inversión neta en un negocio en el extranjero",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "1341",
+        "811",
+        "255"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "912",
+      "nombre": "Transferencia de pérdidas por coberturas de flujos de efectivo",
+      "subgrupo": "91",
+      "descripcion": "Traspaso de la pérdida acumulada en el patrimonio neto por una cobertura de flujos de efectivo, cuando la partida cubierta afecta a resultados o se reconoce el activo o pasivo cubierto. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 1340."
+      ],
+      "seAbona": [
+        "Cuando la partida cubierta afecta a resultados, con cargo a la cuenta de pérdidas y ganancias que corresponda.",
+        "Cuando la cobertura da lugar a un activo o pasivo no financiero, con cargo a la cuenta de ese elemento.",
+        "Por la pérdida reconocida en el patrimonio neto que no se espera recuperar, con cargo a la 6633."
+      ],
+      "ejemplo": {
+        "operacion": "Ya no se espera recuperar la pérdida de 500 € de una cobertura acumulada en el patrimonio neto y pasa a resultados.",
+        "asiento": [
+          {
+            "cuenta": "6633",
+            "nombre": "Pérdidas de instrumentos de cobertura",
+            "debe": 500
+          },
+          {
+            "cuenta": "912",
+            "nombre": "Transferencia de pérdidas por coberturas de flujos de efectivo",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "1340",
+        "810",
+        "6633"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "913",
+      "nombre": "Transferencia de pérdidas por coberturas de una inversión neta en un negocio en el extranjero",
+      "subgrupo": "91",
+      "descripcion": "Traspaso de la pérdida acumulada en el patrimonio neto por la cobertura de una inversión neta en el extranjero, al vender esa inversión. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 1341."
+      ],
+      "seAbona": [
+        "Al vender o disponer de la inversión neta en el extranjero, por la pérdida del instrumento de cobertura imputada al patrimonio neto, con cargo a la 668."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende la filial extranjera y pasa a resultados una pérdida de 800 € de su cobertura acumulada en el patrimonio neto.",
+        "asiento": [
+          {
+            "cuenta": "668",
+            "nombre": "Diferencias negativas de cambio",
+            "debe": 800
+          },
+          {
+            "cuenta": "913",
+            "nombre": "Transferencia de pérdidas por coberturas de una inversión neta en un negocio en el extranjero",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "1341",
+        "811",
+        "668"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "920",
+      "nombre": "Diferencias de conversión positivas",
+      "subgrupo": "92",
+      "descripcion": "Efecto neto acreedor que surge al convertir a la moneda de presentación los activos y pasivos de un negocio cuya moneda funcional es otra. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 135."
+      ],
+      "seAbona": [
+        "Por el efecto neto acreedor de la conversión, con cargo y abono a las cuentas de esos activos y pasivos."
+      ],
+      "ejemplo": {
+        "operacion": "Al convertir a euros el balance de una sucursal en Reino Unido, la subida de la libra aumenta en 1.000 € el valor de su local.",
+        "asiento": [
+          {
+            "cuenta": "211",
+            "nombre": "Construcciones",
+            "debe": 1000
+          },
+          {
+            "cuenta": "920",
+            "nombre": "Diferencias de conversión positivas",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "135",
+        "820",
+        "821"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "921",
+      "nombre": "Transferencia de diferencias de conversión negativas",
+      "subgrupo": "92",
+      "descripcion": "Traspaso a resultados de las diferencias de conversión negativas acumuladas en el patrimonio neto, al dar de baja o vender el elemento asociado. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 135."
+      ],
+      "seAbona": [
+        "Al dar de baja, vender o cancelar el elemento asociado, con cargo a la 668."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende la sucursal extranjera y pasan a resultados 700 € de diferencias de conversión negativas.",
+        "asiento": [
+          {
+            "cuenta": "668",
+            "nombre": "Diferencias negativas de cambio",
+            "debe": 700
+          },
+          {
+            "cuenta": "921",
+            "nombre": "Transferencia de diferencias de conversión negativas",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "135",
+        "820",
+        "668"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "940",
+      "nombre": "Ingresos de subvenciones oficiales de capital",
+      "subgrupo": "94",
+      "descripcion": "Importe concedido de subvenciones oficiales de capital (de administraciones públicas, para comprar inmovilizado). Se lleva al patrimonio neto y después se traspasa a resultados poco a poco con la 840. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 130."
+      ],
+      "seAbona": [
+        "Por la subvención, donación o legado concedido, generalmente con cargo a los subgrupos 47 o 57.",
+        "Por las deudas que se convierten en subvenciones, donaciones o legados (dejan de ser reintegrables), con cargo a la 172 o la 522."
+      ],
+      "ejemplo": {
+        "operacion": "La comunidad autónoma concede a la empresa una subvención no reintegrable de 6.000 € para comprar una máquina, que se cobrará más adelante.",
+        "asiento": [
+          {
+            "cuenta": "4708",
+            "nombre": "Hacienda Pública, deudora por subvenciones concedidas",
+            "debe": 6000
+          },
+          {
+            "cuenta": "940",
+            "nombre": "Ingresos de subvenciones oficiales de capital",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "130",
+        "840",
+        "4708",
+        "172",
+        "522"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "941",
+      "nombre": "Ingresos de donaciones y legados de capital",
+      "subgrupo": "94",
+      "descripcion": "Importe concedido de donaciones y legados de capital (de empresas o particulares, para inmovilizado). Se lleva al patrimonio neto y después se traspasa a resultados poco a poco con la 841. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 131."
+      ],
+      "seAbona": [
+        "Por la subvención, donación o legado concedido, generalmente con cargo a los subgrupos 47 o 57.",
+        "Por las deudas que se convierten en subvenciones, donaciones o legados (dejan de ser reintegrables), con cargo a la 172 o la 522."
+      ],
+      "ejemplo": {
+        "operacion": "Un particular dona a la empresa un local valorado en 50.000 €.",
+        "asiento": [
+          {
+            "cuenta": "211",
+            "nombre": "Construcciones",
+            "debe": 50000
+          },
+          {
+            "cuenta": "941",
+            "nombre": "Ingresos de donaciones y legados de capital",
+            "haber": 50000
+          }
+        ]
+      },
+      "relacionadas": [
+        "131",
+        "841",
+        "4708",
+        "172",
+        "522"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "942",
+      "nombre": "Ingresos de otras subvenciones, donaciones y legados",
+      "subgrupo": "94",
+      "descripcion": "Importe concedido de otras subvenciones, donaciones y legados que no son de capital ni de explotación (por ejemplo, para financiar gastos de varios ejercicios). Se lleva al patrimonio neto y después se traspasa a resultados poco a poco con la 842. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 132."
+      ],
+      "seAbona": [
+        "Por la subvención, donación o legado concedido, generalmente con cargo a los subgrupos 47 o 57.",
+        "Por las deudas que se convierten en subvenciones, donaciones o legados (dejan de ser reintegrables), con cargo a la 172 o la 522."
+      ],
+      "ejemplo": {
+        "operacion": "Una subvención reintegrable de 3.000 € para un programa plurianual de formación pasa a ser no reintegrable.",
+        "asiento": [
+          {
+            "cuenta": "172",
+            "nombre": "Deudas a largo plazo transformables en subvenciones, donaciones y legados",
+            "debe": 3000
+          },
+          {
+            "cuenta": "942",
+            "nombre": "Ingresos de otras subvenciones, donaciones y legados",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "132",
+        "842",
+        "4708",
+        "172",
+        "522"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "950",
+      "nombre": "Ganancias actuariales",
+      "subgrupo": "95",
+      "descripcion": "Ganancias actuariales de los compromisos de pensiones de prestación definida (baja el valor de lo prometido o sube el de los activos afectos). No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 115."
+      ],
+      "seAbona": [
+        "Al cierre, por la ganancia actuarial producida, con cargo a la 140 o la 257."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, el estudio actuarial reduce en 1.000 € el valor de los complementos de jubilación comprometidos.",
+        "asiento": [
+          {
+            "cuenta": "140",
+            "nombre": "Provisión por retribuciones a largo plazo al personal",
+            "debe": 1000
+          },
+          {
+            "cuenta": "950",
+            "nombre": "Ganancias actuariales",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "115",
+        "140",
+        "850"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "951",
+      "nombre": "Ajustes positivos en activos por retribuciones a largo plazo de prestación definida",
+      "subgrupo": "95",
+      "descripcion": "Ajuste positivo en los activos por retribuciones a largo plazo de prestación definida, según las normas de valoración. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 115."
+      ],
+      "seAbona": [
+        "Al cierre, por el ajuste positivo que proceda, con cargo a la 140 o la 257."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre procede aumentar en 300 € el activo neto de un plan de pensiones de prestación definida.",
+        "asiento": [
+          {
+            "cuenta": "257",
+            "nombre": "Derechos de reembolso derivados de contratos de seguro relativos a retribuciones a largo plazo al personal",
+            "debe": 300
+          },
+          {
+            "cuenta": "951",
+            "nombre": "Ajustes positivos en activos por retribuciones a largo plazo de prestación definida",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "115",
+        "257",
+        "851"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "960",
+      "nombre": "Beneficios en activos no corrientes y grupos enajenables de elementos mantenidos para la venta",
+      "subgrupo": "96",
+      "descripcion": "Subidas de valor razonable de activos no corrientes mantenidos para la venta (y de activos y pasivos de grupos enajenables) que se valoran con cambios en el patrimonio neto. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 136."
+      ],
+      "seAbona": [
+        "Por las subidas de valor razonable de esos elementos, con cargo al subgrupo 58."
+      ],
+      "ejemplo": {
+        "operacion": "Unos bonos incluidos en un grupo enajenable mantenido para la venta ganan 500 € de valor razonable.",
+        "asiento": [
+          {
+            "cuenta": "582",
+            "nombre": "Inversiones financieras",
+            "debe": 500
+          },
+          {
+            "cuenta": "960",
+            "nombre": "Beneficios en activos no corrientes y grupos enajenables de elementos mantenidos para la venta",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "136",
+        "860",
+        "582"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "962",
+      "nombre": "Transferencia de pérdidas en activos no corrientes y grupos enajenables de elementos mantenidos para la venta",
+      "subgrupo": "96",
+      "descripcion": "Traspaso a resultados de la pérdida acumulada en el patrimonio neto de activos no corrientes mantenidos para la venta (o de grupos enajenables) al venderlos, darlos de baja o deteriorarse. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 136."
+      ],
+      "seAbona": [
+        "Al vender o dar de baja el elemento, generalmente con cargo a la 6632.",
+        "Al deteriorarse, por el saldo negativo acumulado, con cargo a la cuenta del instrumento de deuda o a la 698 si es una inversión en instrumentos de patrimonio."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende el grupo enajenable y pasa a resultados una pérdida de 400 € acumulada en el patrimonio neto.",
+        "asiento": [
+          {
+            "cuenta": "6632",
+            "nombre": "Pérdidas de activos financieros a valor razonable con cambios en el patrimonio neto",
+            "debe": 400
+          },
+          {
+            "cuenta": "962",
+            "nombre": "Transferencia de pérdidas en activos no corrientes y grupos enajenables de elementos mantenidos para la venta",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "136",
+        "860",
+        "6632"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "991",
+      "nombre": "Recuperación de ajustes valorativos negativos previos, empresas del grupo",
+      "subgrupo": "99",
+      "descripcion": "Recuperación de valor de participaciones en empresas del grupo que, antes de ser empresas del grupo, tuvieron bajadas de valor imputadas al patrimonio neto. Solo hasta el límite de esas bajadas. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 133."
+      ],
+      "seAbona": [
+        "Cuando el importe recuperable supera al valor contable, hasta el límite de los ajustes negativos previos, con cargo a la 240 o la 530."
+      ],
+      "ejemplo": {
+        "operacion": "Una participación que pasó a ser de empresas del grupo con 600 € de ajustes negativos previos recupera 400 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "2403",
+            "nombre": "Participaciones a largo plazo en empresas del grupo",
+            "debe": 400
+          },
+          {
+            "cuenta": "991",
+            "nombre": "Recuperación de ajustes valorativos negativos previos, empresas del grupo",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "133",
+        "891",
+        "240",
+        "530"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "992",
+      "nombre": "Recuperación de ajustes valorativos negativos previos, empresas asociadas",
+      "subgrupo": "99",
+      "descripcion": "Recuperación de valor de participaciones en empresas asociadas que, antes de ser empresas asociadas, tuvieron bajadas de valor imputadas al patrimonio neto. Solo hasta el límite de esas bajadas. No pasa por la cuenta de pérdidas y ganancias: al cierre se lleva al patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 133."
+      ],
+      "seAbona": [
+        "Cuando el importe recuperable supera al valor contable, hasta el límite de los ajustes negativos previos, con cargo a la 240 o la 530."
+      ],
+      "ejemplo": {
+        "operacion": "Una participación que pasó a ser de empresas asociadas con 600 € de ajustes negativos previos recupera 400 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "2404",
+            "nombre": "Participaciones a largo plazo en empresas asociadas",
+            "debe": 400
+          },
+          {
+            "cuenta": "992",
+            "nombre": "Recuperación de ajustes valorativos negativos previos, empresas asociadas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "133",
+        "892",
+        "240",
+        "530"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "993",
+      "nombre": "Transferencia por deterioro de ajustes valorativos negativos previos, empresas del grupo",
+      "subgrupo": "99",
+      "descripcion": "Traspaso a resultados, cuando se deteriora la participación en empresas del grupo, de los ajustes negativos previos que estaban en el patrimonio neto. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 133."
+      ],
+      "seAbona": [
+        "Al producirse el deterioro del activo financiero, por los ajustes valorativos negativos previos, con cargo a la 696 o la 698."
+      ],
+      "ejemplo": {
+        "operacion": "Se deteriora una participación en una empresa del grupo que tenía 600 € de ajustes negativos previos en el patrimonio neto: pasan a resultados.",
+        "asiento": [
+          {
+            "cuenta": "6960",
+            "nombre": "Pérdidas por deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas del grupo",
+            "debe": 600
+          },
+          {
+            "cuenta": "993",
+            "nombre": "Transferencia por deterioro de ajustes valorativos negativos previos, empresas del grupo",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "133",
+        "696",
+        "698",
+        "991"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "994",
+      "nombre": "Transferencia por deterioro de ajustes valorativos negativos previos, empresas asociadas",
+      "subgrupo": "99",
+      "descripcion": "Traspaso a resultados, cuando se deteriora la participación en empresas asociadas, de los ajustes negativos previos que estaban en el patrimonio neto. Es la salida del patrimonio neto de una pérdida reconocida antes allí, que pasa a la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "ingresos y gastos en PN",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 133."
+      ],
+      "seAbona": [
+        "Al producirse el deterioro del activo financiero, por los ajustes valorativos negativos previos, con cargo a la 696 o la 698."
+      ],
+      "ejemplo": {
+        "operacion": "Se deteriora una participación en una empresa asociada que tenía 600 € de ajustes negativos previos en el patrimonio neto: pasan a resultados.",
+        "asiento": [
+          {
+            "cuenta": "6961",
+            "nombre": "Pérdidas por deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas asociadas",
+            "debe": 600
+          },
+          {
+            "cuenta": "994",
+            "nombre": "Transferencia por deterioro de ajustes valorativos negativos previos, empresas asociadas",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "133",
+        "696",
+        "698",
+        "992"
+      ],
+      "pymes": false
+    }
+  ]
+}
