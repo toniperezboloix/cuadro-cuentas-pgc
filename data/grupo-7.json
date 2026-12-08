@@ -1,0 +1,5052 @@
+{
+  "grupo": 7,
+  "nombre": "Ventas e ingresos",
+  "descripcion": "Ventas de bienes y prestaciones de servicios propias de la actividad de la empresa, y demás ingresos, variaciones de existencias y beneficios del ejercicio. Al cierre, en general, se saldan contra la 129.",
+  "fuentes": [
+    "PGC: Real Decreto 1514/2007, versión consolidada (BOE), 4ª y 5ª parte",
+    "PGC PYMES: Real Decreto 1515/2007, versión consolidada (BOE), 4ª parte"
+  ],
+  "subgrupos": [
+    {
+      "numero": "70",
+      "nombre": "Ventas de mercaderías, de producción propia, de servicios, etc.",
+      "pymes": true
+    },
+    {
+      "numero": "71",
+      "nombre": "Variación de existencias",
+      "pymes": true
+    },
+    {
+      "numero": "73",
+      "nombre": "Trabajos realizados para la empresa",
+      "pymes": true
+    },
+    {
+      "numero": "74",
+      "nombre": "Subvenciones, donaciones y legados",
+      "pymes": true
+    },
+    {
+      "numero": "75",
+      "nombre": "Otros ingresos de gestión",
+      "pymes": true
+    },
+    {
+      "numero": "76",
+      "nombre": "Ingresos financieros",
+      "pymes": true
+    },
+    {
+      "numero": "77",
+      "nombre": "Beneficios procedentes de activos no corrientes e ingresos excepcionales",
+      "pymes": true
+    },
+    {
+      "numero": "79",
+      "nombre": "Excesos y aplicaciones de provisiones y de pérdidas por deterioro",
+      "pymes": true
+    }
+  ],
+  "cuentas": [
+    {
+      "numero": "700",
+      "nombre": "Ventas de mercaderías",
+      "subgrupo": "70",
+      "descripcion": "Ventas de mercaderías: bienes comprados que se revenden sin transformarlos. Se abonan por el precio sin IVA.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de las ventas (sin IVA), con cargo al subgrupo 43 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Una tienda vende a crédito ropa por 1.000 € más 210 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 1210.0
+          },
+          {
+            "cuenta": "700",
+            "nombre": "Ventas de mercaderías",
+            "haber": 1000
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 210.0
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "477",
+        "706",
+        "708",
+        "709"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "701",
+      "nombre": "Ventas de productos terminados",
+      "subgrupo": "70",
+      "descripcion": "Ventas de los productos que fabrica la empresa, ya acabados. Se abonan por el precio sin IVA.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de las ventas (sin IVA), con cargo al subgrupo 43 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Una carpintería vende a crédito muebles que fabrica por 3.000 € más 630 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 3630.0
+          },
+          {
+            "cuenta": "701",
+            "nombre": "Ventas de productos terminados",
+            "haber": 3000
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 630.0
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "477",
+        "706",
+        "708",
+        "709"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "702",
+      "nombre": "Ventas de productos semiterminados",
+      "subgrupo": "70",
+      "descripcion": "Ventas de productos fabricados por la empresa que aún no están acabados pero se pueden vender. Se abonan por el precio sin IVA.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de las ventas (sin IVA), con cargo al subgrupo 43 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden a crédito piezas semiterminadas por 800 € más 168 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 968.0
+          },
+          {
+            "cuenta": "702",
+            "nombre": "Ventas de productos semiterminados",
+            "haber": 800
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 168.0
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "477",
+        "706",
+        "708",
+        "709"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "703",
+      "nombre": "Ventas de subproductos y residuos",
+      "subgrupo": "70",
+      "descripcion": "Ventas de subproductos y residuos que salen del proceso productivo (virutas, retales, chatarra...). Se abonan por el precio sin IVA.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de las ventas (sin IVA), con cargo al subgrupo 43 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden al contado restos de madera por 100 € más 21 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "570",
+            "nombre": "Caja, euros",
+            "debe": 121.0
+          },
+          {
+            "cuenta": "703",
+            "nombre": "Ventas de subproductos y residuos",
+            "haber": 100
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 21.0
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "477",
+        "706",
+        "708",
+        "709"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "704",
+      "nombre": "Ventas de envases y embalajes",
+      "subgrupo": "70",
+      "descripcion": "Ventas de envases y embalajes de la empresa (por ejemplo, cuando el cliente se queda los envases retornables). Se abonan por el precio sin IVA.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de las ventas (sin IVA), con cargo al subgrupo 43 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente se queda envases que debía devolver; se le facturan 50 € más 10,50 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 60.5
+          },
+          {
+            "cuenta": "704",
+            "nombre": "Ventas de envases y embalajes",
+            "haber": 50
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 10.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "477",
+        "708",
+        "709"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "705",
+      "nombre": "Prestaciones de servicios",
+      "subgrupo": "70",
+      "descripcion": "Ingresos por los servicios que son la actividad de la empresa (asesoría, reparación, transporte...). Se abona por el precio sin IVA.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de las ventas (sin IVA), con cargo al subgrupo 43 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "Una gestoría factura a un cliente la llevanza de la contabilidad del trimestre: 300 € más 63 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "debe": 363
+          },
+          {
+            "cuenta": "705",
+            "nombre": "Prestaciones de servicios",
+            "haber": 300
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 63
+          }
+        ]
+      },
+      "relacionadas": [
+        "430",
+        "477",
+        "754",
+        "759"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "706",
+      "nombre": "Descuentos sobre ventas por pronto pago",
+      "subgrupo": "70",
+      "descripcion": "Descuentos por pronto pago que la empresa concede a sus clientes fuera de la factura. Se usa por sus cuentas de 4 cifras. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los descuentos concedidos, generalmente con abono al subgrupo 43."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente paga antes de plazo y se le concede un descuento de 20 € más 4,20 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7060",
+            "nombre": "Descuentos sobre ventas por pronto pago de mercaderías",
+            "debe": 20
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 4.2
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 24.2
+          }
+        ]
+      },
+      "relacionadas": [
+        "7060",
+        "7061",
+        "7062",
+        "7063",
+        "430"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7060",
+      "nombre": "Descuentos sobre ventas por pronto pago de mercaderías",
+      "subgrupo": "70",
+      "descripcion": "Descuentos por pronto pago, fuera de factura, concedidos en las ventas de mercaderías. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los descuentos concedidos, generalmente con abono al subgrupo 43."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un descuento por pronto pago de 30 € más 6,30 € de IVA en una venta de mercaderías.",
+        "asiento": [
+          {
+            "cuenta": "7060",
+            "nombre": "Descuentos sobre ventas por pronto pago de mercaderías",
+            "debe": 30
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 6.3
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 36.3
+          }
+        ]
+      },
+      "relacionadas": [
+        "706",
+        "700"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7061",
+      "nombre": "Descuentos sobre ventas por pronto pago de productos terminados",
+      "subgrupo": "70",
+      "descripcion": "Descuentos por pronto pago, fuera de factura, concedidos en las ventas de productos terminados. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los descuentos concedidos, generalmente con abono al subgrupo 43."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un descuento por pronto pago de 30 € más 6,30 € de IVA en una venta de productos terminados.",
+        "asiento": [
+          {
+            "cuenta": "7061",
+            "nombre": "Descuentos sobre ventas por pronto pago de productos terminados",
+            "debe": 30
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 6.3
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 36.3
+          }
+        ]
+      },
+      "relacionadas": [
+        "706",
+        "701"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7062",
+      "nombre": "Descuentos sobre ventas por pronto pago de productos semiterminados",
+      "subgrupo": "70",
+      "descripcion": "Descuentos por pronto pago, fuera de factura, concedidos en las ventas de productos semiterminados. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los descuentos concedidos, generalmente con abono al subgrupo 43."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un descuento por pronto pago de 30 € más 6,30 € de IVA en una venta de productos semiterminados.",
+        "asiento": [
+          {
+            "cuenta": "7062",
+            "nombre": "Descuentos sobre ventas por pronto pago de productos semiterminados",
+            "debe": 30
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 6.3
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 36.3
+          }
+        ]
+      },
+      "relacionadas": [
+        "706",
+        "702"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7063",
+      "nombre": "Descuentos sobre ventas por pronto pago de subproductos y residuos",
+      "subgrupo": "70",
+      "descripcion": "Descuentos por pronto pago, fuera de factura, concedidos en las ventas de subproductos y residuos. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los descuentos concedidos, generalmente con abono al subgrupo 43."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un descuento por pronto pago de 30 € más 6,30 € de IVA en una venta de subproductos y residuos.",
+        "asiento": [
+          {
+            "cuenta": "7063",
+            "nombre": "Descuentos sobre ventas por pronto pago de subproductos y residuos",
+            "debe": 30
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 6.3
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 36.3
+          }
+        ]
+      },
+      "relacionadas": [
+        "706",
+        "703"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "708",
+      "nombre": "Devoluciones de ventas y operaciones similares",
+      "subgrupo": "70",
+      "descripcion": "Ventas que devuelven los clientes (normalmente por no cumplir el pedido) y descuentos por esa misma causa posteriores a la factura. Se usa por sus cuentas de 4 cifras. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por las ventas devueltas y los descuentos concedidos, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente devuelve mercaderías defectuosas vendidas por 200 € más 42 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7080",
+            "nombre": "Devoluciones de ventas de mercaderías",
+            "debe": 200
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 42
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 242
+          }
+        ]
+      },
+      "relacionadas": [
+        "7080",
+        "7081",
+        "7082",
+        "7083",
+        "7084",
+        "430"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7080",
+      "nombre": "Devoluciones de ventas de mercaderías",
+      "subgrupo": "70",
+      "descripcion": "Devoluciones de clientes y descuentos posteriores a la factura por defectos en las ventas de mercaderías. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por las ventas devueltas y los descuentos concedidos, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente devuelve mercaderías por 100 € más 21 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7080",
+            "nombre": "Devoluciones de ventas de mercaderías",
+            "debe": 100
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 21
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 121
+          }
+        ]
+      },
+      "relacionadas": [
+        "708",
+        "700"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7081",
+      "nombre": "Devoluciones de ventas de productos terminados",
+      "subgrupo": "70",
+      "descripcion": "Devoluciones de clientes y descuentos posteriores a la factura por defectos en las ventas de productos terminados. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por las ventas devueltas y los descuentos concedidos, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente devuelve productos terminados por 100 € más 21 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7081",
+            "nombre": "Devoluciones de ventas de productos terminados",
+            "debe": 100
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 21
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 121
+          }
+        ]
+      },
+      "relacionadas": [
+        "708",
+        "701"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7082",
+      "nombre": "Devoluciones de ventas de productos semiterminados",
+      "subgrupo": "70",
+      "descripcion": "Devoluciones de clientes y descuentos posteriores a la factura por defectos en las ventas de productos semiterminados. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por las ventas devueltas y los descuentos concedidos, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente devuelve productos semiterminados por 100 € más 21 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7082",
+            "nombre": "Devoluciones de ventas de productos semiterminados",
+            "debe": 100
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 21
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 121
+          }
+        ]
+      },
+      "relacionadas": [
+        "708",
+        "702"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7083",
+      "nombre": "Devoluciones de ventas de subproductos y residuos",
+      "subgrupo": "70",
+      "descripcion": "Devoluciones de clientes y descuentos posteriores a la factura por defectos en las ventas de subproductos y residuos. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por las ventas devueltas y los descuentos concedidos, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente devuelve subproductos y residuos por 100 € más 21 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7083",
+            "nombre": "Devoluciones de ventas de subproductos y residuos",
+            "debe": 100
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 21
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 121
+          }
+        ]
+      },
+      "relacionadas": [
+        "708",
+        "703"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7084",
+      "nombre": "Devoluciones de ventas de envases y embalajes",
+      "subgrupo": "70",
+      "descripcion": "Devoluciones de clientes y descuentos posteriores a la factura por defectos en las ventas de envases y embalajes. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por las ventas devueltas y los descuentos concedidos, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente devuelve envases y embalajes por 100 € más 21 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7084",
+            "nombre": "Devoluciones de ventas de envases y embalajes",
+            "debe": 100
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 21
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 121
+          }
+        ]
+      },
+      "relacionadas": [
+        "708",
+        "704"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "709",
+      "nombre": "«Rappels» sobre ventas",
+      "subgrupo": "70",
+      "descripcion": "Descuentos que concede la empresa a sus clientes por haber alcanzado un volumen de pedidos («rappels»). Se usa por sus cuentas de 4 cifras. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los «rappels» que correspondan a los clientes, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente supera el volumen pactado y se le concede un «rappel» de 400 € más 84 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "7090",
+            "nombre": "«Rappels» sobre ventas de mercaderías",
+            "debe": 400
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 84
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 484
+          }
+        ]
+      },
+      "relacionadas": [
+        "7090",
+        "7091",
+        "7092",
+        "7093",
+        "7094",
+        "430"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7090",
+      "nombre": "«Rappels» sobre ventas de mercaderías",
+      "subgrupo": "70",
+      "descripcion": "«Rappels» concedidos a los clientes en las ventas de mercaderías. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los «rappels» que correspondan a los clientes, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un «rappel» anual de 150 € más 31,50 € de IVA en las ventas de mercaderías.",
+        "asiento": [
+          {
+            "cuenta": "7090",
+            "nombre": "«Rappels» sobre ventas de mercaderías",
+            "debe": 150
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 31.5
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 181.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "709",
+        "700"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7091",
+      "nombre": "«Rappels» sobre ventas de productos terminados",
+      "subgrupo": "70",
+      "descripcion": "«Rappels» concedidos a los clientes en las ventas de productos terminados. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los «rappels» que correspondan a los clientes, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un «rappel» anual de 150 € más 31,50 € de IVA en las ventas de productos terminados.",
+        "asiento": [
+          {
+            "cuenta": "7091",
+            "nombre": "«Rappels» sobre ventas de productos terminados",
+            "debe": 150
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 31.5
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 181.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "709",
+        "701"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7092",
+      "nombre": "«Rappels» sobre ventas de productos semiterminados",
+      "subgrupo": "70",
+      "descripcion": "«Rappels» concedidos a los clientes en las ventas de productos semiterminados. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los «rappels» que correspondan a los clientes, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un «rappel» anual de 150 € más 31,50 € de IVA en las ventas de productos semiterminados.",
+        "asiento": [
+          {
+            "cuenta": "7092",
+            "nombre": "«Rappels» sobre ventas de productos semiterminados",
+            "debe": 150
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 31.5
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 181.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "709",
+        "702"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7093",
+      "nombre": "«Rappels» sobre ventas de subproductos y residuos",
+      "subgrupo": "70",
+      "descripcion": "«Rappels» concedidos a los clientes en las ventas de subproductos y residuos. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los «rappels» que correspondan a los clientes, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un «rappel» anual de 150 € más 31,50 € de IVA en las ventas de subproductos y residuos.",
+        "asiento": [
+          {
+            "cuenta": "7093",
+            "nombre": "«Rappels» sobre ventas de subproductos y residuos",
+            "debe": 150
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 31.5
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 181.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "709",
+        "703"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7094",
+      "nombre": "«Rappels» sobre ventas de envases y embalajes",
+      "subgrupo": "70",
+      "descripcion": "«Rappels» concedidos a los clientes en las ventas de envases y embalajes. Tiene saldo deudor: resta de las ventas en la cuenta de pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Por los «rappels» que correspondan a los clientes, con abono al subgrupo 43 o 57."
+      ],
+      "seAbona": [
+        "Al cierre del ejercicio, por su saldo, con cargo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Se concede a un cliente un «rappel» anual de 150 € más 31,50 € de IVA en las ventas de envases y embalajes.",
+        "asiento": [
+          {
+            "cuenta": "7094",
+            "nombre": "«Rappels» sobre ventas de envases y embalajes",
+            "debe": 150
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "debe": 31.5
+          },
+          {
+            "cuenta": "430",
+            "nombre": "Clientes",
+            "haber": 181.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "709",
+        "704"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "710",
+      "nombre": "Variación de existencias de productos en curso",
+      "subgrupo": "71",
+      "descripcion": "Cuenta de cierre que recoge la diferencia entre las existencias finales e iniciales de productos en curso (subgrupo 33). Si sale acreedora (hay más existencias al final) es un ingreso; si sale deudora, resta.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre, por las existencias iniciales, con abono al subgrupo 33.",
+        "Si su saldo es acreedor, al traspasarlo a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por las existencias finales, con cargo al subgrupo 33.",
+        "Si su saldo es deudor, al traspasarlo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, las existencias iniciales de productos en curso eran 3.000 € y las finales 4.500 €.",
+        "asiento": [
+          {
+            "cuenta": "710",
+            "nombre": "Variación de existencias de productos en curso",
+            "debe": 3000
+          },
+          {
+            "cuenta": "330",
+            "nombre": "Productos en curso A",
+            "haber": 3000
+          },
+          {
+            "cuenta": "330",
+            "nombre": "Productos en curso A",
+            "debe": 4500
+          },
+          {
+            "cuenta": "710",
+            "nombre": "Variación de existencias de productos en curso",
+            "haber": 4500
+          }
+        ]
+      },
+      "relacionadas": [
+        "330",
+        "129"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "711",
+      "nombre": "Variación de existencias de productos semiterminados",
+      "subgrupo": "71",
+      "descripcion": "Cuenta de cierre que recoge la diferencia entre las existencias finales e iniciales de productos semiterminados (subgrupo 34). Si sale acreedora (hay más existencias al final) es un ingreso; si sale deudora, resta.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre, por las existencias iniciales, con abono al subgrupo 34.",
+        "Si su saldo es acreedor, al traspasarlo a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por las existencias finales, con cargo al subgrupo 34.",
+        "Si su saldo es deudor, al traspasarlo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, las existencias iniciales de productos semiterminados eran 3.000 € y las finales 4.500 €.",
+        "asiento": [
+          {
+            "cuenta": "711",
+            "nombre": "Variación de existencias de productos semiterminados",
+            "debe": 3000
+          },
+          {
+            "cuenta": "340",
+            "nombre": "Productos semiterminados A",
+            "haber": 3000
+          },
+          {
+            "cuenta": "340",
+            "nombre": "Productos semiterminados A",
+            "debe": 4500
+          },
+          {
+            "cuenta": "711",
+            "nombre": "Variación de existencias de productos semiterminados",
+            "haber": 4500
+          }
+        ]
+      },
+      "relacionadas": [
+        "340",
+        "129"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "712",
+      "nombre": "Variación de existencias de productos terminados",
+      "subgrupo": "71",
+      "descripcion": "Cuenta de cierre que recoge la diferencia entre las existencias finales e iniciales de productos terminados (subgrupo 35). Si sale acreedora (hay más existencias al final) es un ingreso; si sale deudora, resta.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre, por las existencias iniciales, con abono al subgrupo 35.",
+        "Si su saldo es acreedor, al traspasarlo a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por las existencias finales, con cargo al subgrupo 35.",
+        "Si su saldo es deudor, al traspasarlo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, las existencias iniciales de productos terminados eran 3.000 € y las finales 4.500 €.",
+        "asiento": [
+          {
+            "cuenta": "712",
+            "nombre": "Variación de existencias de productos terminados",
+            "debe": 3000
+          },
+          {
+            "cuenta": "350",
+            "nombre": "Productos terminados A",
+            "haber": 3000
+          },
+          {
+            "cuenta": "350",
+            "nombre": "Productos terminados A",
+            "debe": 4500
+          },
+          {
+            "cuenta": "712",
+            "nombre": "Variación de existencias de productos terminados",
+            "haber": 4500
+          }
+        ]
+      },
+      "relacionadas": [
+        "350",
+        "129"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "713",
+      "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+      "subgrupo": "71",
+      "descripcion": "Cuenta de cierre que recoge la diferencia entre las existencias finales e iniciales de subproductos, residuos y materiales recuperados (subgrupo 36). Si sale acreedora (hay más existencias al final) es un ingreso; si sale deudora, resta.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre, por las existencias iniciales, con abono al subgrupo 36.",
+        "Si su saldo es acreedor, al traspasarlo a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por las existencias finales, con cargo al subgrupo 36.",
+        "Si su saldo es deudor, al traspasarlo a la 129."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, las existencias iniciales de subproductos, residuos y materiales recuperados eran 3.000 € y las finales 4.500 €.",
+        "asiento": [
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "debe": 3000
+          },
+          {
+            "cuenta": "360",
+            "nombre": "Subproductos A",
+            "haber": 3000
+          },
+          {
+            "cuenta": "360",
+            "nombre": "Subproductos A",
+            "debe": 4500
+          },
+          {
+            "cuenta": "713",
+            "nombre": "Variación de existencias de subproductos, residuos y materiales recuperados",
+            "haber": 4500
+          }
+        ]
+      },
+      "relacionadas": [
+        "360",
+        "129"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "730",
+      "nombre": "Trabajos realizados para el inmovilizado intangible",
+      "subgrupo": "73",
+      "descripcion": "Contrapartida de los gastos de investigación, desarrollo y otros que la empresa hace con sus medios para crear inmovilizado intangible (subgrupo 20) y que activa.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por los gastos que se activan, con cargo a la 200, 201 o 206."
+      ],
+      "ejemplo": {
+        "operacion": "El departamento informático crea un programa de gestión para la empresa con un coste de 6.000 € en sueldos y materiales.",
+        "asiento": [
+          {
+            "cuenta": "206",
+            "nombre": "Aplicaciones informáticas",
+            "debe": 6000
+          },
+          {
+            "cuenta": "730",
+            "nombre": "Trabajos realizados para el inmovilizado intangible",
+            "haber": 6000
+          }
+        ]
+      },
+      "relacionadas": [
+        "200",
+        "201",
+        "206"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "731",
+      "nombre": "Trabajos realizados para el inmovilizado material",
+      "subgrupo": "73",
+      "descripcion": "Contrapartida de los gastos que la empresa hace con sus medios para construir o ampliar su inmovilizado material (subgrupo 21) y que activa.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe anual de los gastos, con cargo al subgrupo 21."
+      ],
+      "ejemplo": {
+        "operacion": "El personal de un taller fabrica una estantería metálica para el almacén propio con un coste de 1.500 €.",
+        "asiento": [
+          {
+            "cuenta": "216",
+            "nombre": "Mobiliario",
+            "debe": 1500
+          },
+          {
+            "cuenta": "731",
+            "nombre": "Trabajos realizados para el inmovilizado material",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "210",
+        "211",
+        "212",
+        "216"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "732",
+      "nombre": "Trabajos realizados en inversiones inmobiliarias",
+      "subgrupo": "73",
+      "descripcion": "Contrapartida de los gastos que la empresa hace con sus medios para ampliar sus inversiones inmobiliarias (subgrupo 22) y que activa.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe anual de los gastos, con cargo al subgrupo 22."
+      ],
+      "ejemplo": {
+        "operacion": "Una constructora amplía con su propio personal un local que tiene alquilado a terceros, con un coste de 8.000 €.",
+        "asiento": [
+          {
+            "cuenta": "221",
+            "nombre": "Inversiones en construcciones",
+            "debe": 8000
+          },
+          {
+            "cuenta": "732",
+            "nombre": "Trabajos realizados en inversiones inmobiliarias",
+            "haber": 8000
+          }
+        ]
+      },
+      "relacionadas": [
+        "220",
+        "221"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "733",
+      "nombre": "Trabajos realizados para el inmovilizado material en curso",
+      "subgrupo": "73",
+      "descripcion": "Contrapartida de los trabajos que la empresa hace para su inmovilizado y que al cierre no están terminados (subgrupo 23).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe anual de los gastos, con cargo al subgrupo 23."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, la empresa lleva gastados 10.000 € en construir con sus medios una nave que aún no ha terminado.",
+        "asiento": [
+          {
+            "cuenta": "231",
+            "nombre": "Construcciones en curso",
+            "debe": 10000
+          },
+          {
+            "cuenta": "733",
+            "nombre": "Trabajos realizados para el inmovilizado material en curso",
+            "haber": 10000
+          }
+        ]
+      },
+      "relacionadas": [
+        "230",
+        "231",
+        "232",
+        "233"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "740",
+      "nombre": "Subvenciones, donaciones y legados a la explotación",
+      "subgrupo": "74",
+      "descripcion": "Subvenciones, donaciones y legados para la explotación (por ejemplo, para asegurar una rentabilidad mínima o compensar déficits), que van directamente a resultados.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe concedido, con cargo a los subgrupos 44, 47 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "El ayuntamiento concede a la empresa una ayuda de 2.000 € por contratar a un desempleado, que se cobrará más adelante.",
+        "asiento": [
+          {
+            "cuenta": "4708",
+            "nombre": "Hacienda Pública, deudora por subvenciones concedidas",
+            "debe": 2000
+          },
+          {
+            "cuenta": "740",
+            "nombre": "Subvenciones, donaciones y legados a la explotación",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "4708",
+        "522",
+        "172"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "746",
+      "nombre": "Subvenciones, donaciones y legados de capital transferidos al resultado del ejercicio",
+      "subgrupo": "74",
+      "descripcion": "Parte de las subvenciones, donaciones y legados de capital que se lleva cada año a resultados (normalmente al ritmo de la amortización del bien subvencionado).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe traspasado al resultado, según se explica en la 840."
+      ],
+      "ejemplo": {
+        "operacion": "Una máquina subvencionada con 6.000 € se amortiza en 6 años: se llevan a resultados 1.000 € de la subvención este año.",
+        "asiento": [
+          {
+            "cuenta": "840",
+            "nombre": "Transferencia de subvenciones oficiales de capital",
+            "debe": 1000
+          },
+          {
+            "cuenta": "746",
+            "nombre": "Subvenciones, donaciones y legados de capital transferidos al resultado del ejercicio",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "840",
+        "130",
+        "131"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "747",
+      "nombre": "Otras subvenciones, donaciones y legados transferidos al resultado del ejercicio",
+      "subgrupo": "74",
+      "descripcion": "Parte de otras subvenciones, donaciones y legados (no de capital) que se lleva a resultados.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe traspasado al resultado, según se explica en la 842."
+      ],
+      "ejemplo": {
+        "operacion": "Se imputan a resultados 500 € de una subvención para financiar gastos plurianuales.",
+        "asiento": [
+          {
+            "cuenta": "842",
+            "nombre": "Transferencia de otras subvenciones, donaciones y legados",
+            "debe": 500
+          },
+          {
+            "cuenta": "747",
+            "nombre": "Otras subvenciones, donaciones y legados transferidos al resultado del ejercicio",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "842",
+        "132"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "751",
+      "nombre": "Resultados de operaciones en común",
+      "subgrupo": "75",
+      "descripcion": "Resultados de operaciones en común (cuentas en participación y similares) a favor de la empresa. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Ver 7510 y 7511."
+      ],
+      "ejemplo": {
+        "operacion": "Como partícipe no gestor de una cuenta en participación, a la empresa le corresponden 1.200 € de beneficio.",
+        "asiento": [
+          {
+            "cuenta": "449",
+            "nombre": "Deudores por operaciones en común",
+            "debe": 1200
+          },
+          {
+            "cuenta": "7511",
+            "nombre": "Beneficio atribuido (partícipe o asociado no gestor)",
+            "haber": 1200
+          }
+        ]
+      },
+      "relacionadas": [
+        "7510",
+        "7511",
+        "419",
+        "449",
+        "651"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7510",
+      "nombre": "Pérdida transferida (gestor)",
+      "subgrupo": "75",
+      "descripcion": "Pérdida de una operación en común que la empresa gestora traslada a los partícipes no gestores.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por la pérdida atribuible a los partícipes no gestores, con cargo a la 419, la 449 o el subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "La cuenta en participación da pérdidas y la gestora imputa 700 € al partícipe no gestor.",
+        "asiento": [
+          {
+            "cuenta": "449",
+            "nombre": "Deudores por operaciones en común",
+            "debe": 700
+          },
+          {
+            "cuenta": "7510",
+            "nombre": "Pérdida transferida (gestor)",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "751",
+        "449"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7511",
+      "nombre": "Beneficio atribuido (partícipe o asociado no gestor)",
+      "subgrupo": "75",
+      "descripcion": "Beneficio que corresponde a la empresa como partícipe no gestor de una operación en común.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio, con cargo a la 419, la 449 o el subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa gestora transfiere por banco 900 € de beneficio a la empresa, que es partícipe.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 900
+          },
+          {
+            "cuenta": "7511",
+            "nombre": "Beneficio atribuido (partícipe o asociado no gestor)",
+            "haber": 900
+          }
+        ]
+      },
+      "relacionadas": [
+        "751",
+        "6510"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "752",
+      "nombre": "Ingresos por arrendamientos",
+      "subgrupo": "75",
+      "descripcion": "Ingresos por alquilar (arrendamiento operativo) bienes muebles o inmuebles a terceros, cuando no es la actividad principal de la empresa.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de los ingresos, con cargo al subgrupo 44 o 57."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa alquila un local que no usa: cobra por banco 800 € más 168 € de IVA, con retención del 19 % (152 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 816
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 152
+          },
+          {
+            "cuenta": "752",
+            "nombre": "Ingresos por arrendamientos",
+            "haber": 800
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 168
+          }
+        ]
+      },
+      "relacionadas": [
+        "621",
+        "220",
+        "473"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "753",
+      "nombre": "Ingresos de propiedad industrial cedida en explotación",
+      "subgrupo": "75",
+      "descripcion": "Ingresos por ceder a otros el uso de patentes, marcas y demás propiedad industrial.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de los ingresos, con cargo al subgrupo 44 o 57 (análogo a la 752)."
+      ],
+      "ejemplo": {
+        "operacion": "Otra empresa paga a la empresa un canon de 1.000 € más 210 € de IVA por usar su marca.",
+        "asiento": [
+          {
+            "cuenta": "440",
+            "nombre": "Deudores",
+            "debe": 1210
+          },
+          {
+            "cuenta": "753",
+            "nombre": "Ingresos de propiedad industrial cedida en explotación",
+            "haber": 1000
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 210
+          }
+        ]
+      },
+      "relacionadas": [
+        "203",
+        "621"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "754",
+      "nombre": "Ingresos por comisiones",
+      "subgrupo": "75",
+      "descripcion": "Comisiones por mediaciones hechas de forma ocasional. Si la mediación es la actividad principal, van a la 705.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de los ingresos, con cargo al subgrupo 44 o 57 (análogo a la 752)."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa cobra por banco una comisión de 300 € más 63 € de IVA por presentar un cliente a otra empresa.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 363
+          },
+          {
+            "cuenta": "754",
+            "nombre": "Ingresos por comisiones",
+            "haber": 300
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 63
+          }
+        ]
+      },
+      "relacionadas": [
+        "705",
+        "623"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "755",
+      "nombre": "Ingresos por servicios al personal",
+      "subgrupo": "75",
+      "descripcion": "Ingresos por servicios que la empresa presta a su personal (comedor, transporte, vivienda...).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de los ingresos, generalmente con cargo al subgrupo 57 o a la 649."
+      ],
+      "ejemplo": {
+        "operacion": "Los empleados pagan en efectivo 200 € por el servicio de comedor de la empresa (exento de IVA).",
+        "asiento": [
+          {
+            "cuenta": "570",
+            "nombre": "Caja, euros",
+            "debe": 200
+          },
+          {
+            "cuenta": "755",
+            "nombre": "Ingresos por servicios al personal",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "649",
+        "640"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "759",
+      "nombre": "Ingresos por servicios diversos",
+      "subgrupo": "75",
+      "descripcion": "Ingresos por servicios prestados de forma ocasional a otras empresas o particulares (transporte, reparaciones, asesorías, informes...).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de los ingresos, con cargo al subgrupo 44 o 57 (análogo a la 752)."
+      ],
+      "ejemplo": {
+        "operacion": "Una tienda presta su furgoneta a otro comercio para un transporte puntual y le factura 150 € más 31,50 € de IVA.",
+        "asiento": [
+          {
+            "cuenta": "440",
+            "nombre": "Deudores",
+            "debe": 181.5
+          },
+          {
+            "cuenta": "759",
+            "nombre": "Ingresos por servicios diversos",
+            "haber": 150
+          },
+          {
+            "cuenta": "477",
+            "nombre": "Hacienda Pública, IVA repercutido",
+            "haber": 31.5
+          }
+        ]
+      },
+      "relacionadas": [
+        "705",
+        "440"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "760",
+      "nombre": "Ingresos de participaciones en instrumentos de patrimonio",
+      "subgrupo": "76",
+      "descripcion": "Dividendos y demás rentas de participaciones en el capital de otras empresas, devengados en el ejercicio. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Cuando nace el derecho a cobrar el dividendo, por su importe íntegro, con cargo al subgrupo 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Una sociedad cotizada en la que la empresa tiene acciones acuerda un dividendo de 500 € para la empresa.",
+        "asiento": [
+          {
+            "cuenta": "545",
+            "nombre": "Dividendo a cobrar",
+            "debe": 500
+          },
+          {
+            "cuenta": "7603",
+            "nombre": "Ingresos de participaciones en instrumentos de patrimonio, otras empresas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "7600",
+        "7603",
+        "535",
+        "545",
+        "473"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7600",
+      "nombre": "Ingresos de participaciones en instrumentos de patrimonio, empresas del grupo",
+      "subgrupo": "76",
+      "descripcion": "Dividendos de participaciones en empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Cuando nace el derecho a cobrar el dividendo, por su importe íntegro, con cargo al subgrupo 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por banco el dividendo de 1.000 € acordado por una empresa del grupo, con una retención del 19 % (190 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 810
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 190
+          },
+          {
+            "cuenta": "7600",
+            "nombre": "Ingresos de participaciones en instrumentos de patrimonio, empresas del grupo",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "760",
+        "5353"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7601",
+      "nombre": "Ingresos de participaciones en instrumentos de patrimonio, empresas asociadas",
+      "subgrupo": "76",
+      "descripcion": "Dividendos de participaciones en empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Cuando nace el derecho a cobrar el dividendo, por su importe íntegro, con cargo al subgrupo 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por banco el dividendo de 1.000 € acordado por una empresa asociada, con una retención del 19 % (190 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 810
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 190
+          },
+          {
+            "cuenta": "7601",
+            "nombre": "Ingresos de participaciones en instrumentos de patrimonio, empresas asociadas",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "760",
+        "5354"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7602",
+      "nombre": "Ingresos de participaciones en instrumentos de patrimonio, otras partes vinculadas",
+      "subgrupo": "76",
+      "descripcion": "Dividendos de participaciones en otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Cuando nace el derecho a cobrar el dividendo, por su importe íntegro, con cargo al subgrupo 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por banco el dividendo de 1.000 € acordado por otra parte vinculada, con una retención del 19 % (190 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 810
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 190
+          },
+          {
+            "cuenta": "7602",
+            "nombre": "Ingresos de participaciones en instrumentos de patrimonio, otras partes vinculadas",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "760",
+        "5355"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7603",
+      "nombre": "Ingresos de participaciones en instrumentos de patrimonio, otras empresas",
+      "subgrupo": "76",
+      "descripcion": "Dividendos de participaciones en otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Cuando nace el derecho a cobrar el dividendo, por su importe íntegro, con cargo al subgrupo 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobra por banco el dividendo de 1.000 € acordado por otra empresa, con una retención del 19 % (190 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 810
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 190
+          },
+          {
+            "cuenta": "7603",
+            "nombre": "Ingresos de participaciones en instrumentos de patrimonio, otras empresas",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "760",
+        "545"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "761",
+      "nombre": "Ingresos de valores representativos de deuda",
+      "subgrupo": "76",
+      "descripcion": "Intereses de valores de renta fija (bonos, obligaciones, letras...) a favor de la empresa, devengados en el ejercicio. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses (implícitos y explícitos), por su importe íntegro, con cargo a los subgrupos 24, 25, 53 o 54 y, en su caso, a la 473.",
+        "Por la imputación a resultados del saldo positivo acumulado en el patrimonio neto de ciertos activos reclasificados, con cargo a la 802."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se devengan 120 € de intereses de unos bonos que se cobrarán en abril.",
+        "asiento": [
+          {
+            "cuenta": "546",
+            "nombre": "Intereses a corto plazo de valores representativos de deudas",
+            "debe": 120
+          },
+          {
+            "cuenta": "7613",
+            "nombre": "Ingresos de valores representativos de deuda, otras empresas",
+            "haber": 120
+          }
+        ]
+      },
+      "relacionadas": [
+        "7610",
+        "7613",
+        "533",
+        "546"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7610",
+      "nombre": "Ingresos de valores representativos de deuda, empresas del grupo",
+      "subgrupo": "76",
+      "descripcion": "Intereses de valores de deuda emitidos por empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 200 € de intereses de bonos de una empresa del grupo, con una retención del 19 % (38 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 162
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 38
+          },
+          {
+            "cuenta": "7610",
+            "nombre": "Ingresos de valores representativos de deuda, empresas del grupo",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "761",
+        "5333"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7611",
+      "nombre": "Ingresos de valores representativos de deuda, empresas asociadas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de valores de deuda emitidos por empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 200 € de intereses de bonos de una empresa asociada, con una retención del 19 % (38 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 162
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 38
+          },
+          {
+            "cuenta": "7611",
+            "nombre": "Ingresos de valores representativos de deuda, empresas asociadas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "761",
+        "5334"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7612",
+      "nombre": "Ingresos de valores representativos de deuda, otras partes vinculadas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de valores de deuda emitidos por otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 200 € de intereses de bonos de otra parte vinculada, con una retención del 19 % (38 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 162
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 38
+          },
+          {
+            "cuenta": "7612",
+            "nombre": "Ingresos de valores representativos de deuda, otras partes vinculadas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "761",
+        "5335"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7613",
+      "nombre": "Ingresos de valores representativos de deuda, otras empresas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de valores de deuda emitidos por otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 200 € de intereses de bonos de otra empresa, con una retención del 19 % (38 €).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 162
+          },
+          {
+            "cuenta": "473",
+            "nombre": "Hacienda Pública, retenciones y pagos a cuenta",
+            "debe": 38
+          },
+          {
+            "cuenta": "7613",
+            "nombre": "Ingresos de valores representativos de deuda, otras empresas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "761",
+        "546"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "762",
+      "nombre": "Ingresos de créditos",
+      "subgrupo": "76",
+      "descripcion": "Intereses de préstamos y otros créditos concedidos por la empresa, devengados en el ejercicio. Se usa por sus cuentas de 4 y 5 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses (implícitos y explícitos), por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se devengan 40 € de intereses de un préstamo a corto plazo concedido a otra empresa.",
+        "asiento": [
+          {
+            "cuenta": "547",
+            "nombre": "Intereses a corto plazo de créditos",
+            "debe": 40
+          },
+          {
+            "cuenta": "76213",
+            "nombre": "Ingresos de créditos a corto plazo, otras empresas",
+            "haber": 40
+          }
+        ]
+      },
+      "relacionadas": [
+        "7620",
+        "7621",
+        "534",
+        "547"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7620",
+      "nombre": "Ingresos de créditos a largo plazo",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a largo plazo concedidos por la empresa. Se usa por sus cuentas de 5 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 100 € de intereses de un crédito a largo plazo concedido a otra empresa (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 100
+          },
+          {
+            "cuenta": "76203",
+            "nombre": "Ingresos de créditos a largo plazo, otras empresas",
+            "haber": 100
+          }
+        ]
+      },
+      "relacionadas": [
+        "762",
+        "76200",
+        "76203"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76200",
+      "nombre": "Ingresos de créditos a largo plazo, empresas del grupo",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a largo plazo concedidos a empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a largo plazo concedido a una empresa del grupo (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76200",
+            "nombre": "Ingresos de créditos a largo plazo, empresas del grupo",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7620",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76201",
+      "nombre": "Ingresos de créditos a largo plazo, empresas asociadas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a largo plazo concedidos a empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a largo plazo concedido a una empresa asociada (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76201",
+            "nombre": "Ingresos de créditos a largo plazo, empresas asociadas",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7620",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76202",
+      "nombre": "Ingresos de créditos a largo plazo, otras partes vinculadas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a largo plazo concedidos a otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a largo plazo concedido a otra parte vinculada (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76202",
+            "nombre": "Ingresos de créditos a largo plazo, otras partes vinculadas",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7620",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76203",
+      "nombre": "Ingresos de créditos a largo plazo, otras empresas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a largo plazo concedidos a otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a largo plazo concedido a otra empresa (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76203",
+            "nombre": "Ingresos de créditos a largo plazo, otras empresas",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7620",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7621",
+      "nombre": "Ingresos de créditos a corto plazo",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a corto plazo concedidos por la empresa. Se usa por sus cuentas de 5 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 100 € de intereses de un crédito a corto plazo concedido a otra empresa (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 100
+          },
+          {
+            "cuenta": "76213",
+            "nombre": "Ingresos de créditos a corto plazo, otras empresas",
+            "haber": 100
+          }
+        ]
+      },
+      "relacionadas": [
+        "762",
+        "76210",
+        "76213"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76210",
+      "nombre": "Ingresos de créditos a corto plazo, empresas del grupo",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a corto plazo concedidos a empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a corto plazo concedido a una empresa del grupo (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76210",
+            "nombre": "Ingresos de créditos a corto plazo, empresas del grupo",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7621",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76211",
+      "nombre": "Ingresos de créditos a corto plazo, empresas asociadas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a corto plazo concedidos a empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a corto plazo concedido a una empresa asociada (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76211",
+            "nombre": "Ingresos de créditos a corto plazo, empresas asociadas",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7621",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76212",
+      "nombre": "Ingresos de créditos a corto plazo, otras partes vinculadas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a corto plazo concedidos a otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a corto plazo concedido a otra parte vinculada (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76212",
+            "nombre": "Ingresos de créditos a corto plazo, otras partes vinculadas",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7621",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "76213",
+      "nombre": "Ingresos de créditos a corto plazo, otras empresas",
+      "subgrupo": "76",
+      "descripcion": "Intereses de créditos a corto plazo concedidos a otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al devengo de los intereses, por su importe íntegro, con cargo a los subgrupos 24, 25, 26, 43, 44, 53 o 54 y, en su caso, a la 473."
+      ],
+      "ejemplo": {
+        "operacion": "Se cobran por banco 80 € de intereses del crédito a corto plazo concedido a otra empresa (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 80
+          },
+          {
+            "cuenta": "76213",
+            "nombre": "Ingresos de créditos a corto plazo, otras empresas",
+            "haber": 80
+          }
+        ]
+      },
+      "relacionadas": [
+        "7621",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "763",
+      "nombre": "Beneficios por valoración de instrumentos financieros por su valor razonable",
+      "subgrupo": "76",
+      "descripcion": "Beneficios por valorar instrumentos financieros a valor razonable, incluidos los de su reclasificación. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Ver 7630 a 7634."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, unas acciones cotizadas compradas para especular por 3.000 € valen 3.300 €.",
+        "asiento": [
+          {
+            "cuenta": "540",
+            "nombre": "Inversiones financieras a corto plazo en instrumentos de patrimonio",
+            "debe": 300
+          },
+          {
+            "cuenta": "7630",
+            "nombre": "Beneficios de cartera de negociación",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "7630",
+        "7631",
+        "7632",
+        "7633",
+        "7634",
+        "663"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7630",
+      "nombre": "Beneficios de cartera de negociación",
+      "subgrupo": "76",
+      "descripcion": "Beneficios de valor razonable de instrumentos financieros mantenidos para negociar (subida de activos o bajada de pasivos).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por la subida de valor razonable de los activos o la bajada de los pasivos de esta categoría, con cargo a la cuenta del elemento."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, las acciones de la cartera de negociación ganan 400 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "540",
+            "nombre": "Inversiones financieras a corto plazo en instrumentos de patrimonio",
+            "debe": 400
+          },
+          {
+            "cuenta": "7630",
+            "nombre": "Beneficios de cartera de negociación",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "763",
+        "6630",
+        "540",
+        "5590"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7631",
+      "nombre": "Beneficios de designados por la empresa",
+      "subgrupo": "76",
+      "descripcion": "Beneficios de valor razonable de instrumentos financieros que la empresa ha designado voluntariamente en la categoría de valor razonable con cambios en pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Análogo a la 7630: por la subida de valor de los activos o la bajada de los pasivos, con cargo a la cuenta del elemento."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, unos bonos a largo plazo designados a valor razonable con cambios en resultados ganan 250 €.",
+        "asiento": [
+          {
+            "cuenta": "251",
+            "nombre": "Valores representativos de deuda a largo plazo",
+            "debe": 250
+          },
+          {
+            "cuenta": "7631",
+            "nombre": "Beneficios de designados por la empresa",
+            "haber": 250
+          }
+        ]
+      },
+      "relacionadas": [
+        "763",
+        "7630"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7632",
+      "nombre": "Beneficios de activos financieros a valor razonable con cambios en el patrimonio neto",
+      "subgrupo": "76",
+      "descripcion": "Beneficios acumulados en el patrimonio neto que pasan a resultados al dar de baja un activo financiero a valor razonable con cambios en el patrimonio neto.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al dar de baja o vender el instrumento, por el saldo positivo acumulado en el patrimonio neto, con cargo a la 802."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden unos bonos de esta categoría que acumulaban en el patrimonio neto un beneficio de 300 €.",
+        "asiento": [
+          {
+            "cuenta": "802",
+            "nombre": "Transferencia de beneficios en activos financieros a valor razonable con cambios en el patrimonio neto",
+            "debe": 300
+          },
+          {
+            "cuenta": "7632",
+            "nombre": "Beneficios de activos financieros a valor razonable con cambios en el patrimonio neto",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "763",
+        "802",
+        "900"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7633",
+      "nombre": "Beneficios de instrumentos de cobertura",
+      "subgrupo": "76",
+      "descripcion": "Beneficios de instrumentos de cobertura de flujos de efectivo cuando ya no se espera que ocurra la transacción cubierta.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al transferir a resultados el importe positivo reconocido en el patrimonio neto, con cargo a la 812."
+      ],
+      "ejemplo": {
+        "operacion": "Se cancela la compra en dólares que se cubría y el beneficio de 500 € acumulado en el patrimonio neto pasa a resultados.",
+        "asiento": [
+          {
+            "cuenta": "812",
+            "nombre": "Transferencia de beneficios por coberturas de flujos de efectivo",
+            "debe": 500
+          },
+          {
+            "cuenta": "7633",
+            "nombre": "Beneficios de instrumentos de cobertura",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "763",
+        "812",
+        "5593"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7634",
+      "nombre": "Beneficios de otros instrumentos financieros",
+      "subgrupo": "76",
+      "descripcion": "Beneficios de valor razonable de los demás instrumentos financieros de la categoría de valor razonable con cambios en pérdidas y ganancias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Análogo a la 7630: por la subida de valor de los activos o la bajada de los pasivos, con cargo a la cuenta del elemento."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre, unas participaciones en un fondo de inversión valoradas a valor razonable ganan 150 €.",
+        "asiento": [
+          {
+            "cuenta": "250",
+            "nombre": "Inversiones financieras a largo plazo en instrumentos de patrimonio",
+            "debe": 150
+          },
+          {
+            "cuenta": "7634",
+            "nombre": "Beneficios de otros instrumentos financieros",
+            "haber": 150
+          }
+        ]
+      },
+      "relacionadas": [
+        "763",
+        "7630"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "766",
+      "nombre": "Beneficios en participaciones y valores representativos de deuda",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender participaciones y valores de deuda (salvo los que van a la 763 y la 773). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 5.300 € unos bonos a corto plazo que costaron 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 5300
+          },
+          {
+            "cuenta": "541",
+            "nombre": "Valores representativos de deuda a corto plazo",
+            "haber": 5000
+          },
+          {
+            "cuenta": "7668",
+            "nombre": "Beneficios en valores representativos de deuda a corto plazo, otras empresas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "7663",
+        "7668",
+        "666",
+        "541"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7660",
+      "nombre": "Beneficios en valores representativos de deuda a largo plazo, empresas del grupo",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender valores de deuda a largo plazo de empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a largo plazo de empresas del grupo que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "2413",
+            "nombre": "Valores representativos de deuda a largo plazo de empresas del grupo",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7660",
+            "nombre": "Beneficios en valores representativos de deuda a largo plazo, empresas del grupo",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "2413"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7661",
+      "nombre": "Beneficios en valores representativos de deuda a largo plazo, empresas asociadas",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender valores de deuda a largo plazo de empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a largo plazo de empresas asociadas que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "2414",
+            "nombre": "Valores representativos de deuda a largo plazo de empresas asociadas",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7661",
+            "nombre": "Beneficios en valores representativos de deuda a largo plazo, empresas asociadas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "2414"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7662",
+      "nombre": "Beneficios en valores representativos de deuda a largo plazo, otras partes vinculadas",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender valores de deuda a largo plazo de otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a largo plazo de otras partes vinculadas que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "2415",
+            "nombre": "Valores representativos de deuda a largo plazo de otras partes vinculadas",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7662",
+            "nombre": "Beneficios en valores representativos de deuda a largo plazo, otras partes vinculadas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "2415"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7663",
+      "nombre": "Beneficios en participaciones y valores representativos de deuda a largo plazo, otras empresas",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender participaciones y valores de deuda a largo plazo de otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a largo plazo de otras empresas que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "251",
+            "nombre": "Valores representativos de deuda a largo plazo",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7663",
+            "nombre": "Beneficios en participaciones y valores representativos de deuda a largo plazo, otras empresas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "251"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7665",
+      "nombre": "Beneficios en participaciones y valores representativos de deuda a corto plazo, empresas del grupo",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender participaciones y valores de deuda a corto plazo de empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a corto plazo de empresas del grupo que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "5313",
+            "nombre": "Valores representativos de deuda a corto plazo de empresas del grupo",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7665",
+            "nombre": "Beneficios en participaciones y valores representativos de deuda a corto plazo, empresas del grupo",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "5313"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7666",
+      "nombre": "Beneficios en participaciones y valores representativos de deuda a corto plazo, empresas asociadas",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender participaciones y valores de deuda a corto plazo de empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a corto plazo de empresas asociadas que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "5314",
+            "nombre": "Valores representativos de deuda a corto plazo de empresas asociadas",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7666",
+            "nombre": "Beneficios en participaciones y valores representativos de deuda a corto plazo, empresas asociadas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "5314"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7667",
+      "nombre": "Beneficios en valores representativos de deuda a corto plazo, otras partes vinculadas",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender valores de deuda a corto plazo de otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a corto plazo de otras partes vinculadas que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "5315",
+            "nombre": "Valores representativos de deuda a corto plazo de otras partes vinculadas",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7667",
+            "nombre": "Beneficios en valores representativos de deuda a corto plazo, otras partes vinculadas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "5315"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7668",
+      "nombre": "Beneficios en valores representativos de deuda a corto plazo, otras empresas",
+      "subgrupo": "76",
+      "descripcion": "Beneficios al vender valores de deuda a corto plazo de otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio en la venta, generalmente con cargo al subgrupo 57."
+      ],
+      "ejemplo": {
+        "operacion": "Se venden por 3.200 € valores de deuda a corto plazo de otras empresas que costaron 3.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 3200
+          },
+          {
+            "cuenta": "541",
+            "nombre": "Valores representativos de deuda a corto plazo",
+            "haber": 3000
+          },
+          {
+            "cuenta": "7668",
+            "nombre": "Beneficios en valores representativos de deuda a corto plazo, otras empresas",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "766",
+        "541"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "767",
+      "nombre": "Ingresos de activos afectos y de derechos de reembolso relativos a retribuciones a largo plazo",
+      "subgrupo": "76",
+      "descripcion": "Rendimiento esperado de los activos afectos a planes de retribuciones a largo plazo de prestación definida, o de los derechos de reembolso para pagarlas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el rendimiento positivo esperado, con cargo a la 140 o la 257."
+      ],
+      "ejemplo": {
+        "operacion": "Los activos afectos al plan de pensiones de prestación definida tienen un rendimiento esperado de 600 € en el año.",
+        "asiento": [
+          {
+            "cuenta": "140",
+            "nombre": "Provisión por retribuciones a largo plazo al personal",
+            "debe": 600
+          },
+          {
+            "cuenta": "767",
+            "nombre": "Ingresos de activos afectos y de derechos de reembolso relativos a retribuciones a largo plazo",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "140",
+        "257",
+        "644"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "768",
+      "nombre": "Diferencias positivas de cambio",
+      "subgrupo": "76",
+      "descripcion": "Ganancias por variaciones del tipo de cambio en partidas monetarias en moneda extranjera (cuentas en divisas, clientes y proveedores extranjeros, préstamos...).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por la ganancia de valoración de las partidas monetarias vivas, con cargo a esas cuentas.",
+        "Al cobrar o pagar en divisas, por la ganancia producida, generalmente con cargo al subgrupo 57.",
+        "Al dar de baja un elemento con diferencia de conversión positiva, con cargo a la 821.",
+        "En coberturas de una inversión neta en el extranjero, con cargo a la 813."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente estadounidense paga una factura contabilizada por 2.000 €; por el cambio, se reciben 2.050 €.",
+        "asiento": [
+          {
+            "cuenta": "573",
+            "nombre": "Bancos e instituciones de crédito c/c vista, moneda extranjera",
+            "debe": 2050
+          },
+          {
+            "cuenta": "4304",
+            "nombre": "Clientes (moneda extranjera)",
+            "haber": 2000
+          },
+          {
+            "cuenta": "768",
+            "nombre": "Diferencias positivas de cambio",
+            "haber": 50
+          }
+        ]
+      },
+      "relacionadas": [
+        "668",
+        "571",
+        "573",
+        "4304"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "769",
+      "nombre": "Otros ingresos financieros",
+      "subgrupo": "76",
+      "descripcion": "Otros ingresos financieros no recogidos en las cuentas anteriores de este subgrupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de los ingresos devengados."
+      ],
+      "ejemplo": {
+        "operacion": "El banco abona en cuenta 15 € de remuneración de la cuenta corriente (retención omitida para simplificar).",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 15
+          },
+          {
+            "cuenta": "769",
+            "nombre": "Otros ingresos financieros",
+            "haber": 15
+          }
+        ]
+      },
+      "relacionadas": [
+        "669",
+        "762"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "770",
+      "nombre": "Beneficios procedentes del inmovilizado intangible",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender elementos del inmovilizado intangible.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 2.000 € una aplicación informática que costó 4.000 € y estaba amortizada en 2.500 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 2000
+          },
+          {
+            "cuenta": "2806",
+            "nombre": "Amortización acumulada de aplicaciones informáticas",
+            "debe": 2500
+          },
+          {
+            "cuenta": "206",
+            "nombre": "Aplicaciones informáticas",
+            "haber": 4000
+          },
+          {
+            "cuenta": "770",
+            "nombre": "Beneficios procedentes del inmovilizado intangible",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "206",
+        "280",
+        "670"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "771",
+      "nombre": "Beneficios procedentes del inmovilizado material",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender elementos del inmovilizado material.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 6.000 € una furgoneta que costó 20.000 € y estaba amortizada en 15.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 6000
+          },
+          {
+            "cuenta": "2818",
+            "nombre": "Amortización acumulada de elementos de transporte",
+            "debe": 15000
+          },
+          {
+            "cuenta": "218",
+            "nombre": "Elementos de transporte",
+            "haber": 20000
+          },
+          {
+            "cuenta": "771",
+            "nombre": "Beneficios procedentes del inmovilizado material",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "218",
+        "281",
+        "671",
+        "543"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "772",
+      "nombre": "Beneficios procedentes de las inversiones inmobiliarias",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender inversiones inmobiliarias.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 95.000 € un piso alquilado a terceros que costó 100.000 € y estaba amortizado en 20.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 95000
+          },
+          {
+            "cuenta": "282",
+            "nombre": "Amortización acumulada de las inversiones inmobiliarias",
+            "debe": 20000
+          },
+          {
+            "cuenta": "221",
+            "nombre": "Inversiones en construcciones",
+            "haber": 100000
+          },
+          {
+            "cuenta": "772",
+            "nombre": "Beneficios procedentes de las inversiones inmobiliarias",
+            "haber": 15000
+          }
+        ]
+      },
+      "relacionadas": [
+        "221",
+        "282",
+        "672"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "773",
+      "nombre": "Beneficios procedentes de participaciones a largo plazo en partes vinculadas",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender participaciones a largo plazo en partes vinculadas. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 12.000 € una participación en una empresa del grupo que costó 10.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 12000
+          },
+          {
+            "cuenta": "2403",
+            "nombre": "Participaciones a largo plazo en empresas del grupo",
+            "haber": 10000
+          },
+          {
+            "cuenta": "7733",
+            "nombre": "Beneficios procedentes de participaciones a largo plazo, empresas del grupo",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "7733",
+        "7734",
+        "7735",
+        "240",
+        "673"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7733",
+      "nombre": "Beneficios procedentes de participaciones a largo plazo, empresas del grupo",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender participaciones a largo plazo en empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 5.500 € una participación en una empresa del grupo que costó 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 5500
+          },
+          {
+            "cuenta": "2403",
+            "nombre": "Participaciones a largo plazo en empresas del grupo",
+            "haber": 5000
+          },
+          {
+            "cuenta": "7733",
+            "nombre": "Beneficios procedentes de participaciones a largo plazo, empresas del grupo",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "773",
+        "2403"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7734",
+      "nombre": "Beneficios procedentes de participaciones a largo plazo, empresas asociadas",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender participaciones a largo plazo en empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 5.500 € una participación en una empresa asociada que costó 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 5500
+          },
+          {
+            "cuenta": "2404",
+            "nombre": "Participaciones a largo plazo en empresas asociadas",
+            "haber": 5000
+          },
+          {
+            "cuenta": "7734",
+            "nombre": "Beneficios procedentes de participaciones a largo plazo, empresas asociadas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "773",
+        "2404"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7735",
+      "nombre": "Beneficios procedentes de participaciones a largo plazo, otras partes vinculadas",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al vender participaciones a largo plazo en otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio obtenido en la venta, generalmente con cargo a las cuentas del grupo 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "Se vende por 5.500 € una participación en otra parte vinculada que costó 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 5500
+          },
+          {
+            "cuenta": "2405",
+            "nombre": "Participaciones a largo plazo en otras partes vinculadas",
+            "haber": 5000
+          },
+          {
+            "cuenta": "7735",
+            "nombre": "Beneficios procedentes de participaciones a largo plazo, otras partes vinculadas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "773",
+        "2405"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "774",
+      "nombre": "Diferencia negativa en combinaciones de negocios",
+      "subgrupo": "77",
+      "descripcion": "Exceso del valor razonable de los activos adquiridos menos los pasivos asumidos sobre el precio pagado en una combinación de negocios (una compra «ventajosa»).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por ese exceso, con cargo a las cuentas de los grupos 2, 3, 4 y 5 que correspondan."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa compra un negocio por 50.000 €: recibe una nave valorada en 60.000 € y asume deudas con proveedores por 5.000 €.",
+        "asiento": [
+          {
+            "cuenta": "211",
+            "nombre": "Construcciones",
+            "debe": 60000
+          },
+          {
+            "cuenta": "400",
+            "nombre": "Proveedores",
+            "haber": 5000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 50000
+          },
+          {
+            "cuenta": "774",
+            "nombre": "Diferencia negativa en combinaciones de negocios",
+            "haber": 5000
+          }
+        ]
+      },
+      "relacionadas": [
+        "204"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "775",
+      "nombre": "Beneficios por operaciones con obligaciones propias",
+      "subgrupo": "77",
+      "descripcion": "Beneficios al amortizar (recomprar o reembolsar) obligaciones emitidas por la propia empresa.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el beneficio al amortizar los valores, con cargo al subgrupo 17."
+      ],
+      "ejemplo": {
+        "operacion": "La empresa recompra en bolsa por 9.800 € bonos propios contabilizados por 10.000 €.",
+        "asiento": [
+          {
+            "cuenta": "177",
+            "nombre": "Obligaciones y bonos",
+            "debe": 10000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 9800
+          },
+          {
+            "cuenta": "775",
+            "nombre": "Beneficios por operaciones con obligaciones propias",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "177",
+        "675"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "778",
+      "nombre": "Ingresos excepcionales",
+      "subgrupo": "77",
+      "descripcion": "Ingresos y beneficios excepcionales y de cuantía significativa que no deben ir a otras cuentas; por ejemplo, cobrar créditos que se dieron por incobrables.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe del ingreso, con cargo a la cuenta que corresponda."
+      ],
+      "ejemplo": {
+        "operacion": "Un cliente cuya deuda de 1.000 € se dio por perdida hace dos años paga por banco.",
+        "asiento": [
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "debe": 1000
+          },
+          {
+            "cuenta": "778",
+            "nombre": "Ingresos excepcionales",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "678",
+        "650"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "790",
+      "nombre": "Reversión del deterioro del inmovilizado intangible",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor del inmovilizado intangible, hasta el límite de los deterioros registrados antes.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 290 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Una patente deteriorada en 1.000 € el año pasado recupera 600 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "2903",
+            "nombre": "Deterioro de valor de propiedad industrial",
+            "debe": 600
+          },
+          {
+            "cuenta": "790",
+            "nombre": "Reversión del deterioro del inmovilizado intangible",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "290",
+        "690"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "791",
+      "nombre": "Reversión del deterioro del inmovilizado material",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor del inmovilizado material, hasta el límite de los deterioros registrados antes.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 291 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Una máquina deteriorada en 2.000 € recupera 2.000 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "2913",
+            "nombre": "Deterioro de valor de maquinaria",
+            "debe": 2000
+          },
+          {
+            "cuenta": "791",
+            "nombre": "Reversión del deterioro del inmovilizado material",
+            "haber": 2000
+          }
+        ]
+      },
+      "relacionadas": [
+        "291",
+        "691"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "792",
+      "nombre": "Reversión del deterioro de las inversiones inmobiliarias",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de las inversiones inmobiliarias, hasta el límite de los deterioros registrados antes.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 292 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Un local alquilado a terceros recupera 3.000 € del deterioro registrado.",
+        "asiento": [
+          {
+            "cuenta": "2921",
+            "nombre": "Deterioro de valor de construcciones",
+            "debe": 3000
+          },
+          {
+            "cuenta": "792",
+            "nombre": "Reversión del deterioro de las inversiones inmobiliarias",
+            "haber": 3000
+          }
+        ]
+      },
+      "relacionadas": [
+        "292",
+        "692"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "793",
+      "nombre": "Reversión del deterioro de existencias",
+      "subgrupo": "79",
+      "descripcion": "Anulación, al cierre, del deterioro de existencias registrado en el ejercicio anterior. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro contabilizado en el ejercicio anterior, con cargo al subgrupo 39 o a la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se anula el deterioro de 500 € de mercaderías registrado el año anterior (y se dota el nuevo con la 693).",
+        "asiento": [
+          {
+            "cuenta": "390",
+            "nombre": "Deterioro de valor de las mercaderías",
+            "debe": 500
+          },
+          {
+            "cuenta": "7931",
+            "nombre": "Reversión del deterioro de mercaderías",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "7930",
+        "7931",
+        "7932",
+        "7933",
+        "693"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7930",
+      "nombre": "Reversión del deterioro de productos terminados y en curso de fabricación",
+      "subgrupo": "79",
+      "descripcion": "Anulación, al cierre, del deterioro de productos terminados y en curso de fabricación registrado el ejercicio anterior.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro contabilizado en el ejercicio anterior, con cargo al subgrupo 39 o a la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se anula el deterioro de 400 € de productos terminados y en curso de fabricación del año anterior.",
+        "asiento": [
+          {
+            "cuenta": "395",
+            "nombre": "Deterioro de valor de los productos terminados",
+            "debe": 400
+          },
+          {
+            "cuenta": "7930",
+            "nombre": "Reversión del deterioro de productos terminados y en curso de fabricación",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "793",
+        "395"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7931",
+      "nombre": "Reversión del deterioro de mercaderías",
+      "subgrupo": "79",
+      "descripcion": "Anulación, al cierre, del deterioro de mercaderías registrado el ejercicio anterior.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro contabilizado en el ejercicio anterior, con cargo al subgrupo 39 o a la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se anula el deterioro de 400 € de mercaderías del año anterior.",
+        "asiento": [
+          {
+            "cuenta": "390",
+            "nombre": "Deterioro de valor de las mercaderías",
+            "debe": 400
+          },
+          {
+            "cuenta": "7931",
+            "nombre": "Reversión del deterioro de mercaderías",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "793",
+        "390"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7932",
+      "nombre": "Reversión del deterioro de materias primas",
+      "subgrupo": "79",
+      "descripcion": "Anulación, al cierre, del deterioro de materias primas registrado el ejercicio anterior.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro contabilizado en el ejercicio anterior, con cargo al subgrupo 39 o a la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se anula el deterioro de 400 € de materias primas del año anterior.",
+        "asiento": [
+          {
+            "cuenta": "391",
+            "nombre": "Deterioro de valor de las materias primas",
+            "debe": 400
+          },
+          {
+            "cuenta": "7932",
+            "nombre": "Reversión del deterioro de materias primas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "793",
+        "391"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7933",
+      "nombre": "Reversión del deterioro de otros aprovisionamientos",
+      "subgrupo": "79",
+      "descripcion": "Anulación, al cierre, del deterioro de otros aprovisionamientos registrado el ejercicio anterior.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Al cierre, por el deterioro contabilizado en el ejercicio anterior, con cargo al subgrupo 39 o a la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se anula el deterioro de 400 € de otros aprovisionamientos del año anterior.",
+        "asiento": [
+          {
+            "cuenta": "392",
+            "nombre": "Deterioro de valor de otros aprovisionamientos",
+            "debe": 400
+          },
+          {
+            "cuenta": "7933",
+            "nombre": "Reversión del deterioro de otros aprovisionamientos",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "793",
+        "392"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "794",
+      "nombre": "Reversión del deterioro de créditos por operaciones comerciales",
+      "subgrupo": "79",
+      "descripcion": "Anulación del deterioro de créditos de clientes y deudores registrado el ejercicio anterior.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el deterioro contabilizado en el ejercicio anterior, con cargo a la 490, la 493 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Al cierre se anula el deterioro global de clientes de 1.000 € del año anterior (y se dota el nuevo con la 694).",
+        "asiento": [
+          {
+            "cuenta": "490",
+            "nombre": "Deterioro de valor de créditos por operaciones comerciales",
+            "debe": 1000
+          },
+          {
+            "cuenta": "794",
+            "nombre": "Reversión del deterioro de créditos por operaciones comerciales",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "490",
+        "493",
+        "694"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "795",
+      "nombre": "Exceso de provisiones",
+      "subgrupo": "79",
+      "descripcion": "Exceso de una provisión sobre lo que finalmente hay que pagar o sobre lo que corresponde al cierre. Se usa por sus cuentas de 4 y 5 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo al subgrupo 14 o a la 499 o la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Un litigio provisionado por 6.000 € se cierra pagando 4.500 €: sobran 1.500 €.",
+        "asiento": [
+          {
+            "cuenta": "142",
+            "nombre": "Provisión para otras responsabilidades",
+            "debe": 6000
+          },
+          {
+            "cuenta": "572",
+            "nombre": "Bancos e instituciones de crédito c/c vista, euros",
+            "haber": 4500
+          },
+          {
+            "cuenta": "7952",
+            "nombre": "Exceso de provisión para otras responsabilidades",
+            "haber": 1500
+          }
+        ]
+      },
+      "relacionadas": [
+        "7951",
+        "7952",
+        "7954",
+        "142",
+        "529"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7950",
+      "nombre": "Exceso de provisión por retribuciones al personal",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para retribuciones a largo plazo al personal (cuenta 140) sobre lo que realmente corresponde.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 140 o a su cuenta a corto plazo de la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Al revisar la provisión para retribuciones a largo plazo al personal, sobran 800 €.",
+        "asiento": [
+          {
+            "cuenta": "140",
+            "nombre": "Provisión por retribuciones a largo plazo al personal",
+            "debe": 800
+          },
+          {
+            "cuenta": "7950",
+            "nombre": "Exceso de provisión por retribuciones al personal",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "795",
+        "140"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7951",
+      "nombre": "Exceso de provisión para impuestos",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para impuestos (cuenta 141) sobre lo que realmente corresponde.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 141 o a su cuenta a corto plazo de la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Al revisar la provisión para impuestos, sobran 800 €.",
+        "asiento": [
+          {
+            "cuenta": "141",
+            "nombre": "Provisión para impuestos",
+            "debe": 800
+          },
+          {
+            "cuenta": "7951",
+            "nombre": "Exceso de provisión para impuestos",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "795",
+        "141"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7952",
+      "nombre": "Exceso de provisión para otras responsabilidades",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para otras responsabilidades (cuenta 142) sobre lo que realmente corresponde.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 142 o a su cuenta a corto plazo de la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Al revisar la provisión para otras responsabilidades, sobran 800 €.",
+        "asiento": [
+          {
+            "cuenta": "142",
+            "nombre": "Provisión para otras responsabilidades",
+            "debe": 800
+          },
+          {
+            "cuenta": "7952",
+            "nombre": "Exceso de provisión para otras responsabilidades",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "795",
+        "142"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7955",
+      "nombre": "Exceso de provisión para actuaciones medioambientales",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para actuaciones medioambientales (cuenta 145) sobre lo que realmente corresponde.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 145 o a su cuenta a corto plazo de la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Al revisar la provisión para actuaciones medioambientales, sobran 800 €.",
+        "asiento": [
+          {
+            "cuenta": "145",
+            "nombre": "Provisión para actuaciones medioambientales",
+            "debe": 800
+          },
+          {
+            "cuenta": "7955",
+            "nombre": "Exceso de provisión para actuaciones medioambientales",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "795",
+        "145"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7956",
+      "nombre": "Exceso de provisión para reestructuraciones",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para reestructuraciones (cuenta 146) sobre lo que realmente corresponde.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 146 o a su cuenta a corto plazo de la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Al revisar la provisión para reestructuraciones, sobran 800 €.",
+        "asiento": [
+          {
+            "cuenta": "146",
+            "nombre": "Provisión para reestructuraciones",
+            "debe": 800
+          },
+          {
+            "cuenta": "7956",
+            "nombre": "Exceso de provisión para reestructuraciones",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "795",
+        "146"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7957",
+      "nombre": "Exceso de provisión por transacciones con pagos basados en instrumentos de patrimonio",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para transacciones con pagos basados en instrumentos de patrimonio (cuenta 147) sobre lo que realmente corresponde.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 147 o a su cuenta a corto plazo de la 529."
+      ],
+      "ejemplo": {
+        "operacion": "Al revisar la provisión para transacciones con pagos basados en instrumentos de patrimonio, sobran 800 €.",
+        "asiento": [
+          {
+            "cuenta": "147",
+            "nombre": "Provisión por transacciones con pagos basados en instrumentos de patrimonio",
+            "debe": 800
+          },
+          {
+            "cuenta": "7957",
+            "nombre": "Exceso de provisión por transacciones con pagos basados en instrumentos de patrimonio",
+            "haber": 800
+          }
+        ]
+      },
+      "relacionadas": [
+        "795",
+        "147"
+      ],
+      "pymes": false
+    },
+    {
+      "numero": "7954",
+      "nombre": "Exceso de provisión por operaciones comerciales",
+      "subgrupo": "79",
+      "descripcion": "Exceso de las provisiones por operaciones comerciales (cuenta 499). Se usa por sus cuentas de 5 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 499."
+      ],
+      "ejemplo": {
+        "operacion": "Las reparaciones en garantía se provisionaron por 800 € y han costado 500 €.",
+        "asiento": [
+          {
+            "cuenta": "4999",
+            "nombre": "Provisión para otras operaciones comerciales",
+            "debe": 300
+          },
+          {
+            "cuenta": "79549",
+            "nombre": "Exceso de provisión para otras operaciones comerciales",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "79544",
+        "79549",
+        "499",
+        "695"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "79544",
+      "nombre": "Exceso de provisión por contratos onerosos",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión por contratos onerosos (cuenta 4994).",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 4994."
+      ],
+      "ejemplo": {
+        "operacion": "Un contrato oneroso provisionado por 1.200 € acaba con una pérdida de 900 €.",
+        "asiento": [
+          {
+            "cuenta": "4994",
+            "nombre": "Provisión por contratos onerosos",
+            "debe": 300
+          },
+          {
+            "cuenta": "79544",
+            "nombre": "Exceso de provisión por contratos onerosos",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "7954",
+        "4994",
+        "6954"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "79549",
+      "nombre": "Exceso de provisión para otras operaciones comerciales",
+      "subgrupo": "79",
+      "descripcion": "Exceso de la provisión para otras operaciones comerciales (cuenta 4999): devoluciones, garantías...",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el exceso de provisión, con cargo a la 4999."
+      ],
+      "ejemplo": {
+        "operacion": "La provisión para devoluciones de ventas de 600 € resulta excesiva en 200 €.",
+        "asiento": [
+          {
+            "cuenta": "4999",
+            "nombre": "Provisión para otras operaciones comerciales",
+            "debe": 200
+          },
+          {
+            "cuenta": "79549",
+            "nombre": "Exceso de provisión para otras operaciones comerciales",
+            "haber": 200
+          }
+        ]
+      },
+      "relacionadas": [
+        "7954",
+        "4999",
+        "6959"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "796",
+      "nombre": "Reversión del deterioro de participaciones y valores representativos de deuda a largo plazo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de participaciones y valores de deuda a largo plazo (subgrupos 24 y 25 o, en su caso, 58), hasta el límite de los deterioros anteriores. Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Una participación en una empresa del grupo deteriorada en 3.000 € recupera 1.000 €.",
+        "asiento": [
+          {
+            "cuenta": "2933",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en empresas del grupo",
+            "debe": 1000
+          },
+          {
+            "cuenta": "7960",
+            "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas del grupo",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "7960",
+        "7965",
+        "293",
+        "294",
+        "297",
+        "696"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7960",
+      "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas del grupo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de participaciones a largo plazo en empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 500 € del deterioro de participaciones a largo plazo de una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "2933",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en empresas del grupo",
+            "debe": 500
+          },
+          {
+            "cuenta": "7960",
+            "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas del grupo",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "796",
+        "2933"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7961",
+      "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas asociadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de participaciones a largo plazo en empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 500 € del deterioro de participaciones a largo plazo de una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "2934",
+            "nombre": "Deterioro de valor de participaciones a largo plazo en empresas asociadas",
+            "debe": 500
+          },
+          {
+            "cuenta": "7961",
+            "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a largo plazo, empresas asociadas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "796",
+        "2934"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7965",
+      "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, empresas del grupo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a largo plazo de empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 500 € del deterioro de valores de deuda a largo plazo de una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "2943",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas del grupo",
+            "debe": 500
+          },
+          {
+            "cuenta": "7965",
+            "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, empresas del grupo",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "796",
+        "2943"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7966",
+      "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, empresas asociadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a largo plazo de empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 500 € del deterioro de valores de deuda a largo plazo de una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "2944",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de empresas asociadas",
+            "debe": 500
+          },
+          {
+            "cuenta": "7966",
+            "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, empresas asociadas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "796",
+        "2944"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7967",
+      "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, otras partes vinculadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a largo plazo de otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 500 € del deterioro de valores de deuda a largo plazo de otra parte vinculada.",
+        "asiento": [
+          {
+            "cuenta": "2945",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo de otras partes vinculadas",
+            "debe": 500
+          },
+          {
+            "cuenta": "7967",
+            "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, otras partes vinculadas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "796",
+        "2945"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7968",
+      "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, otras empresas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a largo plazo de otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 293, la 294, la 297 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 500 € del deterioro de valores de deuda a largo plazo de otra empresa.",
+        "asiento": [
+          {
+            "cuenta": "297",
+            "nombre": "Deterioro de valor de valores representativos de deuda a largo plazo",
+            "debe": 500
+          },
+          {
+            "cuenta": "7968",
+            "nombre": "Reversión del deterioro de valores representativos de deuda a largo plazo, otras empresas",
+            "haber": 500
+          }
+        ]
+      },
+      "relacionadas": [
+        "796",
+        "297"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "797",
+      "nombre": "Reversión del deterioro de créditos a largo plazo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a largo plazo (subgrupos 24 y 25 o, en su caso, 58). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 295, la 298 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Un préstamo a largo plazo deteriorado en 2.000 € vuelve a ser cobrable en 1.000 €.",
+        "asiento": [
+          {
+            "cuenta": "298",
+            "nombre": "Deterioro de valor de créditos a largo plazo",
+            "debe": 1000
+          },
+          {
+            "cuenta": "7973",
+            "nombre": "Reversión del deterioro de créditos a largo plazo, otras empresas",
+            "haber": 1000
+          }
+        ]
+      },
+      "relacionadas": [
+        "7970",
+        "7973",
+        "295",
+        "298",
+        "697"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7970",
+      "nombre": "Reversión del deterioro de créditos a largo plazo, empresas del grupo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a largo plazo concedidos a empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 295, la 298 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 700 € del deterioro de un crédito a largo plazo a una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "2953",
+            "nombre": "Deterioro de valor de créditos a largo plazo a empresas del grupo",
+            "debe": 700
+          },
+          {
+            "cuenta": "7970",
+            "nombre": "Reversión del deterioro de créditos a largo plazo, empresas del grupo",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "797",
+        "2953"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7971",
+      "nombre": "Reversión del deterioro de créditos a largo plazo, empresas asociadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a largo plazo concedidos a empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 295, la 298 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 700 € del deterioro de un crédito a largo plazo a una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "2954",
+            "nombre": "Deterioro de valor de créditos a largo plazo a empresas asociadas",
+            "debe": 700
+          },
+          {
+            "cuenta": "7971",
+            "nombre": "Reversión del deterioro de créditos a largo plazo, empresas asociadas",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "797",
+        "2954"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7972",
+      "nombre": "Reversión del deterioro de créditos a largo plazo, otras partes vinculadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a largo plazo concedidos a otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 295, la 298 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 700 € del deterioro de un crédito a largo plazo a otra parte vinculada.",
+        "asiento": [
+          {
+            "cuenta": "2955",
+            "nombre": "Deterioro de valor de créditos a largo plazo a otras partes vinculadas",
+            "debe": 700
+          },
+          {
+            "cuenta": "7972",
+            "nombre": "Reversión del deterioro de créditos a largo plazo, otras partes vinculadas",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "797",
+        "2955"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7973",
+      "nombre": "Reversión del deterioro de créditos a largo plazo, otras empresas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a largo plazo concedidos a otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 295, la 298 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 700 € del deterioro de un crédito a largo plazo a otra empresa.",
+        "asiento": [
+          {
+            "cuenta": "298",
+            "nombre": "Deterioro de valor de créditos a largo plazo",
+            "debe": 700
+          },
+          {
+            "cuenta": "7973",
+            "nombre": "Reversión del deterioro de créditos a largo plazo, otras empresas",
+            "haber": 700
+          }
+        ]
+      },
+      "relacionadas": [
+        "797",
+        "298"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "798",
+      "nombre": "Reversión del deterioro de participaciones y valores representativos de deuda a corto plazo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de participaciones y valores de deuda a corto plazo (subgrupos 53 y 54 o, en su caso, 58). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Unos pagarés deteriorados en 800 € recuperan 300 € de valor.",
+        "asiento": [
+          {
+            "cuenta": "597",
+            "nombre": "Deterioro de valor de valores representativos de deuda a corto plazo",
+            "debe": 300
+          },
+          {
+            "cuenta": "7988",
+            "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, otras empresas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "7980",
+        "7988",
+        "593",
+        "594",
+        "597",
+        "698"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7980",
+      "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a corto plazo, empresas del grupo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de participaciones a corto plazo en empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 300 € del deterioro de participaciones a corto plazo de una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "5933",
+            "nombre": "Deterioro de valor de participaciones a corto plazo en empresas del grupo",
+            "debe": 300
+          },
+          {
+            "cuenta": "7980",
+            "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a corto plazo, empresas del grupo",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "798",
+        "5933"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7981",
+      "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a corto plazo, empresas asociadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de participaciones a corto plazo en empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 300 € del deterioro de participaciones a corto plazo de una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "5934",
+            "nombre": "Deterioro de valor de participaciones a corto plazo en empresas asociadas",
+            "debe": 300
+          },
+          {
+            "cuenta": "7981",
+            "nombre": "Reversión del deterioro de participaciones en instrumentos de patrimonio neto a corto plazo, empresas asociadas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "798",
+        "5934"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7985",
+      "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, empresas del grupo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a corto plazo de empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 300 € del deterioro de valores de deuda a corto plazo de una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "5943",
+            "nombre": "Deterioro de valor de valores representativos de deuda a corto plazo de empresas del grupo",
+            "debe": 300
+          },
+          {
+            "cuenta": "7985",
+            "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, empresas del grupo",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "798",
+        "5943"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7986",
+      "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, empresas asociadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a corto plazo de empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 300 € del deterioro de valores de deuda a corto plazo de una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "5944",
+            "nombre": "Deterioro de valor de valores representativos de deuda a corto plazo de empresas asociadas",
+            "debe": 300
+          },
+          {
+            "cuenta": "7986",
+            "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, empresas asociadas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "798",
+        "5944"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7987",
+      "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, otras partes vinculadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a corto plazo de otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 300 € del deterioro de valores de deuda a corto plazo de otra parte vinculada.",
+        "asiento": [
+          {
+            "cuenta": "5945",
+            "nombre": "Deterioro de valor de valores representativos de deuda a corto plazo de otras partes vinculadas",
+            "debe": 300
+          },
+          {
+            "cuenta": "7987",
+            "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, otras partes vinculadas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "798",
+        "5945"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7988",
+      "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, otras empresas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de valores de deuda a corto plazo de otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 593, la 594, la 597 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 300 € del deterioro de valores de deuda a corto plazo de otra empresa.",
+        "asiento": [
+          {
+            "cuenta": "597",
+            "nombre": "Deterioro de valor de valores representativos de deuda a corto plazo",
+            "debe": 300
+          },
+          {
+            "cuenta": "7988",
+            "nombre": "Reversión del deterioro en valores representativos de deuda a corto plazo, otras empresas",
+            "haber": 300
+          }
+        ]
+      },
+      "relacionadas": [
+        "798",
+        "597"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "799",
+      "nombre": "Reversión del deterioro de créditos a corto plazo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a corto plazo (subgrupos 53 y 54 o, en su caso, 58). Se usa por sus cuentas de 4 cifras.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 595, la 598 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Un préstamo a corto plazo deteriorado en 600 € se cobra finalmente: se revierten los 600 €.",
+        "asiento": [
+          {
+            "cuenta": "598",
+            "nombre": "Deterioro de valor de créditos a corto plazo",
+            "debe": 600
+          },
+          {
+            "cuenta": "7993",
+            "nombre": "Reversión del deterioro de créditos a corto plazo, otras empresas",
+            "haber": 600
+          }
+        ]
+      },
+      "relacionadas": [
+        "7990",
+        "7993",
+        "595",
+        "598",
+        "699"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7990",
+      "nombre": "Reversión del deterioro de créditos a corto plazo, empresas del grupo",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a corto plazo concedidos a empresas del grupo.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 595, la 598 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 400 € del deterioro de un crédito a corto plazo a una empresa del grupo.",
+        "asiento": [
+          {
+            "cuenta": "5953",
+            "nombre": "Deterioro de valor de créditos a corto plazo a empresas del grupo",
+            "debe": 400
+          },
+          {
+            "cuenta": "7990",
+            "nombre": "Reversión del deterioro de créditos a corto plazo, empresas del grupo",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "799",
+        "5953"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7991",
+      "nombre": "Reversión del deterioro de créditos a corto plazo, empresas asociadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a corto plazo concedidos a empresas asociadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 595, la 598 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 400 € del deterioro de un crédito a corto plazo a una empresa asociada.",
+        "asiento": [
+          {
+            "cuenta": "5954",
+            "nombre": "Deterioro de valor de créditos a corto plazo a empresas asociadas",
+            "debe": 400
+          },
+          {
+            "cuenta": "7991",
+            "nombre": "Reversión del deterioro de créditos a corto plazo, empresas asociadas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "799",
+        "5954"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7992",
+      "nombre": "Reversión del deterioro de créditos a corto plazo, otras partes vinculadas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a corto plazo concedidos a otras partes vinculadas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 595, la 598 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 400 € del deterioro de un crédito a corto plazo a otra parte vinculada.",
+        "asiento": [
+          {
+            "cuenta": "5955",
+            "nombre": "Deterioro de valor de créditos a corto plazo a otras partes vinculadas",
+            "debe": 400
+          },
+          {
+            "cuenta": "7992",
+            "nombre": "Reversión del deterioro de créditos a corto plazo, otras partes vinculadas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "799",
+        "5955"
+      ],
+      "pymes": true
+    },
+    {
+      "numero": "7993",
+      "nombre": "Reversión del deterioro de créditos a corto plazo, otras empresas",
+      "subgrupo": "79",
+      "descripcion": "Recuperación de valor de créditos a corto plazo concedidos a otras empresas.",
+      "naturaleza": "ingreso",
+      "destino": "PyG",
+      "seCarga": [
+        "Al cierre del ejercicio, por su saldo, con abono a la 129."
+      ],
+      "seAbona": [
+        "Por el importe de la recuperación, con cargo a la 595, la 598 o la 599."
+      ],
+      "ejemplo": {
+        "operacion": "Se recuperan 400 € del deterioro de un crédito a corto plazo a otra empresa.",
+        "asiento": [
+          {
+            "cuenta": "598",
+            "nombre": "Deterioro de valor de créditos a corto plazo",
+            "debe": 400
+          },
+          {
+            "cuenta": "7993",
+            "nombre": "Reversión del deterioro de créditos a corto plazo, otras empresas",
+            "haber": 400
+          }
+        ]
+      },
+      "relacionadas": [
+        "799",
+        "598"
+      ],
+      "pymes": true
+    }
+  ]
+}
