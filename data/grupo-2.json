@@ -1436,7 +1436,7 @@
         "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
       ],
       "ejemplo": {
-        "operacion": "La empresa presta por banco 25.000 € a una empresa del grupo. a devolver en tres años.",
+        "operacion": "La empresa presta por banco 25.000 € a una empresa del grupo para devolver en tres años.",
         "asiento": [
           {
             "cuenta": "2423",
@@ -1473,7 +1473,7 @@
         "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
       ],
       "ejemplo": {
-        "operacion": "La empresa presta por banco 12.000 € a una empresa asociada. a devolver en tres años.",
+        "operacion": "La empresa presta por banco 12.000 € a una empresa asociada para devolver en tres años.",
         "asiento": [
           {
             "cuenta": "2424",
@@ -1510,7 +1510,7 @@
         "Por el reintegro anticipado o la baja, generalmente con cargo al subgrupo 57 y, si hay pérdida, a la 667."
       ],
       "ejemplo": {
-        "operacion": "La empresa presta por banco 6.000 € a otra parte vinculada. a devolver en tres años.",
+        "operacion": "La empresa presta por banco 6.000 € a otra parte vinculada para devolver en tres años.",
         "asiento": [
           {
             "cuenta": "2425",
